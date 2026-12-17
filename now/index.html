@@ -21,6 +21,7 @@ nav{position:fixed;right:clamp(16px,2.4vw,36px);top:50%;transform:translateY(-50
 nav::before{content:"";position:absolute;inset:-26px -40px -26px -34px;z-index:-1;-webkit-backdrop-filter:blur(9px) brightness(.55);backdrop-filter:blur(9px) brightness(.55);-webkit-mask:radial-gradient(closest-side,#000 52%,transparent);mask:radial-gradient(closest-side,#000 52%,transparent);pointer-events:none}
 nav a{color:#c9c3b8;text-shadow:0 0 10px #050509,0 0 3px #050509;text-decoration:none;padding:9px 0;display:flex;gap:10px;justify-content:flex-end;align-items:center;transition:color .3s}
 nav a::after{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.6;transition:.3s}
+nav a[data-ek] span{display:none}nav a[data-ek]:not(.denetli):not([aria-current])::after{width:4px;height:4px;margin-right:1px}
 nav a{box-sizing:border-box;height:min(31px,calc((100svh - 220px) / var(--n,10)));padding-top:0!important;padding-bottom:0!important}
 
 nav.cok{gap:0}nav.cok a:not([aria-current]) span{opacity:0;transition:opacity .2s}nav.cok a:hover span{opacity:1}
@@ -103,7 +104,17 @@ dialog output{display:block;margin-top:12px;font:400 14px/1.45 -apple-system,sys
 </style></head><body>
 <canvas aria-hidden="true"></canvas><div class="golge"></div>
 <main>
-<section data-gun="" aria-label="Kapak"><div class="ust" title="denetledim"><span class="dp">Yunus Emre Ak</span></div><h1>Düşünmek için konuşuyorum.</h1><p>Bir fikri görmek için de üretiyorum. Aşağı her kaydırışın bir günüm.</p><div class="encok"><span>En çok döndüğüm fikir · 9 kez</span><b>Hatayı düzelt, sonra onu yakalayacak bir kontrol ekle.</b></div></section>
+<section data-gun="" aria-label="Kapak"><div class="ust" title="denetledim"><span class="dp">Yunus Emre Ak</span></div><h1>Düşünmek için konuşuyorum.</h1><p>Bir fikri görmek için de üretiyorum. Aşağı her kaydırışın bir günüm.</p><div class="encok"><span>En çok döndüğüm fikir · 10 kez</span><b>Yazıyı kapatınca resim anlatsın, resmi kapatınca yazı.</b></div></section>
+<section data-gun="2026-12-16.katman" aria-label="16 Aralık Çarşamba · bir fikir daha">
+<time datetime="2026-12-16">16 Aralık Çarşamba · bir fikir daha</time>
+<h2 class="dp" title="denetledim">Yazıyı kapatınca resim anlatsın, resmi kapatınca yazı.</h2>
+<p></p>
+
+
+
+
+<div class="sahne-tik" title="denetledim">sahne</div>
+</section>
 <section data-gun="2026-12-13" aria-label="13 Aralık Pazar">
 <time datetime="2026-12-13">13 Aralık Pazar</time>
 <h2 class="dp" title="denetledim">Mantığı satın alırsın, anıyı alamazsın.</h2>
@@ -113,6 +124,16 @@ dialog output{display:block;margin-top:12px;font:400 14px/1.45 -apple-system,sys
 
 
 <div class="sahne-tik" title="denetledim">sahne</div>
+</section>
+<section data-gun="2026-11-30.koordinasyon" aria-label="30 Kasım Pazartesi · bir fikir daha">
+<time datetime="2026-11-30">30 Kasım Pazartesi · bir fikir daha</time>
+<h2 class="dp" title="denetledim">Herkesin uyduğu ölçüyü değiştirme, ona uyan şeyi iyileştir.</h2>
+<p class="dp" title="denetledim">Ölçüyü değiştirdiğin gün, ona göre yapılmış her şey uymaz olur. Kötü de olsa ortak olan kalsın.</p>
+<button class="gir" data-gir="2026-11-30.koordinasyon"><span class="dp" title="denetledim">Markette en parlak ampulü seçtin. Evde neden yanmadı?</span><b>İçine gir</b></button>
+
+<button class="isik acik" style="left:52%;top:18%;--f:0.125;--r:#63E6E2;--b:46px;--n:0;--d:-0s"><i></i><span>Markette ampul seçerken önce neye bakarsın?<small>Dibindeki dişin evdekiyle aynı olmasına.</small><em>Ajanın yeni bir araç önerince önce elindeki dosyaları açabiliyor mu, ona bak.</em></span></button><button class="isik sol" style="left:86%;top:21%;--f:0.375;--r:#63E6E2;--b:42px;--n:1;--d:-1.1s"><i></i><span>Harfleri daha akıllıca dizilmiş bir klavyeye geçsen ilk hafta ne olur?<small>Her kelimede yanlış tuşa basarsın.</small><em>Ajanının komutlarına daha güzel adlar verme; parmakların yine eskisini yazar.</em></span></button><button class="isik" style="left:55%;top:80%;--f:0.625;--r:#63E6E2;--b:37px;--n:2;--d:-2.2s"><i></i><span>Evin kapı kilidini değiştirdiğin ilk akşam ne olur?<small>Yeni anahtarı almayan kapıda kalır.</small><em>Ajanlarının ortak okuduğu dosyanın biçimini değiştirirsen, ona bakan her iş o akşam kapıda kalır.</em></span></button><button class="isik sol" style="left:84%;top:77%;--f:0.875;--r:#63E6E2;--b:31px;--n:3;--d:-3.3000000000000003s"><i></i><span>Aileni daha iyi bir mesajlaşma uygulamasına taşıyabilir misin?<small>Teyzen yine eskisinden yazar.</small><em>Ajanına yeni bir yer kurdurursan eskisini okuyanı da say: biri kalsa iki yeri birden izlersin.</em></span></button>
+
+<div class="sahne-tik" title="denetledim">sahne · küreler</div>
 </section>
 <section data-gun="2026-11-27" aria-label="27 Kasım Cuma">
 <time datetime="2026-11-27">27 Kasım Cuma</time>
@@ -124,15 +145,39 @@ dialog output{display:block;margin-top:12px;font:400 14px/1.45 -apple-system,sys
 
 <div class="sahne-tik" title="denetledim">sahne</div>
 </section>
-</main>
-<article data-gun="2026-12-13" hidden aria-label="Yöntemin daha iyisi her ay geliyor. Benim elimde ne kalıyor?"><section><h2>Biri bana bir yöntem anlattı: «Bunu yap.»</h2><p>Uygulamak için kendi verim lazımdı. Tutmadıysam yöntemin bir işe yaramıyordu.</p></section><section><h2>Yöntemin daha iyisi yarın gelir. Yapay zekâ onu üretebilir.</h2><p>Benim yaşadığım anı hiçbir model üretemez.</p></section><section><h2>Git geçmişim, ses kayıtlarım, ajanlarla konuşmalarım duruyor. Onları uyduramam.</h2><p>Model akıllandıkça aynı geçmişe bakıp daha fazlasını çıkarıyor.</p></section><section><h2>Gördüğümü tutuyorum, yorumumu kullanıp atıyorum.</h2><p>Yorumun daha iyisi gelir. Gördüğüm değişmez.</p></section><section><h2>İkisi karışırsa kayıt çöpe döner.</h2><p>Hangisi gördüğüm, hangisi düşündüğüm, artık ayıramam.</p></section><section><h2>O gün bütün verilerimi tek yerde toplayan arşivi kurmaya başladım.</h2><p>Mantığı satın alırım. Anıyı alamam.</p></section></article>
+<section data-gun="2026-11-15" aria-label="15 Kasım Pazar">
+<time datetime="2026-11-15">15 Kasım Pazar</time>
+<h2 class="dp" title="denetledim">Önce bütüne bak, sonra bozulan parçaya in.</h2>
+<p class="dp" title="denetledim">En küçük parçadan başlayınca yoldan çıktığımı gösterecek bir şey yoktu. Artık önce ekranda görüneni kuruyorum, sonra altına iniyorum.</p>
+<button class="gir" data-gir="2026-11-15"><span class="dp" title="denetledim">Karanlık pencereyi nasıl bulursun?</span><b>İçine gir</b></button>
 
+
+
+<div class="sahne-tik" title="denetledim">sahne</div>
+</section>
+<section data-gun="2026-10-23" aria-label="23 Ekim Cuma">
+<time datetime="2026-10-23">23 Ekim Cuma</time>
+<h2 class="dp" title="denetledim">Kopyanın kopyasını çekme, aslına dön.</h2>
+<p class="dp" title="denetledim">Bir özeti başka bir özetten çıkarınca ilkindeki yanlış da birlikte geliyor. O gün böyle çalışan dört raporu yeniden kaynağına bağladım.</p>
+<button class="gir" data-gir="2026-10-23"><span class="dp" title="denetledim">Fotokopinin fotokopisi neye benzer?</span><b>İçine gir</b></button>
+
+<button class="isik acik" style="left:52%;top:18%;--f:0.125;--r:#40C8E0;--b:46px;--n:0;--d:-0s"><i></i><span>Bir yemek tarifi ağızdan ağıza üç kişiden geçerse ne olur?<small>Tuzu unutulur.</small><em>Özetin özetini okuyan ajan da eksiği bilemez; ona asıl metni ver.</em></span></button><button class="isik sol" style="left:86%;top:21%;--f:0.375;--r:#40C8E0;--b:42px;--n:1;--d:-1.1s"><i></i><span>Yedek anahtarı neyden çektirirsin?<small>Öteki yedekten değil, kapıyı her gün açan asıldan.</small><em>Ajanına da bir önceki cevabını değil, o cevabın çıktığı dosyayı ver.</em></span></button><button class="isik" style="left:55%;top:80%;--f:0.625;--r:#40C8E0;--b:37px;--n:2;--d:-2.2s"><i></i><span>Ekran görüntüsünün ekran görüntüsünü alınca ne olur?<small>Yazılar bulanıklaşır.</small><em>Ajanın her turda kendi özetini yeniden özetlerse ayrıntılar böyle silinir.</em></span></button><button class="isik sol" style="left:84%;top:77%;--f:0.875;--r:#40C8E0;--b:31px;--n:3;--d:-3.3000000000000003s"><i></i><span>Bir dedikodunun doğrusunu kimden öğrenirsin?<small>Anlatandan değil, başından geçenden.</small><em>Ajanın da duyduğunu değil, kayıtta yazanı getirsin.</em></span></button>
+
+<div class="sahne-tik" title="denetledim">sahne · küreler</div>
+</section>
+</main>
+
+<article data-gun="2026-12-13" hidden aria-label="Yöntemin daha iyisi her ay geliyor. Benim elimde ne kalıyor?"><section><h2>Biri bana bir yöntem anlattı: «Bunu yap.»</h2><p>Uygulamak için kendi verim lazımdı. Tutmadıysam yöntemin bir işe yaramıyordu.</p></section><section><h2>Yöntemin daha iyisi yarın gelir. Yapay zekâ onu üretebilir.</h2><p>Benim yaşadığım anı hiçbir model üretemez.</p></section><section><h2>Git geçmişim, ses kayıtlarım, ajanlarla konuşmalarım duruyor. Onları uyduramam.</h2><p>Model akıllandıkça aynı geçmişe bakıp daha fazlasını çıkarıyor.</p></section><section><h2>Gördüğümü tutuyorum, yorumumu kullanıp atıyorum.</h2><p>Yorumun daha iyisi gelir. Gördüğüm değişmez.</p></section><section><h2>İkisi karışırsa kayıt çöpe döner.</h2><p>Hangisi gördüğüm, hangisi düşündüğüm, artık ayıramam.</p></section><section><h2>O gün bütün verilerimi tek yerde toplayan arşivi kurmaya başladım.</h2><p>Mantığı satın alırım. Anıyı alamam.</p></section></article>
+<article data-gun="2026-11-30.koordinasyon" hidden aria-label="Markette en parlak ampulü seçtin. Evde neden yanmadı?"><section><h2>Komodindeki ampul pıt diye söndü.</h2><p>Zaten sarı, yorgun bir ışıktı.</p></section><section><h2>İki tur çevirip söktün.</h2><p>Dibinde tanıdık bir vida dişi var.</p></section><section><h2>Markette en parlağını seçtin.</h2><p>Eve gelince gördün: dibinde diş yok, iki iğne var.</p></section><section><h2>Duy onu tutmadı.</h2><p>Ne çevirebildin ne bastırabildin. Oda karanlık kaldı.</p></section><section><h2>Ertesi gün aynı dişli olanı aldın.</h2><p>İki tur çevirdin.</p></section><section><h2>Yandı. Eskisinden parlak.</h2><p>Duyun dişi yüz yıldır aynı. İçindeki ışık telden flüoresana, flüoresandan LED'e geçti.</p></section><section><h2>Herkesin uyduğu ölçüyü değiştirme, ona uyan şeyi iyileştir.</h2><p>Duyu değiştirseydin, evdeki bütün ampuller onunla birlikte çöpe gidecekti.</p></section><section><h2>Bazen ölçünün kendisi dar gelir.</h2><p>O gün tek ampulü değil, evdeki bütün duyları aynı gün değiştirirsin. Yarısını değiştirirsen öbür yarısı karanlıkta kalır.</p></section><section><time>30 Kasım</time><h2>Ben de bu kuralı kendi sistemime yazdım.</h2><p>Kayıtların biçimi bir kez kurulur; onları okuyan motor arkada istediği kadar hızlanır. Bir alanın adını değiştirmek, onu okuyan her parçayı kırar.</p></section></article>
+
+<article data-gun="2026-11-15" hidden aria-label="Karanlık pencereyi nasıl bulursun?"><section><h2>Apartmanda bir evin ışığı yanmıyor.</h2><p>Hangisi, bilmiyorsun. Elinde bir fener var.</p></section><section><h2>En alttan başladın.</h2><p>Bu pencere yanıyor. Yanındaki de.</p></section><section><h2>Altı pencereye baktın.</h2><p>Altısı da sağlam. Hâlâ hiçbir şey bilmiyorsun.</p></section><section><h2>Karşı kaldırıma geçtin.</h2><p>Karanlık olan hemen belli.</p></section><section><h2>Yalnız o eve çıktın.</h2><p>Ampulü patlamış.</p></section><section><h2>Tek ampul değiştirdin.</h2><p>Ötekilerin hiçbirine dokunmadın.</p></section><section><h2>Önce bütüne bak, sonra bozulan parçaya in.</h2></section><section><h2>Bütün bina karanlıksa bu yetmez.</h2><p>O zaman bir adım daha geri çekilip sokağa bakarsın.</p></section><section><h2>Ben de ajanıma ekrandan başlamayı öğrettim.</h2><p>Önce gördüğüm sayfa, sonra altındaki karar, en son veri. Yanlış giderse ilk ben görüyorum.</p></section></article>
+<article data-gun="2026-10-23" hidden aria-label="Fotokopinin fotokopisi neye benzer?"><section><h2>Elinde bir gelincik resmi var.</h2><p>Dört kişiye dağıtacaksın.</p></section><section><h2>İlk kopyayı çektin.</h2><p>Neredeyse aynısı.</p></section><section><h2>Elinde o vardı, ikinciyi ondan çektin.</h2><p>Kırmızısı biraz soldu.</p></section><section><h2>Dördüncüde çiçeği tanımak zor.</h2><p>Kimse yanlış bir şey yapmadı. Herkes elindekini çoğalttı.</p></section><section><h2>Aslını yeniden cama koydun.</h2><p>Bu kez her kopya ondan çıkıyor.</p></section><section><h2>Kopyanın kopyasını çekme, aslına dön.</h2><p>Dördü de ilki kadar kırmızı.</p></section><section><h2>Aslını kaybettiysen son kopya da işe yarar.</h2><p>Ama ona asıl deme. Üstüne «kopya» yaz.</p></section><section><h2>Ben de raporlarımı kaynağına bağladım.</h2><p>Dört rapor birbirinin sonucunu okuyordu. Biri yanılsa ötekiler de yanılacaktı. Artık dördü de kaynağı kendisi okuyor.</p></section></article>
 <div class="yol" aria-hidden="true"></div>
-<nav aria-label="Günler" class="" style="--n:3"><a href="#" class="denetli" title="denetledim"><span>Ben</span></a><a href="#2026-12-13" class="denetli kismen" title="kısmen denetledim"><span>13 Aralık</span></a><a href="#2026-11-27" class="denetli kismen" title="kısmen denetledim"><span>27 Kasım</span></a></nav>
+<nav aria-label="Günler" class="" style="--n:7"><a href="#" class="denetli" title="denetledim"><span>Ben</span></a><a href="#2026-12-16.katman" data-ek class="denetli kismen" title="kısmen denetledim"><span>16 Aralık</span></a><a href="#2026-12-13" class="denetli kismen" title="kısmen denetledim"><span>13 Aralık</span></a><a href="#2026-11-30.koordinasyon" data-ek class="denetli kismen" title="kısmen denetledim"><span>30 Kasım</span></a><a href="#2026-11-27" class="denetli kismen" title="kısmen denetledim"><span>27 Kasım</span></a><a href="#2026-11-15" class="denetli kismen" title="kısmen denetledim"><span>15 Kasım</span></a><a href="#2026-10-23" class="denetli kismen" title="kısmen denetledim"><span>23 Ekim</span></a></nav>
 <header><div class="marka"><a href="https://optionos.app/tr/" aria-label="optionOS"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2230%22%20height%3D%2230%22%20viewBox%3D%220%200%20300%20300%22%3E%3Cdefs%3E%0A%3Cstyle%3E%0A.ink%7Bstroke%3A%2317171A%3Bstroke-width%3A15%3Bfill%3Anone%3Bstroke-linecap%3Around%3Bstroke-linejoin%3Around%7D%0A.soft%7Bstroke%3A%23B4B1BA%3Bstroke-width%3A15%3Bfill%3Anone%3Bstroke-linecap%3Around%3Bstroke-linejoin%3Around%7D%0A.dot%2C.rip%2C.soul%7Bcolor%3A%237C4DFF%7D%20.dot%7Bfill%3AcurrentColor%7D%20.rip%2C.soul%7Bstroke%3AcurrentColor%3Bfill%3Anone%7D%0A%3C%2Fstyle%3E%0A%3Ccircle%20id%3D%22mark-dot%22%20class%3D%22dot%22%20r%3D%221%22%2F%3E%0A%3Cg%20id%3D%22wm%22%3E%0A%3Ccircle%20class%3D%22ink%22%20cx%3D%2244%22%20cy%3D%22-44%22%20r%3D%2244%22%2F%3E%3Cpath%20class%3D%22ink%22%20d%3D%22M112%2C-88%20V58%22%2F%3E%3Ccircle%20class%3D%22ink%22%20cx%3D%22156%22%20cy%3D%22-44%22%20r%3D%2244%22%2F%3E%0A%3Cpath%20class%3D%22ink%22%20d%3D%22M240%2C-128%20V-22%20Q240%2C0%20262%2C0%20H270%20M222%2C-88%20H268%22%2F%3E%3Cpath%20class%3D%22ink%22%20d%3D%22M294%2C-88%20V0%22%2F%3E%0A%3Ccircle%20class%3D%22ink%22%20cx%3D%22366%22%20cy%3D%22-44%22%20r%3D%2244%22%2F%3E%3Cpath%20class%3D%22ink%22%20d%3D%22M436%2C-88%20V0%20M436%2C-50%20A38%2C38%200%200%201%20512%2C-50%20V0%22%2F%3E%0A%3Ccircle%20class%3D%22soft%22%20cx%3D%22600%22%20cy%3D%22-58%22%20r%3D%2258%22%2F%3E%0A%3Cpath%20class%3D%22soft%22%20d%3D%22M766%2C-96%20C756%2C-118%20738%2C-120%20728%2C-120%20C702%2C-120%20690%2C-104%20690%2C-90%20C690%2C-66%20712%2C-62%20728%2C-58%20C748%2C-53%20768%2C-48%20768%2C-28%20C768%2C-10%20750%2C2%20728%2C2%20C708%2C2%20694%2C-6%20688%2C-22%22%2F%3E%0A%3C%2Fg%3E%0A%3C!--%201%20SVG%20unit%20%3D%20pen%20width%20t.%20Body%208%20%C3%97%207%20(the%2010%20%C3%97%207%20body%20read%20as%20squashed)%3B%20diagonal%202%3A1.%0A%20%20%20%20%20The%20short%20bar%20is%20the%20soul%3A%20purple%20while%20it%20rests%20(no%20dot%3B%20a%20dot%20above%20read%20as%20a%20slipped%0A%20%20%20%20%20shaft).%20When%20work%20starts%20the%20dot%20appears%20(glyph-dot%2C%206.5%20%2C%20%E2%88%922)%20and%20the%20bar%20stays%20purple%0A%20%20%20%20%20(a%20lone%20purple%20dot%20beside%20a%20white%20bar%20read%20as%20a%20separate%20sign)%3B%20the%20construction%20keeps%20that%208%20%C3%97%2010%20room.%0A%20%20%20%20%20Dock%3A%20the%208%20%C3%97%207%20body%20centers%20on%20the%20tile%20(equal%20margins%20all%20round)%3B%20the%20scale%20stays%20the%0A%20%20%20%20%20one%20the%208%20%C3%97%2010%20room%20gets%20at%202%2F3%20of%20the%20plate%3A%20300%20%C3%97%202%2F3%20%2F%2010%20%3D%2020%3B%20offset%20%3D%20(150%2C%20150)%20%E2%88%92%2020%20%C3%97%20(4%2C%203.5).%0A%20%20%20%20%20The%20menu%20bar%20centers%20the%208%20%C3%97%207%20body%20too%3A%20there%20the%20neighbors'%20glyph%20line%20decides.%20Corner%20radius%2021%25.%20--%3E%0A%3Cg%20id%3D%22glyph%22%3E%3Cpath%20id%3D%22glyph-ink%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%221%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20d%3D%22M.5%2C.5%20H2.5%20L5.5%2C6.5%20H7.5%22%2F%3E%3Cpath%20id%3D%22glyph-soul%22%20class%3D%22soul%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20d%3D%22M5.5%2C.5%20H7.5%22%2F%3E%3C%2Fg%3E%0A%3Cuse%20id%3D%22glyph-dot%22%20href%3D%22%23mark-dot%22%20x%3D%226.5%22%20y%3D%22-2%22%2F%3E%0A%3Cg%20id%3D%22icon%22%3E%3Crect%20width%3D%22300%22%20height%3D%22300%22%20rx%3D%2263%22%20fill%3D%22%231A1A2E%22%2F%3E%3Cuse%20href%3D%22%23glyph%22%20transform%3D%22translate(70%2C80)%20scale(20)%22%2F%3E%3C%2Fg%3E%0A%3Cg%20id%3D%22wordmark%22%3E%3Cuse%20href%3D%22%23wm%22%2F%3E%3Cuse%20href%3D%22%23mark-dot%22%20transform%3D%22translate(294%2C-128)%20scale(15)%22%2F%3E%3C%2Fg%3E%0A%3C%2Fdefs%3E%3Cuse%20href%3D%22%23icon%22%2F%3E%3C%2Fsvg%3E" width="30" height="30" alt=""><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2297.06666666666666%22%20height%3D%2226%22%20viewBox%3D%22-8%20-144%20784%20210%22%3E%3Cdefs%3E%0A%3Cstyle%3E%0A.ink%7Bstroke%3A%23f4f2ff%3Bstroke-width%3A15%3Bfill%3Anone%3Bstroke-linecap%3Around%3Bstroke-linejoin%3Around%7D%0A.soft%7Bstroke%3A%23D4D1DA%3Bstroke-width%3A15%3Bfill%3Anone%3Bstroke-linecap%3Around%3Bstroke-linejoin%3Around%7D%0A.dot%2C.rip%2C.soul%7Bcolor%3A%23A68CFF%7D%20.dot%7Bfill%3AcurrentColor%7D%20.rip%2C.soul%7Bstroke%3AcurrentColor%3Bfill%3Anone%7D%0A%3C%2Fstyle%3E%0A%3Ccircle%20id%3D%22mark-dot%22%20class%3D%22dot%22%20r%3D%221%22%2F%3E%0A%3Cg%20id%3D%22wm%22%3E%0A%3Ccircle%20class%3D%22ink%22%20cx%3D%2244%22%20cy%3D%22-44%22%20r%3D%2244%22%2F%3E%3Cpath%20class%3D%22ink%22%20d%3D%22M112%2C-88%20V58%22%2F%3E%3Ccircle%20class%3D%22ink%22%20cx%3D%22156%22%20cy%3D%22-44%22%20r%3D%2244%22%2F%3E%0A%3Cpath%20class%3D%22ink%22%20d%3D%22M240%2C-128%20V-22%20Q240%2C0%20262%2C0%20H270%20M222%2C-88%20H268%22%2F%3E%3Cpath%20class%3D%22ink%22%20d%3D%22M294%2C-88%20V0%22%2F%3E%0A%3Ccircle%20class%3D%22ink%22%20cx%3D%22366%22%20cy%3D%22-44%22%20r%3D%2244%22%2F%3E%3Cpath%20class%3D%22ink%22%20d%3D%22M436%2C-88%20V0%20M436%2C-50%20A38%2C38%200%200%201%20512%2C-50%20V0%22%2F%3E%0A%3Ccircle%20class%3D%22soft%22%20cx%3D%22600%22%20cy%3D%22-58%22%20r%3D%2258%22%2F%3E%0A%3Cpath%20class%3D%22soft%22%20d%3D%22M766%2C-96%20C756%2C-118%20738%2C-120%20728%2C-120%20C702%2C-120%20690%2C-104%20690%2C-90%20C690%2C-66%20712%2C-62%20728%2C-58%20C748%2C-53%20768%2C-48%20768%2C-28%20C768%2C-10%20750%2C2%20728%2C2%20C708%2C2%20694%2C-6%20688%2C-22%22%2F%3E%0A%3C%2Fg%3E%0A%3C!--%201%20SVG%20unit%20%3D%20pen%20width%20t.%20Body%208%20%C3%97%207%20(the%2010%20%C3%97%207%20body%20read%20as%20squashed)%3B%20diagonal%202%3A1.%0A%20%20%20%20%20The%20short%20bar%20is%20the%20soul%3A%20purple%20while%20it%20rests%20(no%20dot%3B%20a%20dot%20above%20read%20as%20a%20slipped%0A%20%20%20%20%20shaft).%20When%20work%20starts%20the%20dot%20appears%20(glyph-dot%2C%206.5%20%2C%20%E2%88%922)%20and%20the%20bar%20stays%20purple%0A%20%20%20%20%20(a%20lone%20purple%20dot%20beside%20a%20white%20bar%20read%20as%20a%20separate%20sign)%3B%20the%20construction%20keeps%20that%208%20%C3%97%2010%20room.%0A%20%20%20%20%20Dock%3A%20the%208%20%C3%97%207%20body%20centers%20on%20the%20tile%20(equal%20margins%20all%20round)%3B%20the%20scale%20stays%20the%0A%20%20%20%20%20one%20the%208%20%C3%97%2010%20room%20gets%20at%202%2F3%20of%20the%20plate%3A%20300%20%C3%97%202%2F3%20%2F%2010%20%3D%2020%3B%20offset%20%3D%20(150%2C%20150)%20%E2%88%92%2020%20%C3%97%20(4%2C%203.5).%0A%20%20%20%20%20The%20menu%20bar%20centers%20the%208%20%C3%97%207%20body%20too%3A%20there%20the%20neighbors'%20glyph%20line%20decides.%20Corner%20radius%2021%25.%20--%3E%0A%3Cg%20id%3D%22glyph%22%3E%3Cpath%20id%3D%22glyph-ink%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%221%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20d%3D%22M.5%2C.5%20H2.5%20L5.5%2C6.5%20H7.5%22%2F%3E%3Cpath%20id%3D%22glyph-soul%22%20class%3D%22soul%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20d%3D%22M5.5%2C.5%20H7.5%22%2F%3E%3C%2Fg%3E%0A%3Cuse%20id%3D%22glyph-dot%22%20href%3D%22%23mark-dot%22%20x%3D%226.5%22%20y%3D%22-2%22%2F%3E%0A%3Cg%20id%3D%22icon%22%3E%3Crect%20width%3D%22300%22%20height%3D%22300%22%20rx%3D%2263%22%20fill%3D%22%231A1A2E%22%2F%3E%3Cuse%20href%3D%22%23glyph%22%20transform%3D%22translate(70%2C80)%20scale(20)%22%2F%3E%3C%2Fg%3E%0A%3Cg%20id%3D%22wordmark%22%3E%3Cuse%20href%3D%22%23wm%22%2F%3E%3Cuse%20href%3D%22%23mark-dot%22%20transform%3D%22translate(294%2C-128)%20scale(15)%22%2F%3E%3C%2Fg%3E%0A%3C%2Fdefs%3E%3Cuse%20href%3D%22%23wordmark%22%2F%3E%3C%2Fsvg%3E" width="97" height="26" alt=""></a><a class="plan" href="https://optionos.app/tr/"><b>Light</b><span>Fikirlerini kaydet</span></a><a class="plan" href="https://optionos.app/pricing/tr/#personal"><b>Personal</b><span>Ajanlarına sun</span></a></div><button class="hap don" data-cik>Günlere dön</button></header>
 <footer><div class="katman" role="group" aria-label="Katmanlar"><button data-katman="soz" aria-pressed="true">söz</button><button data-katman="ortam" aria-pressed="true">ortam</button><button data-katman="ses" aria-pressed="false">ses</button></div><div class="dilim" role="group" aria-label="Birim"><a href="index.html" aria-current="page">gün</a><a href="3-gun.html">3 gün</a><a href="hafta.html">hafta</a></div></footer>
 
-<script type="module">var ae=26000,ne=`#version 300 es
+<script type="module">var f=(e)=>Number.isInteger(e)?`${e}.`:String(e),xe=26000,ze=`#version 300 es
 precision highp float;
 uniform float uT,uM,uAs,uH,uL,uS; uniform vec2 uC,uP;
 const float F=1.8, CAM=6., PI=3.14159265;
@@ -146,9 +191,9 @@ float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
 // dolgu · uzaklık alanını (d<0 içeride) e genişliğinde yumuşak kenarlı doluluğa çevirir: sahne kendi kopyasını yazmaz
 float dolgu(float d,float e){return 1.-smoothstep(-e,e,d);}
 float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*vn(p);p=p*2.03+7.1;a*=.5;}return s;}
-`;function N(n){let i=n.createBuffer(1,n.sampleRate*4,n.sampleRate),o=i.getChannelData(0),l=0;for(let c=0;c<o.length;c++)o[c]=(l=l*0.97+(Math.random()*2-1)*0.03)*6;let a=n.createBufferSource();return a.buffer=i,a.loop=!0,a.start(),a}var Fe=(n,i)=>`${ne}
+`;function T(e){let i=e.createBuffer(1,e.sampleRate*4,e.sampleRate),r=i.getChannelData(0),d=0;for(let m=0;m<r.length;m++)r[m]=(d=d*0.97+(Math.random()*2-1)*0.03)*6;let a=e.createBufferSource();return a.buffer=i,a.loop=!0,a.start(),a}var $a=(e,i)=>`${ze}
 uniform int uPass; out vec4 vC; flat out float vK; flat out vec2 vY;
-${n.replaceAll("_S(","_A(")}
+${e.replaceAll("_S(","_A(")}
 ${i.replaceAll("_S(","_B(")}
 void main(){
  float i=float(gl_VertexID);vec4 r=h4(i*.731+1.);
@@ -168,7 +213,7 @@ void main(){
  gl_PointSize=max(b2,1.6);
  vC=vec4(c.rgb,kati?c.a:c.a*az*az);vK=k;
  vec3 p2=p+MERMI*.25;vec2 e1=p.xy/d,e2=p2.xy/(CAM-p2.z);vY=normalize(e2-e1);
-}`,Ie=`#version 300 es
+}`,Ta=`#version 300 es
 precision highp float;
 in vec4 vC; flat in float vK; flat in vec2 vY; out vec4 o;
 void main(){
@@ -199,10 +244,10 @@ void main(){
   float ic=exp(-dot(q-vec2(.1,-.15),q-vec2(.1,-.15))*2.6);
   o=vec4(vC.rgb*(ic*vC.a*1.25+kn*.55+.05)+pa*vec3(.75,.72,.68),1.);
  }
-}`,je=`#version 300 es
-void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,.9999,1.);}`,He=(n,i)=>`${ne}
+}`,Ca=`#version 300 es
+void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,.9999,1.);}`,Ma=(e,i)=>`${ze}
 uniform vec2 uR; out vec4 o;
-${n.replaceAll("_S(","_A(")}
+${e.replaceAll("_S(","_A(")}
 ${i.replaceAll("_S(","_B(")}
 void main(){
  vec2 uv=(gl_FragCoord.xy-.5*uR)/uR.y;
@@ -210,8 +255,8 @@ void main(){
  c=1.-exp(-c*1.25);
  c+=(h2(gl_FragCoord.xy+fract(uT)*61.)-.5)*.012;
  o=vec4(max(c,0.),1.);
-}`;function Ae(n,i,o){let l=document.querySelector("canvas"),a=l.getContext("webgl2",{antialias:!1,alpha:!1,powerPreference:"high-performance"}),c=document.documentElement;if(!a)return void c.classList.add("ortamsiz");let k=(e,t)=>{let r=a.createProgram();for(let[u,h]of[[a.VERTEX_SHADER,e],[a.FRAGMENT_SHADER,t]]){let d=a.createShader(u);if(a.shaderSource(d,h),a.compileShader(d),a.attachShader(r,d),!a.getShaderParameter(d,a.COMPILE_STATUS)&&!a.isContextLost())throw Error(a.getShaderInfoLog(d)??"gölgelendirici derlenmedi")}a.linkProgram(r);let s={};for(let u of["uT","uM","uAs","uH","uC","uP","uPass","uR","uL","uS"])s[u]=a.getUniformLocation(r,u);return{p:r,u:s}},f=new Map,v=(e,t)=>{let r=f.get(e)??new Map;f.set(e,r);let s=r.get(t)??{gok:k(je,He(e.glsl,t.glsl)),toz:k(Fe(e.glsl,t.glsl),Ie),canli:/\buL\b/.test(`${e.glsl}
-${t.glsl}`)};return r.set(t,s),s},b=(e)=>v(i[e],i[Math.min(e+1,i.length-1)]);a.bindVertexArray(a.createVertexArray());let x=matchMedia("(prefers-reduced-motion: reduce)").matches,m=new URLSearchParams(location.search).get("an")?.split(":").map(Number),q=new URLSearchParams(location.search).get("h"),w=[...document.querySelectorAll("main>section")],Y=()=>(document.querySelector("article:not([hidden]) section")??w[0]).offsetHeight||innerHeight,se=o.map((e,t)=>document.querySelector(`article[data-gun="${n[t]?.tarih}"]`)),g=-1,O=0,T=0,U=!1,W=!0,le="",ce=null,me=16.666666666666668,ue=33.333333333333336,_e=600,de=-1/0,B=!1,P=0,Ee=()=>{if(!(ue>0&&!m&&!B&&performance.now()-de>_e))return void requestAnimationFrame(I);P=setTimeout(()=>{P=0,requestAnimationFrame(I)},Math.max(0,T+ue-4-performance.now()))},Q=()=>{if(de=performance.now(),!P)return;clearTimeout(P),P=0,requestAnimationFrame(I)},A=(e=!1)=>{if(W||=e,!U)return;U=!1,requestAnimationFrame((t)=>{T=t-me,I(t)})},ke=()=>[...se[g].querySelectorAll("section")],Re=[...document.querySelectorAll("nav a")],L=0,_=0,ye=()=>{let e=Math.min(devicePixelRatio,1.6);L=l.width=Math.round(innerWidth*e),_=l.height=Math.round(innerHeight*e)};addEventListener("resize",()=>{ye(),A(!0)}),addEventListener("scroll",()=>{Q(),A()},{passive:!0});for(let e of["pointerdown","touchstart","touchmove","wheel","keydown"])addEventListener(e,Q,{passive:!0});addEventListener("visibilitychange",()=>!document.hidden&&A(!0)),ye();let Z=0,X=0,D=0,F=0;addEventListener("pointermove",(e)=>{Z=e.clientX/innerWidth*2-1,X=1-e.clientY/innerHeight*2,Q(),A()});let z=null,J=new Map,pe=(e,t)=>{if(!z||z.state!=="running")return;if(!J.has(e)){let r=z.createGain();r.gain.value=0,r.connect(z.destination),J.set(e,{g:r,s:e.ses(z,r)})}for(let[r,{g:s,s:u}]of J)if(s.gain.setTargetAtTime(r===e?0.5:0,z.currentTime,0.5),r===e)u.tik(t)},qe=(e,t)=>{if(c.classList.toggle(`${e}siz`,!t),document.querySelector(`[data-katman=${e}]`).setAttribute("aria-pressed",String(t)),A(!0),e!=="ses")return;if(t)(z??=new AudioContext).resume().then(()=>A());else z?.suspend()};for(let e of document.querySelectorAll("[data-katman]"))e.onclick=()=>qe(e.dataset.katman,e.getAttribute("aria-pressed")!=="true");let C=-1,I=(e)=>{B=z?.state==="running";let t=m?m[1]:x?5:e/1000,r=Math.min(0.1,(e-T)/1000);if(e>T)me=Math.min(100,e-T);if(T=e,g>=0)return void Pe(t,r);let s=t,u=m?m[0]:Math.max(0,Math.min(w.length-1,scrollY/Y())),h=Math.min(Math.floor(u),Math.max(0,w.length-2)),d=u-h,y=Math.round(u);if(y!==C){C=y,w.forEach((p,M)=>p.classList.toggle("burada",M===y)),Re.forEach((p,M)=>M===y?p.setAttribute("aria-current","true"):p.removeAttribute("aria-current"));let S=n[y]?.tarih;history.replaceState(null,"",`${location.pathname}${location.search}${S?`#${S}`:""}`)}pe(i[y],s),fe(),he(b(h),s,d,s,0)},Pe=(e,t)=>{let{sahneler:r,an:s}=o[g],u=ke(),h=q!==null?Number(q):Math.max(0,Math.min(u.length-1,scrollY/Y())),d=Math.min(Math.floor(h),u.length-2),y=Math.round(h);if(y!==C)C=y,u.forEach((j,H)=>j.classList.toggle("burada",H===y));c.style.setProperty("--s",String(h/(u.length-1)));let S=s[d],p=s[d+1],M=e;if(typeof S==="number"&&typeof p==="number"){let j=h-d,H=S+(p-S)*j*j*(3-2*j);O=m||x?H:O+(H-O)*Math.min(1,t*2.4),B||=Math.abs(H-O)>0.001,M=O}let Se=r[d],we=r[d+1];pe(r[y],M),fe(),he(v(Se,we),M,Se===we?0:h-d,e,h/(u.length-1))},fe=()=>{D+=(Z-D)*0.04,F+=(X-F)*0.04,B||=Math.abs(Z-D)+Math.abs(X-F)>0.001},he=(e,t,r,s,u)=>{let h=c.classList.contains("ortamsiz"),d=h?"-":`${[t,r,e.canli?s:0,u,m?0:D,m?0:F].map(Math.fround).join()}|${L}x${_}`,y=!W&&d===le&&e===ce;if(!h&&(!y||m))Le(e,t,r,s,u);if(le=d,ce=e,W=!1,y&&!m&&z?.state!=="running")U=!0;else Ee()},Le=({gok:e,toz:t},r,s,u,h)=>{let d=L/_,y=({p:S,u:p})=>{if(a.useProgram(S),a.uniform1f(p.uT,r),a.uniform1f(p.uM,s),a.uniform1f(p.uAs,d),a.uniform1f(p.uH,_),a.uniform1f(p.uL,u),a.uniform1f(p.uS,h),a.uniform2f(p.uP,m?0:D,m?0:F),d>1)a.uniform2f(p.uC,d*0.2,0.06);else a.uniform2f(p.uC,0,0.2)};a.viewport(0,0,L,_),a.depthMask(!0),a.clear(a.DEPTH_BUFFER_BIT),a.disable(a.DEPTH_TEST),a.disable(a.BLEND),y(e),a.uniform2f(e.u.uR,L,_),a.drawArrays(a.TRIANGLES,0,3),a.enable(a.DEPTH_TEST),a.depthFunc(a.LEQUAL),y(t),a.uniform1i(t.u.uPass,0),a.drawArrays(a.POINTS,0,ae),a.depthMask(!1),a.enable(a.BLEND),a.blendFunc(a.ONE,a.ONE_MINUS_SRC_ALPHA),a.uniform1i(t.u.uPass,1),a.drawArrays(a.POINTS,0,ae)},V=(e,t=0)=>{if(g=e,C=-1,c.classList.toggle("hikayede",e>=0),se.forEach((r,s)=>r?.toggleAttribute("hidden",s!==e)),e>=0)O=o[e].an[t]??0;A(!0)},be=(e)=>{c.classList.add("perde"),setTimeout(()=>{e(),requestAnimationFrame(()=>c.classList.remove("perde"))},x?0:380)},ge=(e)=>scrollTo({top:e*Y(),behavior:"instant"}),ve=(e)=>be(()=>{V(e),ge(0)}),xe=()=>{let e=g;be(()=>{V(-1),ge(e)})},ee=()=>location.hash.slice(1).split("/");for(let e of document.querySelectorAll("[data-gir]"))e.onclick=()=>{history.pushState(null,"",`${location.pathname}${location.search}#${e.dataset.gir}/hikaye`),ve(n.findIndex((t)=>t?.tarih===e.dataset.gir))};for(let e of document.querySelectorAll("[data-cik]"))e.onclick=()=>{history.replaceState(null,"",`${location.pathname}${location.search}#${n[g].tarih}`),xe()};if(addEventListener("popstate",()=>{let[e,t]=ee(),r=n.findIndex((s)=>s?.tarih===e);if(t&&r>=0&&g<0)ve(r);else if(!t&&g>=0)xe()}),m&&q!==null)V(m[0],Number(q));else if(ee()[1]&&!m)V(n.findIndex((e)=>e?.tarih===ee()[0]));let ze=window.requestIdleCallback??((e)=>setTimeout(e,300));if(addEventListener("scrollend",()=>g<0&&ze(()=>void b(Math.min(C,Math.max(0,w.length-2))))),m)document.body.style.setProperty("--kay",String(-Number(q??m[0])));else if(location.hash&&g<0)document.querySelector(`section[data-gun="${location.hash.slice(1)}"]`)?.scrollIntoView({behavior:"instant"});requestAnimationFrame(I),ze(()=>void b(Math.min(1,Math.max(0,w.length-2))));let De=(e)=>{let t=g<0?w:ke();t[Math.max(0,Math.min(t.length-1,C+e))].scrollIntoView({behavior:"smooth"})};addEventListener("keydown",(e)=>{if(e.target instanceof HTMLTextAreaElement)return;if(e.key==="Escape"&&g>=0)document.querySelector("[data-cik]").click();if(e.key==="ArrowDown"||e.key==="ArrowUp")e.preventDefault(),De(e.key==="ArrowDown"?1:-1)})}var Ce={glsl:`
+}`;function aa(e,i,r){let d=document.querySelector("canvas"),a=d.getContext("webgl2",{antialias:!1,alpha:!1,powerPreference:"high-performance"}),m=document.documentElement;if(!a)return void m.classList.add("ortamsiz");let k=(t,c)=>{let p=a.createProgram();for(let[g,_]of[[a.VERTEX_SHADER,t],[a.FRAGMENT_SHADER,c]]){let h=a.createShader(g);if(a.shaderSource(h,_),a.compileShader(h),a.attachShader(p,h),!a.getShaderParameter(h,a.COMPILE_STATUS)&&!a.isContextLost())throw Error(a.getShaderInfoLog(h)??"gölgelendirici derlenmedi")}a.linkProgram(p);let v={};for(let g of["uT","uM","uAs","uH","uC","uP","uPass","uR","uL","uS"])v[g]=a.getUniformLocation(p,g);return{p,u:v}},l=new Map,s=(t,c)=>{let p=l.get(t)??new Map;l.set(t,p);let v=p.get(c)??{gok:k(Ca,Ma(t.glsl,c.glsl)),toz:k($a(t.glsl,c.glsl),Ta),canli:/\buL\b/.test(`${t.glsl}
+${c.glsl}`)};return p.set(c,v),v},n=(t)=>s(i[t],i[Math.min(t+1,i.length-1)]);a.bindVertexArray(a.createVertexArray());let u=matchMedia("(prefers-reduced-motion: reduce)").matches,o=new URLSearchParams(location.search).get("an")?.split(":").map(Number),S=new URLSearchParams(location.search).get("h"),q=[...document.querySelectorAll("main>section")],O=()=>(document.querySelector("article:not([hidden]) section")??q[0]).offsetHeight||innerHeight,Pe=r.map((t,c)=>document.querySelector(`article[data-gun="${e[c]?.tarih}"]`)),A=-1,G=0,B=0,pe=!1,ye=!0,Ie="",De=null,Fe=16.666666666666668,He=33.333333333333336,xa=600,Ge=-1/0,ie=!1,W=0,za=()=>{if(!(He>0&&!o&&!ie&&performance.now()-Ge>xa))return void requestAnimationFrame(J);W=setTimeout(()=>{W=0,requestAnimationFrame(J)},Math.max(0,B+He-4-performance.now()))},fe=()=>{if(Ge=performance.now(),!W)return;clearTimeout(W),W=0,requestAnimationFrame(J)},D=(t=!1)=>{if(ye||=t,!pe)return;pe=!1,requestAnimationFrame((c)=>{B=c-Fe,J(c)})},Be=()=>[...Pe[A].querySelectorAll("section")],Sa=[...document.querySelectorAll("nav a")],Z=0,K=0,Ke=()=>{let t=Math.min(devicePixelRatio,1.6);Z=d.width=Math.round(innerWidth*t),K=d.height=Math.round(innerHeight*t)};addEventListener("resize",()=>{Ke(),D(!0)}),addEventListener("scroll",()=>{fe(),D()},{passive:!0});for(let t of["pointerdown","touchstart","touchmove","wheel","keydown"])addEventListener(t,fe,{passive:!0});addEventListener("visibilitychange",()=>!document.hidden&&D(!0)),Ke();let ve=0,ge=0,Q=0,X=0;addEventListener("pointermove",(t)=>{ve=t.clientX/innerWidth*2-1,ge=1-t.clientY/innerHeight*2,fe(),D()});let R=null,he=new Map,Ve=(t,c)=>{if(!R||R.state!=="running")return;if(!he.has(t)){let p=R.createGain();p.gain.value=0,p.connect(R.destination),he.set(t,{g:p,s:t.ses(R,p)})}for(let[p,{g:v,s:g}]of he)if(v.gain.setTargetAtTime(p===t?0.5:0,R.currentTime,0.5),p===t)g.tik(c)},_a=(t,c)=>{if(m.classList.toggle(`${t}siz`,!c),document.querySelector(`[data-katman=${t}]`).setAttribute("aria-pressed",String(c)),D(!0),t!=="ses")return;if(c)(R??=new AudioContext).resume().then(()=>D());else R?.suspend()};for(let t of document.querySelectorAll("[data-katman]"))t.onclick=()=>_a(t.dataset.katman,t.getAttribute("aria-pressed")!=="true");let F=-1,J=(t)=>{ie=R?.state==="running";let c=o?o[1]:u?5:t/1000,p=Math.min(0.1,(t-B)/1000);if(t>B)Fe=Math.min(100,t-B);if(B=t,A>=0)return void qa(c,p);let v=c,g=o?o[0]:Math.max(0,Math.min(q.length-1,scrollY/O())),_=Math.min(Math.floor(g),Math.max(0,q.length-2)),h=g-_,x=Math.round(g);if(x!==F){F=x,q.forEach((z,H)=>z.classList.toggle("burada",H===x)),Sa.forEach((z,H)=>H===x?z.setAttribute("aria-current","true"):z.removeAttribute("aria-current"));let j=e[x]?.tarih;history.replaceState(null,"",`${location.pathname}${location.search}${j?`#${j}`:""}`)}Ve(i[x],v),Ne(),Ye(n(_),v,h,v,0)},qa=(t,c)=>{let{sahneler:p,an:v}=r[A],g=Be(),_=S!==null?Number(S):Math.max(0,Math.min(g.length-1,scrollY/O())),h=Math.min(Math.floor(_),g.length-2),x=Math.round(_);if(x!==F)F=x,g.forEach((ee,ae)=>ee.classList.toggle("burada",ae===x));m.style.setProperty("--s",String(_/(g.length-1)));let j=v[h],z=v[h+1],H=t;if(typeof j==="number"&&typeof z==="number"){let ee=_-h,ae=j+(z-j)*ee*ee*(3-2*ee);G=o||u?ae:G+(ae-G)*Math.min(1,c*2.4),ie||=Math.abs(ae-G)>0.001,H=G}let Je=p[h],ea=p[h+1];Ve(p[x],H),Ne(),Ye(s(Je,ea),H,Je===ea?0:_-h,t,_/(g.length-1))},Ne=()=>{Q+=(ve-Q)*0.04,X+=(ge-X)*0.04,ie||=Math.abs(ve-Q)+Math.abs(ge-X)>0.001},Ye=(t,c,p,v,g)=>{let _=m.classList.contains("ortamsiz"),h=_?"-":`${[c,p,t.canli?v:0,g,o?0:Q,o?0:X].map(Math.fround).join()}|${Z}x${K}`,x=!ye&&h===Ie&&t===De;if(!_&&(!x||o))wa(t,c,p,v,g);if(Ie=h,De=t,ye=!1,x&&!o&&R?.state!=="running")pe=!0;else za()},wa=({gok:t,toz:c},p,v,g,_)=>{let h=Z/K,x=({p:j,u:z})=>{if(a.useProgram(j),a.uniform1f(z.uT,p),a.uniform1f(z.uM,v),a.uniform1f(z.uAs,h),a.uniform1f(z.uH,K),a.uniform1f(z.uL,g),a.uniform1f(z.uS,_),a.uniform2f(z.uP,o?0:Q,o?0:X),h>1)a.uniform2f(z.uC,h*0.2,0.06);else a.uniform2f(z.uC,0,0.2)};a.viewport(0,0,Z,K),a.depthMask(!0),a.clear(a.DEPTH_BUFFER_BIT),a.disable(a.DEPTH_TEST),a.disable(a.BLEND),x(t),a.uniform2f(t.u.uR,Z,K),a.drawArrays(a.TRIANGLES,0,3),a.enable(a.DEPTH_TEST),a.depthFunc(a.LEQUAL),x(c),a.uniform1i(c.u.uPass,0),a.drawArrays(a.POINTS,0,xe),a.depthMask(!1),a.enable(a.BLEND),a.blendFunc(a.ONE,a.ONE_MINUS_SRC_ALPHA),a.uniform1i(c.u.uPass,1),a.drawArrays(a.POINTS,0,xe)},oe=(t,c=0)=>{if(A=t,F=-1,m.classList.toggle("hikayede",t>=0),Pe.forEach((p,v)=>p?.toggleAttribute("hidden",v!==t)),t>=0)G=r[t].an[c]??0;D(!0)},Ue=(t)=>{m.classList.add("perde"),setTimeout(()=>{t(),requestAnimationFrame(()=>m.classList.remove("perde"))},u?0:380)},We=(t)=>scrollTo({top:t*O(),behavior:"instant"}),Ze=(t)=>Ue(()=>{oe(t),We(0)}),Qe=()=>{let t=A;Ue(()=>{oe(-1),We(t)})},be=()=>location.hash.slice(1).split("/");for(let t of document.querySelectorAll("[data-gir]"))t.onclick=()=>{history.pushState(null,"",`${location.pathname}${location.search}#${t.dataset.gir}/hikaye`),Ze(e.findIndex((c)=>c?.tarih===t.dataset.gir))};for(let t of document.querySelectorAll("[data-cik]"))t.onclick=()=>{history.replaceState(null,"",`${location.pathname}${location.search}#${e[A].tarih}`),Qe()};if(addEventListener("popstate",()=>{let[t,c]=be(),p=e.findIndex((v)=>v?.tarih===t);if(c&&p>=0&&A<0)Ze(p);else if(!c&&A>=0)Qe()}),o&&S!==null)oe(o[0],Number(S));else if(be()[1]&&!o)oe(e.findIndex((t)=>t?.tarih===be()[0]));let Xe=window.requestIdleCallback??((t)=>setTimeout(t,300));if(addEventListener("scrollend",()=>A<0&&Xe(()=>void n(Math.min(F,Math.max(0,q.length-2))))),o)document.body.style.setProperty("--kay",String(-Number(S??o[0])));else if(location.hash&&A<0)document.querySelector(`section[data-gun="${location.hash.slice(1)}"]`)?.scrollIntoView({behavior:"instant"});requestAnimationFrame(J),Xe(()=>void n(Math.min(1,Math.max(0,q.length-2))));let Aa=(t)=>{let c=A<0?q:Be();c[Math.max(0,Math.min(c.length-1,F+t))].scrollIntoView({behavior:"smooth"})};addEventListener("keydown",(t)=>{if(t.target instanceof HTMLTextAreaElement)return;if(t.key==="Escape"&&A>=0)document.querySelector("[data-cik]").click();if(t.key==="ArrowDown"||t.key==="ArrowUp")t.preventDefault(),Aa(t.key==="ArrowDown"?1:-1)})}var ta={glsl:`
 float soz_S(float t){return .3+.7*smoothstep(.25,.75,vn(vec2(t*1.7,3.)))*(.55+.45*vn(vec2(t*6.,9.)));}
 vec3 sky_S(vec2 uv,float t){
  float g=exp(-dot(uv*vec2(.7,1.5),uv*vec2(.7,1.5))*5.);
@@ -228,7 +273,102 @@ void form_S(float i,vec4 r,float t,out vec3 p,out float s,out vec4 c,out float k
  s=.030+.020*a; k=0.;
  float on=1.-n/L;
  c=vec4(mix(vec3(.36,.30,.66),vec3(.93,.88,1.),clamp(a*1.3,0.,1.)),(.34+1.1*clamp(a,0.,1.))*(.35+.65*on)*smoothstep(1.,.8,abs(x)));
-}`,isik:"#cfc2ff",ses:(n,i)=>{let o=n.createBiquadFilter();o.type="bandpass",o.Q.value=1.4;let l=n.createGain();return N(n).connect(o).connect(l).connect(i),{tik:(a)=>{o.frequency.setTargetAtTime(320+180*Math.sin(a*2.1)+90*Math.sin(a*5.3),n.currentTime,0.08),l.gain.setTargetAtTime(0.12+0.1*Math.max(0,Math.sin(a*1.3)),n.currentTime,0.15)}}}};var E={glsl:`
+}`,isik:"#cfc2ff",ses:(e,i)=>{let r=e.createBiquadFilter();r.type="bandpass",r.Q.value=1.4;let d=e.createGain();return T(e).connect(r).connect(d).connect(i),{tik:(a)=>{r.frequency.setTargetAtTime(320+180*Math.sin(a*2.1)+90*Math.sin(a*5.3),e.currentTime,0.08),d.gain.setTargetAtTime(0.12+0.1*Math.max(0,Math.sin(a*1.3)),e.currentTime,0.15)}}}};var te=21,E=[2.2,3.8,16.6,18.6],na=4,Se=[8,9.3],_e=9.7,qe=11.6,we=12.4,Ae=16,ia=16.3,oa=6.4,ra={isik:"#cfe3ff",glsl:`
+float a_S(float t){return mod(t,${te}.);}
+float boy_S(){return min(.25,.235*uAs);}
+float kutu_S(vec2 p,vec2 b,float r){vec2 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,q.y),0.)-r;}
+float sis_S(float a){return smoothstep(${f(E[0])},${f(E[1])},a)*(1.-smoothstep(${f(E[2])},${f(E[3])},a));}
+float uzar_S(float a){return smoothstep(${f(Se[0])},${f(Se[1])},a);}
+// ax_S · arabanın yoldaki yeri: gelir, çizgide durur, kalkar · j=0 birinci araba (siste iki kez kıpırdar), j=1 ikinci
+float ax_S(float a,float j){
+ float gel=j<.5?.3:${f(we)},kalk=j<.5?${f(_e)}:${f(ia)};
+ float v=clamp((a-gel)/2.,0.,1.);
+ float x=mix(-4.8,-1.25,1.-(1.-v)*(1.-v));
+ if(j<.5)x+=.1*smoothstep(4.7,5.1,a)+.1*smoothstep(6.6,7.,a);
+ float g=clamp((a-kalk)/2.6,0.,1.);
+ return x+7.*g*g;
+}
+vec3 araba_S(vec3 c,vec2 p,float x,float fren,float e){
+ vec2 q=p-vec2(x,-1.15);
+ float govde=kutu_S(q-vec2(0.,.27),vec2(.64,.15),.09);
+ float kabin=kutu_S(q-vec2(-.1,.47),vec2(.34,.14),.12);
+ float d=min(govde,kabin);
+ c*=1.-.6*dolgu(length(q*vec2(1.,5.))-.75,.2);
+ c=mix(c,vec3(.03,.034,.045)+vec3(.05,.055,.07)*smoothstep(.36,.62,q.y),dolgu(d,e));
+ c+=vec3(.16,.18,.22)*exp(-abs(d)*70.)*step(.2,q.y);
+ float cam=kutu_S(q-vec2(-.1,.485),vec2(.27,.085),.07);
+ c=mix(c,vec3(.075,.095,.13),dolgu(cam,e));
+ c=mix(c,vec3(.03,.034,.045),dolgu(abs(q.x+.1)-.018,e)*dolgu(cam,e));
+ float teker=min(length(q-vec2(-.4,.115)),length(q-vec2(.4,.115)))-.118;
+ c=mix(c,vec3(.008),dolgu(teker,e));
+ c+=vec3(.1)*exp(-abs(teker+.065)*70.);
+ vec2 f=q-vec2(.62,.28);
+ c+=vec3(1.6,1.4,1.)*exp(-length(f)*24.)*1.4;
+ if(f.x>0.)c+=vec3(.9,.8,.56)*exp(-abs(f.y+.14*f.x)/(.05+.2*f.x)*1.5)*exp(-f.x*.7)*.38;
+ vec2 s=q-vec2(-.63,.3);
+ c+=vec3(1.7,.1,.05)*exp(-length(s)*28.)*(.3+1.1*fren);
+ return c;
+}
+vec3 sky_S(vec2 uv,float t){
+ float a=a_S(t),boy=boy_S(),e=1.1/(uH*boy);
+ vec2 p=(uv-uC)/boy;
+ float sis=sis_S(a),uz=uzar_S(a);
+ // Alacakaranlık kavşak: üstte lacivert, ufukta sönmüş turuncu, uzakta binalar.
+ vec3 c=mix(vec3(.30,.125,.06),vec3(.02,.028,.085),smoothstep(-1.2,2.3,p.y))+vec3(.17,.05,.02)*exp(-abs(p.y+.9)*1.5);
+ float kol=floor(p.x*1.55+40.);
+ float bh=-.6+1.15*h1(kol*1.7)+.35*h1(kol*5.1);
+ float bina=dolgu(p.y-bh,e*2.);
+ c=mix(c,vec3(.014,.016,.034),bina*.93);
+ vec2 g=vec2(p.x*6.2,p.y*5.);
+ float yan=step(.74,h2(floor(g)+3.))*step(.22,fract(g.x))*step(fract(g.x),.78)*step(.28,fract(g.y))*step(fract(g.y),.72);
+ c+=vec3(.55,.36,.13)*yan*bina*.5;
+ // Islak yol ve kaldırım çizgisi.
+ float yol=dolgu(p.y+1.15,e);
+ c=mix(c,vec3(.02,.022,.03)*(.8+.5*fbm(p*vec2(3.,18.)))+vec3(.05,.02,.01)*exp((p.y+1.15)*1.2),yol);
+ c+=vec3(.11,.1,.09)*exp(-abs(p.y+1.15)*70.);
+ // Direk ve lamba kutusu: tek gözden üç göze uzar.
+ vec2 L=vec2(.62,.34);
+ float hh=mix(.3,.72,uz);
+ float alt=L.y-hh;
+ float direk=kutu_S(p-vec2(L.x,(alt-1.15)*.5),vec2(.045,(alt+1.15)*.5),.01);
+ c=mix(c,vec3(.05,.055,.065),dolgu(direk,e));
+ c+=vec3(.2,.22,.26)*exp(-abs(direk)*80.)*.5;
+ float ku=kutu_S(p-L,vec2(.3,hh),.1);
+ c=mix(c,vec3(.02,.022,.028),dolgu(ku,e));
+ c+=vec3(.22,.24,.28)*exp(-abs(ku)*80.)*.7;
+ float gec1=smoothstep(${f(na-0.15)},${f(na+0.15)},a);
+ float dur2=smoothstep(${f(qe-0.15)},${f(qe+0.15)},a)-smoothstep(${f(Ae-0.15)},${f(Ae+0.15)},a);
+ vec3 K=vec3(3.4,.25,.1),Y=vec3(.1,1.9,.6);
+ vec3 yanan=vec3(0.);
+ for(int j=0;j<3;j++){
+  vec2 m=p-L-vec2(0.,(1.-float(j))*.45);
+  float d=length(m)-.17;
+  float var=j==1?1.:uz;
+  vec3 isi=j==0?K*dur2*uz:j==1?(K*(1.-gec1)+Y*gec1)*(1.-uz):Y*(1.-dur2)*uz;
+  c=mix(c,vec3(.04,.045,.05)+.035*smoothstep(.12,-.17,m.y),dolgu(d,e)*var);
+  float sip=max(abs(length(m-vec2(0.,.015))-.205)-.02,-m.y-.03);
+  c=mix(c,vec3(.01),dolgu(sip,e)*var);
+  float dis=max(d,0.);
+  c+=isi*(dolgu(d,e)*(.7+.4*vn(m*38.))+.5*exp(-dis*5.5)+.11*exp(-dis*1.3));
+  yanan+=isi;
+ }
+ c+=yanan*.2*yol*exp(-abs(p.x-L.x+.03*sin(p.y*42.))*4.2)*exp((p.y+1.15)*.9);
+ // Arabalar direğin önünden geçer.
+ if(a<${f(_e+2.8)})c=araba_S(c,p,ax_S(a,0.),step(2.2,a)*step(a,${f(_e)}),e);
+ if(a>${f(we)})c=araba_S(c,p,ax_S(a,1.),step(${f(we+1.9)},a)*step(a,${f(ia)}),e);
+ // Sis rengi çeker: parlaklık kalır, kırmızı ile yeşil ayırt edilmez.
+ c=mix(c,vec3(dot(c,vec3(.3,.59,.11)))*vec3(.95,1.,1.06),sis*.965);
+ float duman=fbm(p*vec2(.7,1.1)+vec2(a*.11,0.))*.6+fbm(p*2.3-vec2(a*.07,.3))*.4;
+ c=mix(c,vec3(.2,.22,.25)*(.45+duman),sis*.3);
+ float son=smoothstep(0.,.6,a)*(1.-smoothstep(${f(te-1)},${f(te-0.2)},a));
+ return c*son*(1.-.92*smoothstep(1.5,2.9,length((p-vec2(0.,-.1))*vec2(.72,.82))));
+}
+void form_S(float i,vec4 r,float t,out vec3 p,out float s,out vec4 c,out float k){
+ float a=a_S(t);
+ vec2 q=vec2((r.x*2.-1.)*2.8+.25*sin(t*.2+r.z*6.),-1.1+fract(r.y+t*.012*(.4+r.w))*3.2);
+ p=vec3((uC+boy_S()*q)*W,0.);s=i<1300.?.03+.05*r.z:0.;k=0.;
+ c=vec4(.75,.82,.9,sis_S(a)*.045*r.w);
+}`,ses:(e,i)=>{let r=e.createBiquadFilter(),d=e.createGain();r.type="lowpass",r.frequency.value=420,d.gain.value=0,T(e).connect(r).connect(d).connect(i);let a=(l,s,n)=>{let u=Math.max(0,Math.min(1,(n-l)/(s-l)));return u*u*(3-2*u)},m=(l,s,n,u)=>{let o=e.createOscillator(),S=e.createGain();o.frequency.value=l,S.gain.setValueAtTime(n,u),S.gain.exponentialRampToValueAtTime(0.0001,u+s),o.connect(S).connect(i),o.start(),o.stop(u+s+0.01)},k=0;return{tik:(l)=>{let s=l%te,n=e.currentTime;d.gain.setTargetAtTime(0.05+0.2*a(E[0],E[1],s)*(1-a(E[2],E[3],s)),n,0.3);let u=s>k&&s-k<0.25;if(u&&s>=Se[1]&&s<te-1){let o=s<qe||s>=Ae,S=o?0.25:1;if(Math.floor(s/S)!==Math.floor(k/S))m(o?1480:980,0.07,0.05,n)}if(u&&k<oa&&s>=oa)m(415,0.38,0.06,n),m(523,0.38,0.05,n);k=s}}}};var V={glsl:`
 vec3 sky_S(vec2 uv,float t){
  vec3 c=mix(vec3(.030,.014,.052),vec3(.008,.007,.026),smoothstep(-.5,.5,uv.y));
  c+=exp(-length((uv-uC)*vec2(.7,1.))*3.2)*vec3(.16,.075,.035);
@@ -258,7 +398,150 @@ void form_S(float i,vec4 r,float t,out vec3 p,out float s,out vec4 c,out float k
   p=vec3((fract(r.x+t*.004*(r.w-.5))*2.-1.)*g*max(uAs,1.),(fract(r.y+t*.006*(.3+r.w))*2.-1.)*g,z);
   s=.010+.012*r.w;k=0.;c=vec4(1.,.76,.42,r.w>.82?.42*(.5+.5*sin(t*.8+i)):.05);
  }
-}`,isik:"#ffd27a",ses:(n,i)=>{let o=0,l=[392,440,523.25,587.33,659.25,783.99,880];return{tik:(a)=>{if(a<o)return;o=a+0.9+Math.random()*1.8;let c=n.createOscillator(),k=n.createGain(),f=n.currentTime;c.frequency.value=l[Math.floor(Math.random()*l.length)],k.gain.setValueAtTime(0.0001,f),k.gain.exponentialRampToValueAtTime(0.16,f+0.02),k.gain.exponentialRampToValueAtTime(0.0001,f+3.2),c.connect(k).connect(i),c.start(f),c.stop(f+3.3)}}}};var Me={red:{name:"kırmızı",hex:"#FF453A",macos:"systemRed",basic:"31"},orange:{name:"turuncu",hex:"#FF9F0A",macos:"systemOrange"},yellow:{name:"sarı",hex:"#FFD60A",macos:"systemYellow",basic:"33"},green:{name:"yeşil",hex:"#32D74B",macos:"systemGreen",basic:"32"},changeAdded:{name:"eklenen satır",hex:"#34D399"},changeRemoved:{name:"silinen satır",hex:"#F87171"},mint:{name:"nane",hex:"#63E6E2",macos:"systemMint"},teal:{name:"deniz mavisi",hex:"#40C8E0",macos:"systemTeal"},cyan:{name:"camgöbeği",hex:"#64D2FF",macos:"systemCyan",basic:"36"},blue:{name:"mavi",hex:"#0A84FF",macos:"systemBlue",basic:"34"},indigo:{name:"çivit",hex:"#5E5CE6",macos:"systemIndigo"},purple:{name:"mor",hex:"#BF5AF2",macos:"systemPurple"},fuchsia:{name:"fuşya",hex:"#E040A0"},pink:{name:"pembe",hex:"#FF375F",macos:"systemPink"},brown:{name:"kahverengi",hex:"#AC8E68",macos:"systemBrown"},gray:{name:"gri",hex:"#98989D",macos:"systemGray",basic:"2"}};var te=19,ie=[[0.25,2.05],[10.1,12.15]],G=[2.88,3.88,13.05,14.05],Oe={isik:Me.orange.hex,glsl:`
+}`,isik:"#ffd27a",ses:(e,i)=>{let r=0,d=[392,440,523.25,587.33,659.25,783.99,880];return{tik:(a)=>{if(a<r)return;r=a+0.9+Math.random()*1.8;let m=e.createOscillator(),k=e.createGain(),l=e.currentTime;m.frequency.value=d[Math.floor(Math.random()*d.length)],k.gain.setValueAtTime(0.0001,l),k.gain.exponentialRampToValueAtTime(0.16,l+0.02),k.gain.exponentialRampToValueAtTime(0.0001,l+3.2),m.connect(k).connect(i),m.start(l),m.stop(l+3.3)}}}};var P={red:{name:"kırmızı",hex:"#FF453A",macos:"systemRed",basic:"31"},orange:{name:"turuncu",hex:"#FF9F0A",macos:"systemOrange"},yellow:{name:"sarı",hex:"#FFD60A",macos:"systemYellow",basic:"33"},green:{name:"yeşil",hex:"#32D74B",macos:"systemGreen",basic:"32"},changeAdded:{name:"eklenen satır",hex:"#34D399"},changeRemoved:{name:"silinen satır",hex:"#F87171"},mint:{name:"nane",hex:"#63E6E2",macos:"systemMint"},teal:{name:"deniz mavisi",hex:"#40C8E0",macos:"systemTeal"},cyan:{name:"camgöbeği",hex:"#64D2FF",macos:"systemCyan",basic:"36"},blue:{name:"mavi",hex:"#0A84FF",macos:"systemBlue",basic:"34"},indigo:{name:"çivit",hex:"#5E5CE6",macos:"systemIndigo"},purple:{name:"mor",hex:"#BF5AF2",macos:"systemPurple"},fuchsia:{name:"fuşya",hex:"#E040A0"},pink:{name:"pembe",hex:"#FF375F",macos:"systemPink"},brown:{name:"kahverengi",hex:"#AC8E68",macos:"systemBrown"},gray:{name:"gri",hex:"#98989D",macos:"systemGray",basic:"2"}};var re=21,sa=1.6,N=2.4,I=[3,4.2,4.9],se=[5.2,6.6,9.8],$e=[6.6,7.4],le=[8,8.6],Ra=8.9,la=[10.2,11.6],ce=[11.8,13.4],me=13.5,y=f,C={isik:P.mint.hex,glsl:`
+float a_S(float t){return mod(t,${re}.);}
+float boy_S(){return min(.25,.235*uAs);}
+float kutu_S(vec2 p,vec2 b,float r){vec2 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,q.y),0.)-r;}
+// eski_S · telli ampulün yanışı: titrer, sonra söner
+float eski_S(float a){
+ if(a>=${y(N)})return 0.;
+ return .55*(a<${y(sa)}?1.:.3+.7*step(.45,h1(floor(a*15.))));
+}
+float yeni_S(float a){return smoothstep(${y(me)},${y(me+0.25)},a);}
+// ampul_S · duydaki ampulün hâli: tur 0 eski telli · 1 iğneli · 2 aynı dişli LED; dy yükseklik, egim yatış, ph vida dişinin dönüşü
+void ampul_S(float a,out float tur,out float dy,out float egim,out float ph){
+ egim=0.;ph=0.;
+ if(a<${y(I[2])}){
+  tur=0.;float s=smoothstep(${y(I[0])},${y(I[1])},a);
+  dy=.25*s+3.4*smoothstep(${y(I[1])},${y(I[2])},a);ph=-12.566*s;
+ }else if(a<${y(se[2])}){
+  tur=1.;
+  dy=3.4*(1.-smoothstep(${y(se[0])},${y(se[1])},a));
+  for(int j=0;j<2;j++){float dt=a-(j==0?${y($e[0])}:${y($e[1])});if(dt>0.)dy+=.05*abs(sin(dt*13.))*exp(-dt*7.);}
+  egim=.11*sin((a-6.9)*11.)*smoothstep(6.9,7.1,a)*(1.-smoothstep(7.7,7.9,a))+.3*smoothstep(${y(le[0])},${y(le[1])},a);
+  dy+=3.4*smoothstep(${y(Ra)},${y(se[2])},a);
+ }else{
+  tur=2.;float s=smoothstep(${y(ce[0])},${y(ce[1])},a);
+  dy=.25+3.2*(1.-smoothstep(${y(la[0])},${y(la[1])},a))-.25*s;ph=12.566*s;
+ }
+}
+float armut_S(vec2 q){
+ float bas=length(q-vec2(0.,.8))-.4;
+ float boyun=kutu_S(q-vec2(0.,.42),vec2(.15,.16),.02);
+ float h=clamp(.5+.5*(boyun-bas)/.16,0.,1.);
+ return mix(boyun,bas,h)-.16*h*(1.-h);
+}
+// dis_S · vida dişli taban: eskide ∧ yenide aynı ölçü
+vec3 dis_S(vec3 c,vec2 q,float ph,vec3 aydin,float e){
+ float d=kutu_S(q-vec2(0.,.125),vec2(.155,.175),.015);
+ float s=sin((q.y-.22*q.x)*58.+ph);
+ vec3 m=mix(vec3(.32,.33,.35),vec3(1.,.98,.92),.5+.5*s)*(.55+.55*cos(q.x*7.));
+ c=mix(c,m*(.35+aydin),dolgu(d,e));
+ c+=vec3(.5)*exp(-abs(d)*90.)*aydin*.3;
+ float yal=kutu_S(q-vec2(0.,-.07),vec2(.09,.03),.02);
+ return mix(c,vec3(.02)+.15*aydin*vec3(.8,.6,.3)*dolgu(length(q-vec2(0.,-.1))-.03,e),dolgu(yal,e));
+}
+vec3 cam_S(vec3 c,vec2 q,float a,float tur,float ph,float yan,vec3 aydin,float e){
+ if(tur>1.5){
+  float d=armut_S(q);
+  vec3 sut=vec3(.8,.79,.76)*(.12+aydin*.55)*(.75+.35*smoothstep(1.2,.3,q.y));
+  sut+=vec3(3.4,2.95,2.3)*yan*(.8+.25*smoothstep(.2,.9,q.y));
+  c=mix(c,sut,dolgu(d,e));
+  c+=vec3(1.,.86,.62)*yan*(.9*exp(-max(d,0.)*5.)+.25*exp(-max(d,0.)*1.4));
+  c+=vec3(.7)*exp(-abs(d+.01)*80.)*(.1+.3*aydin.r)*(1.-yan);
+  return dis_S(c,q,ph,aydin,e);
+ }
+ if(tur<.5){
+  float d=armut_S(q);
+  vec3 ic=mix(c*.8,vec3(1.,.55,.18)*1.3,.5*yan);
+  c=mix(c,ic+vec3(.04,.045,.05),dolgu(d,e));
+  c+=vec3(.75,.8,.85)*exp(-abs(d+.012)*70.)*(.15+.35*aydin.r);
+  c+=vec3(1.)*exp(-length((q-vec2(-.17,.98))*vec2(1.,1.6))*22.)*(.2+.6*aydin.r);
+  // destek telleri ∧ zikzak tel
+  float tel=1e3;
+  for(int j=0;j<2;j++){float sx=j==0?-1.:1.;vec2 u=q-vec2(.05*sx,.32);vec2 v=vec2(.08*sx,.38);float h=clamp(dot(u,v)/dot(v,v),0.,1.);tel=min(tel,length(u-v*h)-.006);}
+  float zik=max(abs(q.y-.71-.025*sin(q.x*70.))-.008,abs(q.x)-.13);
+  float sicak=yan+.7*exp(-max(a-${y(N)},0.)*6.)*step(${y(N)},a)*step(a,${y(I[0])});
+  c=mix(c,vec3(.25,.23,.2)*(.3+aydin),dolgu(tel,e));
+  c=mix(c,mix(vec3(.12,.1,.08),vec3(6.,2.6,.6),clamp(sicak,0.,1.)),dolgu(zik,e));
+  c+=vec3(1.,.5,.12)*sicak*.6*exp(-length((q-vec2(0.,.71))*vec2(.7,1.4))*7.);
+  return dis_S(c,q,ph,aydin,e);
+ }
+ // iğneli: öteki ikisiyle aynı cam ampul; tek farkı dibi: vida dişi yerine iki iğne. Karanlıkta da seçilsin diye cam ay ışığını tutar.
+ float d=armut_S(q);
+ c=mix(c,mix(c*.85,vec3(.5,.66,.82),.26)+vec3(.04,.055,.075),dolgu(d,e));
+ c+=vec3(.7,.84,1.)*exp(-abs(d+.012)*55.)*(.34+.4*aydin.r);
+ c+=vec3(1.)*exp(-length((q-vec2(-.17,.98))*vec2(1.,1.6))*18.)*(.4+.5*aydin.r);
+ float tab=kutu_S(q-vec2(0.,.22),vec2(.16,.13),.03);
+ c=mix(c,vec3(.92,.88,.78)*(.34+aydin*.5),dolgu(tab,e));
+ for(int j=0;j<2;j++){
+  float sx=j==0?-1.:1.;
+  float ig=min(kutu_S(q-vec2(.085*sx,-.02),vec2(.03,.13),.01),length(q-vec2(.085*sx,-.16))-.05);
+  c=mix(c,vec3(1.,.95,.8)*(.55+aydin*.7),dolgu(ig,e));
+ }
+ return c;
+}
+vec3 sky_S(vec2 uv,float t){
+ float a=a_S(t),boy=boy_S(),e=1.1/(uH*boy);
+ vec2 p=(uv-uC)/boy;
+ float Lo=eski_S(a),Ln=yeni_S(a);
+ vec3 L=Lo*vec3(1.,.5,.15)*.9+Ln*vec3(1.,.84,.6)*1.7;
+ vec2 lc=vec2(0.,.8);
+ vec3 aydin=vec3(.075,.085,.15)+L/(1.+.7*dot(p-lc,p-lc));
+ // Yatak odası, gece: ay ışığı yalnız biçimleri seçtirir; gül kurusu duvar kâğıdı, krem şeritlerde küçük çiçekler.
+ float sx=fract(p.x*1.6);
+ float serit=dolgu(abs(sx-.5)-.12,.012);
+ vec2 m=vec2(sx-.5,fract(p.y*3.2)-.5);
+ float cicek=dolgu(length(m*vec2(1.,1.7))-.06,.02)*serit;
+ vec3 duvar=mix(vec3(.5,.22,.29),vec3(.8,.64,.53),serit*.8);
+ duvar=mix(duvar,vec3(.58,.17,.24),cicek)*(.86+.24*vn(p*28.));
+ vec3 c=duvar*aydin;
+ c=mix(c,vec3(.82,.78,.7)*aydin*.8,dolgu(abs(p.y+2.25)-.07,e));
+ // Komodin: ceviz üst, ön yüzde çekmece ∧ topuz.
+ vec3 ceviz=vec3(.36,.18,.08)*(.7+.5*fbm(p*vec2(1.2,16.)));
+ float govde=kutu_S(p-vec2(0.,-2.15),vec2(1.6,.85),.01);
+ c=mix(c,ceviz*aydin*.75,dolgu(govde,e));
+ c*=1.-.6*dolgu(abs(p.y+1.8)-.008,e)*dolgu(govde,e);
+ c=mix(c,vec3(.85,.62,.3)*aydin*1.5,dolgu(length(p-vec2(0.,-1.58))-.045,e));
+ float ust=kutu_S(p-vec2(0.,-1.29),vec2(1.72,.05),.015);
+ c=mix(c,ceviz*1.25*aydin+.1*L*exp(-abs(p.y+1.245)*50.),dolgu(ust,e));
+ // İki kitap.
+ float k1=kutu_S(p-vec2(1.02,-1.165),vec2(.43,.075),.012),k2=kutu_S(p-vec2(.98,-1.02),vec2(.36,.07),.012);
+ c=mix(c,vec3(.1,.22,.34)*aydin*1.7,dolgu(k1,e));
+ c=mix(c,vec3(.6,.45,.2)*aydin*1.7,dolgu(k2,e));
+ c=mix(c,vec3(.9,.86,.76)*aydin*1.4,dolgu(kutu_S(p-vec2(1.,-1.02),vec2(.33,.04),.005),e)*step(.62,p.x));
+ // Lambanın pirinç ayağı ∧ sapı, gölgesi komodinde.
+ c*=1.-.45*dolgu(length((p-vec2(.05,-1.245))*vec2(1.,6.))-.6,.25)*dolgu(ust,e);
+ float ayak=max(length((p-vec2(0.,-1.24))*vec2(1.,3.4))-.34,-(p.y+1.24));
+ float sap=kutu_S(p-vec2(0.,-.82),vec2(.045,.42),.02);
+ vec3 pirinc=vec3(.75,.52,.22)*(.25+aydin*.9)*(.6+.6*cos(p.x*9.+.6));
+ c=mix(c,pirinc,dolgu(min(ayak,sap),e));
+ // Ampul: duyun üstünde, eskisi ∧ yenisi aynı dişle.
+ float tur,dy,egim,ph;ampul_S(a,tur,dy,egim,ph);
+ vec2 q=p-vec2(0.,dy),pv=vec2(0.,.1);
+ q=mat2(cos(egim),sin(egim),-sin(egim),cos(egim))*(q-pv)+pv;
+ float yan=tur<.5?Lo:tur>1.5?Ln:0.;
+ c=cam_S(c,q,a,tur,ph,yan,aydin,e);
+ // Duy: önünde durur, dişin girdiği yeri kapatır.
+ float duy=kutu_S(p-vec2(0.,-.2),vec2(.2,.25),.035);
+ vec3 bakalit=vec3(.025,.022,.02)+vec3(.35,.3,.25)*aydin*.25*exp(-abs(p.x+.09)*18.);
+ c=mix(c,bakalit,dolgu(duy,e));
+ c*=1.-.35*dolgu(abs(fract(p.y*9.)-.5)-.06,.02)*dolgu(duy,e);
+ float halka=kutu_S(p-vec2(0.,.045),vec2(.215,.03),.012);
+ c=mix(c,vec3(.8,.58,.25)*(.3+aydin),dolgu(halka,e));
+ float anahtar=min(kutu_S(p-vec2(.26,-.13),vec2(.06,.025),.01),kutu_S(p-vec2(.3,-.13),vec2(.02,.07),.015));
+ c=mix(c,vec3(.75,.52,.22)*(.25+aydin*.9),dolgu(anahtar,e));
+ float son=smoothstep(0.,.5,a)*(1.-smoothstep(${y(re-1)},${y(re-0.2)},a));
+ return c*son*(1.-.93*smoothstep(1.7,3.1,length((p-vec2(0.,-.2))*vec2(.72,.82))));
+}
+void form_S(float i,vec4 r,float t,out vec3 p,out float s,out vec4 c,out float k){
+ float a=a_S(t);
+ // Işığın içinde asılı toz: ampul yandıkça görünür.
+ vec2 q=vec2(0.,.75)+vec2((r.x*2.-1.)*1.7+.12*sin(t*.23+r.z*6.),(r.y*2.-1.)*1.3+.1*sin(t*.17+r.w*5.));
+ float uz=length(q-vec2(0.,.8));
+ p=vec3((uC+boy_S()*q)*W,0.);s=i<900.?.02+.035*r.z:0.;k=0.;
+ c=vec4(1.,.86,.62,(yeni_S(a)+.4*eski_S(a))*.12*r.w*smoothstep(1.8,.45,uz)*step(.5,uz));
+}`,ses:(e,i)=>{let r=e.createBiquadFilter(),d=e.createGain();r.type="lowpass",r.frequency.value=300,d.gain.value=0.03,T(e).connect(r).connect(d).connect(i);let a=e.createOscillator(),m=e.createGain();a.type="sawtooth",a.frequency.value=100,m.gain.value=0,a.connect(m).connect(i),a.start();let k=(s,n,u,o,S="sine")=>{let q=e.createOscillator(),O=e.createGain();q.type=S,q.frequency.value=s,O.gain.setValueAtTime(u,o),O.gain.exponentialRampToValueAtTime(0.0001,o+n),q.connect(O).connect(i),q.start(),q.stop(o+n+0.01)},l=0;return{tik:(s)=>{let n=s%re,u=e.currentTime,o=n>l&&n-l<0.25,S=n<N?n<sa?1:Math.random()>0.4?1:0.2:0;if(m.gain.setTargetAtTime(0.006*S,u,0.02),o&&l<N&&n>=N)k(2600,0.15,0.05,u);let q=n>=I[0]&&n<I[1]||n>=ce[0]&&n<ce[1];if(o&&q&&Math.floor(n/0.13)!==Math.floor(l/0.13))k(3300+400*Math.random(),0.025,0.018,u,"triangle");for(let O of $e)if(o&&l<O&&n>=O)k(310,0.09,0.07,u);if(o&&l<le[1]&&n>=le[1])k(250,0.07,0.04,u);if(o&&l<me&&n>=me)k(1900,0.03,0.05,u,"square");l=n}}}};var Te=19,Ce=[[0.25,2.05],[10.1,12.15]],ne=[2.88,3.88,13.05,14.05],ca={isik:P.orange.hex,glsl:`
 float boy_S(){return min(.289,.297*uAs);}
 float kutu_S(vec2 p,vec2 b,float r){
  vec2 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,q.y),0.)-r;
@@ -286,7 +569,7 @@ float su_S(float a,float ilk,float ikinci,float miktar){
  return min(.706,h);
 }
 vec3 sky_S(vec2 uv,float t){
- float a=mod(t+.4,${te}.)-.4;
+ float a=mod(t+.4,${Te}.)-.4;
  float boy=boy_S(),e=.94/(uH*boy);
  vec2 p=(uv-uC)/boy;
  // Petrol yeşili sırlı karolar, bir yandan düşen gün ışığı, altta ıslak taş.
@@ -325,8 +608,8 @@ vec3 sky_S(vec2 uv,float t){
  cam+=vec3(.54,.77,.86)*exp(-abs(ic)*117.);
  cam+=vec3(.31,.8,.73)*exp(-abs(y+.737-.086*x*x)*60.);
  c=mix(c,cam,dolgu(d,e));
- vec2 sure=yeni?vec2(${ie[1]}):vec2(${ie[0]});
- vec2 an=yeni?vec2(${G.slice(2)}):vec2(${G.slice(0,2)});
+ vec2 sure=yeni?vec2(${Ce[1]}):vec2(${Ce[0]});
+ vec2 an=yeni?vec2(${ne.slice(2)}):vec2(${ne.slice(0,2)});
  float dol=smoothstep(sure.x,sure.y,a);
  float h=su_S(a,an.x,an.y,dol*(yeni?1.114:1.286));
  float akis=smoothstep(sure.x-.24,sure.x,a)-smoothstep(sure.y-.16,sure.y+.07,a);
@@ -368,13 +651,170 @@ vec3 sky_S(vec2 uv,float t){
  return c*son*(1.-.947*smoothstep(.98,1.98,length(p*vec2(1.08,.81))));
 }
 void form_S(float i,vec4 r,float t,out vec3 p,out float s,out vec4 c,out float k){
- float a=mod(t+.4,${te}.)-.4;
- float an=a<7.?${G[1]}:${G[3]};
+ float a=mod(t+.4,${Te}.)-.4;
+ float an=a<7.?${ne[1]}:${ne[3]};
  float dt=clamp((a-an)*1.76,0.,1.);
  vec2 q=vec2(.17+(r.x-.5)*1.76*dt,.67+dt*(.61+.6*r.y)-1.41*dt*dt);
  p=vec3((uC+boy_S()*q)*W,0.);s=i<91.?.026*r.z:0.;k=0.;
  c=vec4(1.,.48,.053,r.w*sin(PI*dt)*(a<7.?1.:.12));
-}`,ses:(n,i)=>{let o=n.createBiquadFilter(),l=n.createGain();o.type="bandpass",o.frequency.value=1240,l.gain.value=0,N(n).connect(o).connect(l).connect(i);let a=0;return{tik:(c)=>{let k=c%te,f=n.currentTime,v=ie.some(([b,x])=>b<=k&&k<x);l.gain.setTargetAtTime(v?0.27+0.04*Math.sin(21*k):0,f,0.06);for(let b of G)if(a<b&&k>=b&&k-a<0.25){let x=n.createOscillator(),m=n.createGain();x.frequency.value=1840+290*Math.sin(b),m.gain.setValueAtTime(0.071,f),m.gain.exponentialRampToValueAtTime(0.0001,f+0.26),x.connect(m).connect(i),x.start(),x.stop(f+0.27)}a=k}}}};var R={glsl:`
+}`,ses:(e,i)=>{let r=e.createBiquadFilter(),d=e.createGain();r.type="bandpass",r.frequency.value=1240,d.gain.value=0,T(e).connect(r).connect(d).connect(i);let a=0;return{tik:(m)=>{let k=m%Te,l=e.currentTime,s=Ce.some(([n,u])=>n<=k&&k<u);d.gain.setTargetAtTime(s?0.27+0.04*Math.sin(21*k):0,l,0.06);for(let n of ne)if(a<n&&k>=n&&k-a<0.25){let u=e.createOscillator(),o=e.createGain();u.frequency.value=1840+290*Math.sin(n),o.gain.setValueAtTime(0.071,l),o.gain.exponentialRampToValueAtTime(0.0001,l+0.26),u.connect(o).connect(i),u.start(),u.stop(l+0.27)}a=k}}}};var ma=21,ua=6.6,da=10.2,Me=12.6,ue=14.6,ka=15.8,Y=19.4,ya=1.05,La=[0,1,2,3,4,5].map((e)=>0.3+e*ya),b=(e)=>e.toFixed(3),Oe="vec2(.27,.285)",pa="vec2(1.,1.)",M={isik:P.yellow.hex,glsl:`
+float kutu_S(vec2 p,vec2 b,float r){
+ vec2 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,q.y),0.)-r;
+}
+// Pencerenin içi: d hücrenin ortasından uzaklık, yanik 0..1
+vec3 oda_S(vec2 d,vec2 id,float yanik,float e){
+ float h=h2(id+3.1);
+ vec3 isik=mix(vec3(1.75,.86,.24),vec3(1.5,1.02,.5),h)*(.8+.35*h2(id+9.));
+ if(h>.83)isik=vec3(.66,.8,1.35);
+ vec3 c=isik*(.62+1.5*exp(-length(d-vec2(0.,.055))*13.));
+ // Perde, saksı ya da koltuk: her evde başka.
+ float ev=h2(id+17.3);
+ if(ev<.36)c*=1.-.5*dolgu(.052-abs(d.x),.004)*(.75+.25*sin(d.x*420.));
+ else if(ev<.62){
+  float saksi=min(kutu_S(d+vec2(.03,.073),vec2(.015,.014),.004),length((d+vec2(.03,.04))*vec2(1.,.75))-.021);
+  c=mix(c,vec3(.05,.07,.03),dolgu(saksi,e));
+ }else if(ev<.84)c=mix(c,vec3(.16,.04,.03),dolgu(kutu_S(d+vec2(-.02,.078),vec2(.043,.021),.01),e));
+ vec3 sonuk=vec3(.011,.016,.034)+vec3(.012,.018,.04)*smoothstep(-.1,.1,d.y);
+ return mix(sonuk,c,yanik);
+}
+vec3 sky_S(vec2 uv,float t){
+ float a=mod(t,${b(ma)});
+ float boy=min(.47,.46*uAs);
+ vec2 ekran=(uv-uC-vec2(0.,-.015))/boy;
+ // Kamera: alt sıradaki pencereleri tek tek gezer, bütün binaya çekilir, karanlık pencereye iner, yeniden çekilir.
+ float gez=0.;
+ for(int j=1;j<6;j++)gez+=smoothstep(0.,.34,a-.3-float(j)*${b(ya)});
+ float butun=smoothstep(${b(ua)},${b(ua+1.7)},a)-smoothstep(${b(Y)},${b(Y+1.3)},a);
+ float ic=smoothstep(${b(da)},${b(da+1.9)},a)-smoothstep(${b(ka)},${b(ka+1.9)},a);
+ vec2 bak=mix(vec2((a>${b(Y)}?0.:gez)-3.,-2.),vec2(0.,.1),butun);
+ bak=mix(bak,${pa},ic);
+ float yak=exp(mix(mix(log(3.5),0.,butun),log(4.3),ic));
+ vec2 p=bak*${Oe}+ekran/yak;
+ float e=1./(uH*boy*yak);
+ vec3 c=mix(vec3(.045,.03,.12),vec3(.2,.07,.16),smoothstep(.95,-.7,p.y));
+ c+=.55*step(.9975,h2(floor(p*105.)))*step(.2,p.y);
+ c=mix(c,vec3(.025,.018,.05),dolgu(p.y+.36-.12*h1(floor(p.x*3.1)+2.),e));
+ // Bina: yedi sütun, beş kat, koyu tuğla.
+ vec2 tas=p*vec2(17.,42.);tas.x+=.5*mod(floor(tas.y),2.);
+ vec3 tugla=vec3(.105,.047,.072)*(.74+.4*h2(floor(tas)))*(.82+.18*smoothstep(.05,.14,min(fract(tas.x),fract(tas.y))));
+ c=mix(c,tugla,dolgu(kutu_S(p,vec2(.985,.79),.012),e));
+ c=mix(c,vec3(.17,.085,.11),dolgu(kutu_S(p-vec2(0.,.805),vec2(1.02,.026),.008),e));
+ c=mix(c,vec3(.02,.014,.035),dolgu(p.y+.79,e));
+ vec2 id=floor(p/${Oe}+.5);
+ if(abs(id.x)<3.5&&abs(id.y)<2.5){
+  vec2 d=p-id*${Oe};
+  bool o=length(id-${pa})<.5;
+  float titre=a<${b(ue+0.55)}?.45+.55*step(.4,fract(a*8.7)):1.;
+  float yanik=!o?1.:a<${b(ue)}||a>${b(Y+1)}?0.:titre;
+  float cer=kutu_S(d,vec2(.093,.107),.008);
+  float cam=kutu_S(d,vec2(.079,.093),.004);
+  c+=vec3(.22,.1,.03)*yanik*exp(-max(cer,0.)*26.);
+  c=mix(c,vec3(.31,.2,.2)*(.45+.65*yanik),dolgu(cer,e));
+  vec3 oda=oda_S(d,id,yanik,e);
+  if(o){
+   // Tavandan sarkan ampul: sönük olan düşer, yenisi alttan gelir.
+   float dus=smoothstep(${b(Me)},${b(Me+0.75)},a),gel=smoothstep(${b(Me+0.85)},${b(ue-0.25)},a);
+   bool eski=dus<1.||a>${b(Y+1)};
+   vec2 b=d-vec2(0.,.038);
+   b.y+=a>${b(Y+1)}?0.:eski?.2*dus*dus:.19*(1.-gel);
+   oda=mix(oda,vec3(.1,.1,.13)+.1*yanik,dolgu(max(abs(d.x)-.0012,.052-d.y),e));
+   float amp=min(length(b)-.0135,kutu_S(b-vec2(0.,.011),vec2(.0062,.007),.003));
+   vec3 camr=mix(eski?vec3(.14,.16,.22):vec3(.42,.45,.52),vec3(3.4,2.5,1.2),yanik);
+   oda=mix(oda,camr,dolgu(amp,e));
+   oda+=(1.-yanik)*.35*exp(-length(b-vec2(-.005,.004))*420.);
+   oda=mix(oda,vec3(.34,.29,.2),dolgu(kutu_S(b-vec2(0.,.0155),vec2(.0062,.0075),.002),e));
+   oda+=vec3(1.5,.95,.35)*yanik*exp(-length(b)*24.);
+  }
+  c=mix(c,oda,dolgu(cam,e));
+  // Pencere kaydı, içine girilen pencerede kanat açılmış gibi çekilir.
+  float kayit=min(abs(d.x),abs(d.y-.022))-.0028;
+  c=mix(c,vec3(.23,.14,.15)*(.5+.6*yanik),dolgu(kayit,e)*dolgu(cam,e)*(o?max(0.,1.-ic*2.5):1.));
+  c=mix(c,vec3(.26,.17,.17),dolgu(kutu_S(d+vec2(0.,.116),vec2(.104,.008),.002),e));
+ }
+ // Fenerin dairesi: ilk yarıda yalnız baktığın pencereyi görürsün.
+ float fener=(1.-butun)*(1.-ic);
+ float halka=length(ekran)-.62;
+ c*=mix(1.,.035+.965*smoothstep(.1,-.07,halka),fener);
+ c+=vec3(.1,.09,.06)*fener*exp(-abs(halka)*24.);
+ return c;
+}
+void form_S(float i,vec4 r,float t,out vec3 p,out float s,out vec4 c,out float k){
+ p=vec3(0.);s=0.;c=vec4(0.);k=0.;
+}`,ses:(e,i)=>{let r=e.createBiquadFilter(),d=e.createGain();r.type="lowpass",r.frequency.value=380,d.gain.value=0.06,T(e).connect(r).connect(d).connect(i);let a=(k,l,s)=>{let n=e.createOscillator(),u=e.createGain(),o=e.currentTime;n.type="sine",n.frequency.value=k,u.gain.setValueAtTime(l,o),u.gain.exponentialRampToValueAtTime(0.0001,o+s),n.connect(u).connect(i),n.start(),n.stop(o+s+0.02)},m=0;return{tik:(k)=>{let l=k%ma,s=(n)=>m<n&&l>=n&&l-m<0.25;if(La.some(s))a(210,0.045,0.09);if(s(ue))a(1320,0.06,0.5),a(1980,0.035,0.7);m=l}}}};var fa=20,Re=1.7,de=0.95,ha=1.1,Le=10.6,va=8.5,ga=18.5,ja=[ha,Le].flatMap((e)=>[0,1,2,3].map((i)=>e+i*Re)),w=(e)=>e.toFixed(3),L={isik:P.teal.hex,glsl:`
+float kutu_S(vec2 p,vec2 b,float r){
+ vec2 q=abs(p)-b+r;return length(max(q,0.))+min(max(q.x,q.y),0.)-r;
+}
+mat2 don_S(float a){return mat2(cos(a),-sin(a),sin(a),cos(a));}
+// g: aslına uzaklık (0 asıl, 1 dördüncü kuşak). Her kuşakta mürekkep kırılır, çizgi kayar, renk griye döner.
+vec3 kagit_S(vec2 p,float g,float n,float e){
+ vec3 c=mix(vec3(1.62,1.45,1.17),vec3(.74,.77,.76),g)*(.93+.07*vn(p*95.+n));
+ vec2 q=don_S(g*.2*sin(n*2.7+.6))*p;
+ q+=g*vec2(.13*(vn(p*6.+n*5.)-.5),.1*(vn(p*7.+n*9.)-.5));
+ float kirik=g*g*.16*(vn(q*31.+n*13.)-.16);
+ float gri=smoothstep(0.,.62,g),guc=1.-.5*g;
+ vec3 toner=vec3(.17,.18,.18);
+ float sap=max(abs(q.x-.045*sin(q.y*6.+.5))-.013,max(q.y-.1,-q.y-.3));
+ vec2 y=don_S(.82)*(q-vec2(.085,-.13));
+ float yap=length(y*vec2(1.,2.9))-.1;
+ y=don_S(-.95)*(q-vec2(-.085,-.19));
+ yap=min(yap,length(y*vec2(1.,2.9))-.088);
+ c=mix(c,mix(vec3(.07,.5,.16),toner,gri),guc*dolgu(min(sap,yap)+kirik,e));
+ vec2 k=q-vec2(.01,.17);
+ float r=length(k),a=atan(k.y,k.x);
+ float tac=r-.168-.034*cos(5.*a+.4)-.008*sin(13.*a);
+ vec3 al=mix(vec3(2.3,.16,.035),vec3(1.25,.03,.03),smoothstep(.05,.2,r))*(.86+.3*abs(cos(2.5*a+.2)));
+ c=mix(c,mix(al,toner*1.5,gri),guc*dolgu(tac+kirik,e));
+ c=mix(c,mix(vec3(.05,.015,.03),toner*.5,gri),guc*dolgu(r-.054+kirik,e));
+ // Altta iki satır yazı: ilk silinen onlar olur.
+ vec2 s=q+vec2(0.,.375);
+ float yazi=min(kutu_S(s,vec2(.2,.011),.008),kutu_S(s+vec2(.045,.044),vec2(.155,.011),.008));
+ c=mix(c,toner*.6,guc*dolgu(yazi+2.1*kirik,e));
+ // Toner lekesi ve camdaki çiziğin her kuşakta koyulaşan izi.
+ c*=1.-g*.55*step(1.-.16*g,h2(floor(p*74.)+n));
+ c*=1.-g*.4*exp(-abs(p.x-.19)*(120.-60.*g));
+ return c;
+}
+vec3 sky_S(vec2 uv,float t){
+ float a=mod(t,${w(fa)});
+ float boy=min(.35,.385*uAs);
+ vec2 p=(uv-uC-vec2(0.,uAs>1.?-.04:-.02))/boy;
+ float e=1./(uH*boy);
+ // Gece ofisi: koyu petrol duvar, altta fotokopi makinesinin camı.
+ vec3 c=vec3(.004,.032,.036)+vec3(.01,.075,.08)*exp(-1.1*dot(p,p))+.006*vn(p*60.);
+ float masa=dolgu(p.y+.43,.004);
+ c=mix(c,vec3(.011,.052,.055)+vec3(.02,.1,.1)*exp(-abs(p.y+.43)*9.),masa);
+ bool yeni=a>=${w(Le-0.8)};
+ float bas=yeni?${w(Le)}:${w(ha)};
+ float git=yeni?smoothstep(${w(ga)},${w(ga+1.1)},a):smoothstep(${w(va)},${w(va+1.2)},a);
+ for(int j=4;j>=0;j--){
+  float n=float(j),an=bas+(n-1.)*${w(Re)};
+  float gel=j==0?1.:smoothstep(${w(de)},${w(de+0.62)},a-an);
+  if(gel<=0.)continue;
+  float kaynak=yeni?0.:max(n-1.,0.);
+  vec2 m=vec2(-.98+.49*mix(kaynak,n,gel),.14*sin(PI*gel)*(yeni?1.+.22*n:1.));
+  if(j>0)m.y-=git*(1.75+.2*n);
+  float aci=j==0?0.:.05*sin(n*4.1)*gel-git*(.5-.22*n);
+  vec2 q=don_S(aci)*(p-m)/.49;
+  float d=kutu_S(q,vec2(.42,.56),.012);
+  c*=1.-.6*dolgu(kutu_S(q+vec2(-.03,.05),vec2(.43,.57),.03),.07);
+  float g=yeni?0.:n*.25;
+  if(d<e/.49)c=mix(c,kagit_S(q*.86,g,n+1.,e/.49)*(j==0?1.06:.97),dolgu(d,e/.49));
+  if(j==0)c+=vec3(.05,.5,.46)*exp(-abs(d)*26.)*(yeni?.95:.35);
+ }
+ // Işık çubuğu kopyanın çekildiği sayfanın üstünden iner: ilk yarıda hep son kopya, ikinci yarıda hep asıl.
+ for(int j=1;j<5;j++){
+  float n=float(j),s=(a-bas-(n-1.)*${w(Re)})/${w(de)};
+  if(s<=0.||s>=1.)continue;
+  vec2 q=(p-vec2(-.98+(yeni?0.:n-1.)*.49,0.))/.49;
+  float kenar=dolgu(abs(q.x)-.45,.03)*dolgu(abs(q.y)-.6,.03);
+  float cub=q.y-.62+1.24*s;
+  c+=vec3(.3,2.3,1.9)*kenar*(exp(-abs(cub)*34.)+.17*exp(-max(cub,0.)*5.)*step(0.,cub))*sin(PI*s);
+ }
+ return c;
+}
+void form_S(float i,vec4 r,float t,out vec3 p,out float s,out vec4 c,out float k){
+ p=vec3(0.);s=0.;c=vec4(0.);k=0.;
+}`,ses:(e,i)=>{let r=e.createBiquadFilter(),d=e.createGain(),a=e.createOscillator(),m=e.createGain();return r.type="bandpass",r.frequency.value=620,d.gain.value=0,T(e).connect(r).connect(d).connect(i),a.type="triangle",m.gain.value=0,a.connect(m).connect(i),a.start(),{tik:(k)=>{let l=k%fa,s=e.currentTime,n=ja.map((o)=>(l-o)/de).find((o)=>o>0&&o<1),u=n===void 0?0:Math.sin(Math.PI*n);a.frequency.setTargetAtTime(150+90*(n??0),s,0.03),m.gain.setTargetAtTime(0.05*u,s,0.03),d.gain.setTargetAtTime(0.2*u,s,0.04)}}}};var U={glsl:`
 float dol_S(float t){return smoothstep(8.5,14.5,t);}
 vec3 sky_S(vec2 uv,float t){
  vec3 c=mix(vec3(.030,.014,.052),vec3(.008,.007,.026),smoothstep(-.5,.5,uv.y));
@@ -434,5 +874,5 @@ void form_S(float i,vec4 r,float t,out vec3 p,out float s,out vec4 c,out float k
   p=vec3((fract(r.x+t*.004*(r.w-.5))*2.-1.)*g*max(uAs,1.),(fract(r.y+t*.006*(.3+r.w))*2.-1.)*g,z);
   s=.010+.012*r.w;k=0.;c=vec4(1.,.76,.42,r.w>.82?.42*(.5+.5*sin(t*.8+i)):.05);
  }
-}`,isik:E.isik,ses:E.ses};if(new URLSearchParams(location.search).has("an"))document.documentElement.dataset.an="";var K=matchMedia("(max-width:760px)"),Te=(n)=>!n.matches(".sahne-tik")&&getComputedStyle(n).position!=="absolute",re=(n)=>{n.classList.remove("kureli");for(let i of n.querySelectorAll(".isik"))i.classList.remove("acik")};for(let n of document.querySelectorAll(".isik"))n.onclick=(i)=>{i.stopPropagation();let o=n.parentElement;if(K.matches&&n.classList.contains("acik"))return re(o);for(let l of o.querySelectorAll(".isik"))l.classList.toggle("acik",l===n);o.classList.toggle("kureli",K.matches)};for(let n of document.querySelectorAll("main>section"))n.addEventListener("click",(i)=>{if(n.classList.contains("kureli")&&!i.target.closest(".isik,a,button,summary"))re(n)});if(K.matches)for(let n of document.querySelectorAll("main>section"))re(n);var oe=()=>{let n=document.querySelector("header").getBoundingClientRect().bottom;for(let i of document.querySelectorAll("main>section")){if(i.style.removeProperty("--z"),!K.matches)continue;let o=[...i.children].filter(Te);if(!o.length)continue;let l=i.getBoundingClientRect().top,a=Math.min(...o.map((v)=>v.offsetTop)),c=i.offsetHeight-parseFloat(getComputedStyle(i).paddingBottom),k=[...i.querySelectorAll(".isik")].filter((v)=>!Te(v)).map((v)=>{let b=v.getBoundingClientRect();return b.top+b.height/2+parseFloat(getComputedStyle(v).getPropertyValue("--b"))*0.725-l}),f=(k.length?Math.max(...k):n)+20;if(a<f)i.style.setProperty("--z",String((c-f)/(c-a)))}};oe();addEventListener("resize",oe);for(let n of document.querySelectorAll("[data-katman]"))n.addEventListener("click",()=>setTimeout(oe,0));for(let[n,i]of[...document.querySelectorAll("nav a")].entries())i.onclick=(o)=>{o.preventDefault(),document.querySelectorAll("section")[n].scrollIntoView({behavior:"smooth"})};Ae([null,{tarih:"2026-12-13"},{tarih:"2026-11-27"}],[Ce,E,Oe],[null,{sahneler:[R,R,R,R,R,E],an:[1.2,6,13.6,18.6,22.3,29]},null]);
+}`,isik:V.isik,ses:V.ses};if(new URLSearchParams(location.search).has("an"))document.documentElement.dataset.an="";var ke=matchMedia("(max-width:760px)"),ba=(e)=>!e.matches(".sahne-tik")&&getComputedStyle(e).position!=="absolute",je=(e)=>{e.classList.remove("kureli");for(let i of e.querySelectorAll(".isik"))i.classList.remove("acik")};for(let e of document.querySelectorAll(".isik"))e.onclick=(i)=>{i.stopPropagation();let r=e.parentElement;if(ke.matches&&e.classList.contains("acik"))return je(r);for(let d of r.querySelectorAll(".isik"))d.classList.toggle("acik",d===e);r.classList.toggle("kureli",ke.matches)};for(let e of document.querySelectorAll("main>section"))e.addEventListener("click",(i)=>{if(e.classList.contains("kureli")&&!i.target.closest(".isik,a,button,summary"))je(e)});if(ke.matches)for(let e of document.querySelectorAll("main>section"))je(e);var Ee=()=>{let e=document.querySelector("header").getBoundingClientRect().bottom;for(let i of document.querySelectorAll("main>section")){if(i.style.removeProperty("--z"),!ke.matches)continue;let r=[...i.children].filter(ba);if(!r.length)continue;let d=i.getBoundingClientRect().top,a=Math.min(...r.map((s)=>s.offsetTop)),m=i.offsetHeight-parseFloat(getComputedStyle(i).paddingBottom),k=[...i.querySelectorAll(".isik")].filter((s)=>!ba(s)).map((s)=>{let n=s.getBoundingClientRect();return n.top+n.height/2+parseFloat(getComputedStyle(s).getPropertyValue("--b"))*0.725-d}),l=(k.length?Math.max(...k):e)+20;if(a<l)i.style.setProperty("--z",String((m-l)/(m-a)))}};Ee();addEventListener("resize",Ee);for(let e of document.querySelectorAll("[data-katman]"))e.addEventListener("click",()=>setTimeout(Ee,0));for(let[e,i]of[...document.querySelectorAll("nav a")].entries())i.onclick=(r)=>{r.preventDefault(),document.querySelectorAll("section")[e].scrollIntoView({behavior:"smooth"})};aa([null,{tarih:"2026-12-16.katman"},{tarih:"2026-12-13"},{tarih:"2026-11-30.koordinasyon"},{tarih:"2026-11-27"},{tarih:"2026-11-15"},{tarih:"2026-10-23"}],[ta,ra,V,C,ca,M,L],[null,null,{sahneler:[U,U,U,U,U,V],an:[1.2,6,13.6,18.6,22.3,29]},{sahneler:[C,C,C,C,C,C,C,C,C],an:[2.5,3.9,6.4,8.5,12.6,14.6,16,17.5,19]},null,{sahneler:[M,M,M,M,M,M,M,M,M],an:[0.5,1.9,6.1,9.4,12.3,15.4,18.6,18.6,18.6]},{sahneler:[L,L,L,L,L,L,L,L],an:[0.4,2.7,4.5,8.3,11,18.3,18.3,18.3]}]);
 </script></body></html>
