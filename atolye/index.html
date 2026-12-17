@@ -1,0 +1,730 @@
+<!doctype html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Yunus Emre Ak, atölye</title><meta name="description" content="Ajanlarıma verdiğim söz ve ondan çıkan iş."><meta name="theme-color" content="#050509">
+<style>
+*{box-sizing:border-box;margin:0}
+html{background:#050509;color:#f3f0ea;scroll-snap-type:y mandatory;overscroll-behavior-y:none;scrollbar-width:none;font:400 17px/1.55 ui-serif,"New York",Georgia,serif;-webkit-font-smoothing:antialiased}
+html::-webkit-scrollbar{display:none}
+canvas{position:fixed;inset:0;width:100%;height:100%;display:block}
+.golge{position:fixed;inset:0;pointer-events:none;background:linear-gradient(180deg,rgba(4,4,8,.86),rgba(4,4,8,.5) 8%,transparent 15%),radial-gradient(90vw 92vh at 0% 88%,rgba(4,4,8,.86),rgba(4,4,8,.62) 38%,rgba(4,4,8,.18) 62%,transparent 76%),linear-gradient(270deg,rgba(4,4,8,.66),transparent 15%)}
+.golge::after{content:"";position:absolute;inset:0;-webkit-backdrop-filter:blur(10px) brightness(.62);backdrop-filter:blur(10px) brightness(.62);-webkit-mask:radial-gradient(60vw 96vh at 0% 58%,#000 54%,transparent 82%);mask:radial-gradient(60vw 96vh at 0% 58%,#000 54%,transparent 82%)}
+main{position:relative;overflow-x:clip}
+section{height:100svh;scroll-snap-align:start;scroll-snap-stop:always;display:flex;flex-direction:column;justify-content:flex-end;padding:0 clamp(24px,6vw,96px) clamp(96px,13svh,150px)}
+section>*{max-width:min(34ch,100%);opacity:0;transform:translateY(14px);transition:opacity .7s .05s,transform .9s .05s cubic-bezier(.2,.7,.2,1)}
+section.burada>*{opacity:1;transform:none}
+section.burada>:nth-child(2){transition-delay:.14s}section.burada>:nth-child(n+3){transition-delay:.26s}
+time,.ust{font:500 14px/1 -apple-system,system-ui,sans-serif;color:#cfc9be;margin-bottom:20px}
+h1,h2{font-weight:400;font-size:clamp(36px,5.1vw,74px);line-height:1.04;letter-spacing:-.022em;text-wrap:balance;max-width:min(13.5ch,100%)}
+p{margin-top:22px;color:#e2dcd1;font-size:clamp(17px,1.35vw,20px);text-wrap:pretty}
+.insa{margin-top:26px;font:400 14.5px/1.5 -apple-system,system-ui,sans-serif;color:#cdc6ba;max-width:min(46ch,100%)}
+.insa b{font-weight:600;color:#f3f0ea}
+
+.insa.yalniz{opacity:.62}.insa.yalniz b{font-weight:500;color:inherit}.insa.yalniz small{margin-left:.5em;font:500 11.5px/1 -apple-system,system-ui,sans-serif;letter-spacing:.04em;opacity:.8;white-space:nowrap}
+nav{position:fixed;right:clamp(16px,2.4vw,36px);top:50%;transform:translateY(-50%);display:grid;gap:2px;font:500 13px/1 -apple-system,system-ui,sans-serif;text-align:right}
+nav::before{content:"";position:absolute;inset:-26px -40px -26px -34px;z-index:-1;-webkit-backdrop-filter:blur(9px) brightness(.55);backdrop-filter:blur(9px) brightness(.55);-webkit-mask:radial-gradient(closest-side,#000 52%,transparent);mask:radial-gradient(closest-side,#000 52%,transparent);pointer-events:none}
+nav a{color:#c9c3b8;text-shadow:0 0 10px #050509,0 0 3px #050509;text-decoration:none;padding:9px 0;display:flex;gap:10px;justify-content:flex-end;align-items:center;transition:color .3s}
+nav a::after{content:"";width:6px;height:6px;border-radius:50%;background:currentColor;opacity:.6;transition:.3s}
+nav a[data-ek] span{display:none}nav a[data-ek]:not(.denetli):not([aria-current])::after{width:4px;height:4px;margin-right:1px}
+nav a{box-sizing:border-box;height:min(31px,calc((100svh - 220px) / var(--n,10)));padding-top:0!important;padding-bottom:0!important}
+
+nav.cok{gap:0}nav.cok a:not([aria-current]) span{opacity:0;transition:opacity .2s}nav.cok a:hover span{opacity:1}
+nav a.denetli::after{background:none;border:1.5px solid #7BD88F;opacity:1;width:8px;height:8px;box-sizing:border-box}nav a.kismen::after{border-style:dotted}
+
+.sahne-tik{position:absolute;left:calc(clamp(24px,6vw,96px) + 178px);bottom:calc(clamp(16px,2.4vw,32px) + 9px);max-width:none!important;font:500 13px/1 -apple-system,system-ui,sans-serif;color:#cfc9be;display:flex;align-items:center;gap:7px;white-space:nowrap}
+.dp::after,.sahne-tik::after{content:"";display:inline-block;--h:max(.5em,15px);width:var(--h);height:var(--h);margin-left:.2em;vertical-align:calc(.34em - var(--h)/2);background:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2024%2024%22%3E%3Cg%20fill%3D%22%23f3f0ea%22%3E%3Ccircle%20cx%3D%2212%22%20cy%3D%2212%22%20r%3D%228.4%22%2F%3E%3Ccircle%20cx%3D%2220.10%22%20cy%3D%2212.00%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%2217.73%22%20cy%3D%2217.73%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%2212.00%22%20cy%3D%2220.10%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%226.27%22%20cy%3D%2217.73%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%223.90%22%20cy%3D%2212.00%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%226.27%22%20cy%3D%226.27%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%2212.00%22%20cy%3D%223.90%22%20r%3D%223.5%22%2F%3E%3Ccircle%20cx%3D%2217.73%22%20cy%3D%226.27%22%20r%3D%223.5%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M7.6%2012.4l3%203%205.8-6.4%22%20fill%3D%22none%22%20stroke%3D%22%23050509%22%20stroke-width%3D%222.3%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%2F%3E%3C%2Fsvg%3E") center/contain no-repeat}
+@supports (height:1cap){.dp::after{vertical-align:calc(.5cap - var(--h)/2)}}
+.sahne-tik::after{margin:0;vertical-align:0}
+
+@media(max-width:760px){.sahne-tik{left:16px;bottom:calc(60px + env(safe-area-inset-bottom,0px))}}
+
+@media(max-height:820px) and (min-width:761px){main>section>*:not(.isik):not(.sahne-tik){zoom:.86}}
+@media(max-height:700px) and (min-width:761px){main>section>*:not(.isik):not(.sahne-tik){zoom:.74}}
+nav a:hover,nav a[aria-current]{color:#fff}nav a[aria-current]::after{width:20px;border-radius:3px;opacity:1}
+header,footer{position:fixed;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:clamp(16px,2.4vw,32px) clamp(24px,6vw,96px);font:500 14px/1 -apple-system,system-ui,sans-serif;pointer-events:none}
+header{top:0}footer{bottom:0}
+header>*,footer>*{pointer-events:auto}
+a,button{color:inherit;font:inherit}
+button{background:none;border:0;cursor:pointer;padding:10px 0}
+header a{text-decoration:none;color:#f3f0ea}
+.marka{display:flex;align-items:center;gap:clamp(18px,2.2vw,34px)}
+.marka img{display:block}.marka>a:first-child{display:flex;align-items:center;gap:10px}
+.plan{display:grid;gap:5px;font-size:13px;color:#c9c3b8!important}
+.plan b{font:600 14px/1 ui-monospace,"SF Mono",Menlo,monospace;color:#fff}
+.plan:hover{color:#fff!important}.plan:hover b{color:#A68CFF}
+.isik::after{content:"";position:absolute;inset:-100vmax;margin:auto;z-index:-1;width:calc(var(--b)*2.6 + 34px);height:calc(var(--b)*2.6 + 34px);border-radius:50%;-webkit-backdrop-filter:blur(9px) brightness(.5);backdrop-filter:blur(9px) brightness(.5);-webkit-mask:radial-gradient(closest-side,#000 58%,transparent);mask:radial-gradient(closest-side,#000 58%,transparent);pointer-events:none}
+.isik{position:absolute;isolation:isolate;max-width:none!important;padding:0;width:44px;height:44px;margin:-22px 0 0 -22px;display:grid;place-items:center;transform:none!important;transition:opacity 1.1s .5s!important}
+section{position:relative}
+.encok{margin-top:34px;display:grid;gap:6px;max-width:min(40ch,80vw)}.encok span{font:500 12px/1.3 -apple-system,system-ui,sans-serif;letter-spacing:.04em;opacity:.7}.encok b{font:400 24px/1.25 ui-serif,"New York",Georgia,serif}
+.diger{margin-top:18px;font:400 15px/1.4 -apple-system,system-ui,sans-serif;max-width:min(46ch,80vw)}.diger summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:10px;opacity:.75}.diger summary::-webkit-details-marker{display:none}.diger summary i{width:3px;height:3px;margin-right:12px;border-radius:50%;background:currentColor;box-shadow:6px 0 currentColor,12px 0 currentColor}.diger[open] summary,.diger summary:hover{opacity:1}.diger ul{margin:12px 0 0;padding:0;list-style:none;display:grid;gap:9px}.diger li{font:400 17px/1.3 ui-serif,"New York",Georgia,serif}.diger small{display:block;margin-top:2px;font:500 12px/1.3 -apple-system,system-ui,sans-serif;color:var(--r)}.sozsiz .diger{visibility:hidden}
+.isik i{position:absolute;inset:-100vmax;margin:auto;width:var(--b);height:var(--b);border-radius:50%;box-shadow:0 0 0 calc(var(--b)*.32) rgba(5,5,9,.62),0 0 calc(var(--b)*1.1) calc(var(--b)*.45) rgba(5,5,9,.55);background:radial-gradient(circle,#fff 0 16%,var(--r) 30%,color-mix(in srgb,var(--r) 34%,transparent) 48%,transparent 70%);animation:nefes 4.2s ease-in-out infinite;animation-delay:var(--d);transition:scale .35s}
+.isik::before{content:"";position:absolute;inset:-100vmax;margin:auto;width:calc(var(--b)*.62 + 12px);height:calc(var(--b)*.62 + 12px);border:1.5px solid var(--r);border-radius:50%;opacity:.75;transition:.35s}
+
+.isik:focus-visible::before,.isik.acik::before{opacity:1;scale:1.28}@media(hover:hover){.isik:hover::before{opacity:1;scale:1.28}.isik:hover i{scale:1.45;animation:none;opacity:1}.isik:hover span{opacity:1}section:has(.isik:hover) .acik:not(:hover) span{opacity:0}}
+.isik:focus-visible i,.isik.acik i{scale:1.45;animation:none;opacity:1}
+@keyframes nefes{50%{opacity:.62}}
+
+.terk .isik i{animation-play-state:paused}
+html.dondu::before{content:"";position:fixed;inset:0;background:var(--kare) 0 0/100% 100% no-repeat}html.dondu canvas{display:none}
+.isik span::before{content:"";position:absolute;inset:-14px -20px;z-index:-1;-webkit-backdrop-filter:blur(10px) brightness(.6);backdrop-filter:blur(10px) brightness(.6);-webkit-mask:radial-gradient(closest-side,#000 62%,transparent);mask:radial-gradient(closest-side,#000 62%,transparent)}
+.isik span{position:absolute;isolation:isolate;top:50%;left:calc(50% + var(--b)/2 + 8px);translate:0 -50%;padding:16px 30px 16px 14px;margin:-16px 0;background:radial-gradient(closest-side,rgba(5,5,9,.82),rgba(5,5,9,.6) 55%,transparent);width:max-content;max-width:min(30ch,56vw);text-align:left;font:400 19px/1.25 ui-serif,"New York",Georgia,serif;color:#fff;text-shadow:0 0 14px #050509,0 0 5px #050509,0 1px 2px #050509;opacity:0;transition:opacity .3s;pointer-events:none}
+.isik.sol span{left:auto;right:calc(50% + var(--b)/2 + 8px);text-align:right;padding:16px 14px 16px 30px}
+.isik small{display:block;margin-top:5px;font:500 13px/1.3 -apple-system,system-ui,sans-serif;color:var(--r)}.isik span>em{display:block;margin-top:4px;font:500 13px/1.3 -apple-system,system-ui,sans-serif;font-style:normal;opacity:.82}
+.isik:focus-visible span,.isik.acik span{opacity:1}
+.hap{white-space:nowrap;border:1px solid rgba(243,240,234,.34);border-radius:99px;padding:11px 18px;background:rgba(5,5,9,.38);transition:.2s}
+.hap:hover{background:#f3f0ea;color:#0a0a10}
+.dilim{display:flex;gap:16px}.dilim a{text-decoration:none;opacity:.55;padding:10px 0;transition:opacity .2s}.dilim a:hover,.dilim a[aria-current]{opacity:1}.dilim a[aria-current]{text-decoration:underline;text-underline-offset:6px}
+@media(max-width:760px){footer{padding-left:16px;padding-right:16px}.katman{gap:12px}.dilim{gap:12px;font-size:13px}}
+.katman{display:flex;gap:18px;color:#b9b2a6}
+.katman button{display:flex;align-items:center;gap:7px}
+.katman button::before{content:"";width:3px;height:14px;border-radius:2px;background:currentColor;opacity:.35;transform:scaleY(.35);transform-origin:bottom;transition:.3s}
+.katman [aria-pressed=true]{color:#f3f0ea}.katman [aria-pressed=true]::before{opacity:1;transform:none}
+:focus-visible{outline:2px solid #f3f0ea;outline-offset:4px;border-radius:4px}
+.ortamsiz canvas,.ortamsiz .golge,.ortamsiz .isik i,.ortamsiz .isik::before,.ortamsiz .isik::after{visibility:hidden}.ortamsiz .isik{left:auto!important;right:16vw;top:calc(26% + var(--n)*13%)!important;width:min(30ch,56vw);display:block}.ortamsiz .isik span,.ortamsiz .isik.sol span{opacity:1!important;position:static;display:block;translate:none;margin:0;padding:0;background:none;text-align:left;max-width:none;width:100%}.ortamsiz nav{background:#050509}
+.sozsiz article section>*,.sozsiz main>section>*:not(.isik),.sozsiz .isik span,.sozsiz nav,.sozsiz .golge{visibility:hidden}
+.gir{display:block;margin-top:26px;padding:0;text-align:left;max-width:min(40ch,100%)}
+.gir span{display:block;font:italic 400 clamp(18px,1.5vw,22px)/1.35 ui-serif,"New York",Georgia,serif;color:#fff}
+.gir b{display:inline-block;margin-top:12px;font:600 14px/1 -apple-system,system-ui,sans-serif;border:1px solid rgba(243,240,234,.45);border-radius:99px;padding:11px 18px;background:rgba(5,5,9,.45);transition:.2s}
+.gir:hover b{background:#f3f0ea;color:#0a0a10}
+article{position:relative}article[hidden]{display:none}
+.hikayede #fikir,.hikayede main,.hikayede nav,.hikayede .plan{display:none}
+.hikayede .golge{background:linear-gradient(180deg,rgba(4,4,8,.7),transparent 14%),radial-gradient(86vw 96vh at 0% 78%,rgba(4,4,8,.90),rgba(4,4,8,.66) 40%,rgba(4,4,8,.16) 66%,transparent 78%)}
+article h2{font-size:clamp(30px,3.9vw,58px);line-height:1.1;max-width:min(17ch,100%)}
+article p{font-size:clamp(18px,1.5vw,22px);max-width:min(38ch,100%)}
+.don{display:none}.hikayede .don{display:block}
+.yol{display:none;position:fixed;right:clamp(20px,3vw,44px);top:30%;height:40%;width:3px;border-radius:3px;background:rgba(243,240,234,.2)}
+.yol::after{content:"";position:absolute;inset:0;border-radius:3px;background:#f3f0ea;transform:scaleY(var(--s,0));transform-origin:top}
+.hikayede .yol{display:block}
+html::after{content:"";position:fixed;inset:0;background:#050509;opacity:0;pointer-events:none;transition:opacity .34s}
+html.perde::after{opacity:1}
+[data-an] article{transform:translateY(calc(var(--kay,0)*100svh))}
+dialog{margin:auto;border:1px solid rgba(243,240,234,.2);border-radius:18px;background:#0d0d14;color:#f3f0ea;padding:28px;width:min(440px,calc(100vw - 40px))}
+dialog::backdrop{background:rgba(3,3,6,.6)}
+dialog h3{font-weight:400;font-size:26px;line-height:1.15}
+dialog textarea{width:100%;height:130px;margin-top:18px;background:#16161f;border:1px solid rgba(243,240,234,.18);border-radius:10px;color:inherit;font:400 16px/1.5 -apple-system,system-ui,sans-serif;padding:12px;resize:none}
+dialog div{display:flex;justify-content:space-between;align-items:center;margin-top:14px;font:500 14px/1.4 -apple-system,system-ui,sans-serif}
+dialog output{display:block;margin-top:12px;font:400 14px/1.45 -apple-system,system-ui,sans-serif;color:#e9c98a}
+@media(max-width:760px){.ortamsiz .isik{position:static!important;width:100%;height:auto;margin:9px 0 0;text-align:left}.ortamsiz .insa+.isik{margin-top:20px}.ortamsiz .isik span,.ortamsiz .isik.sol span{font-size:14.5px;line-height:1.3;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;opacity:.74!important}.ortamsiz .isik.acik span{white-space:normal;opacity:1!important}.ortamsiz .isik small,.ortamsiz .isik span>em{display:none}.ortamsiz .isik.acik small,.ortamsiz .isik.acik span>em{display:block}.ortamsiz .isik span::before{display:none}.golge{background:linear-gradient(180deg,rgba(4,4,8,.8),transparent 12%),linear-gradient(0deg,rgba(4,4,8,.90),rgba(4,4,8,.66) 48%,rgba(4,4,8,.30) 62%,transparent 74%)!important}.plan span{display:none}.marka{gap:14px}.marka img:last-child{width:78px;height:auto}.hap{padding:10px 12px;font-size:13px}header{padding:calc(16px + env(safe-area-inset-top,0px)) 16px 16px;gap:8px}footer{padding-bottom:calc(16px + env(safe-area-inset-bottom,0px))}.marka{gap:12px!important}.marka>a:first-child{gap:7px!important}.marka img:first-child{width:26px;height:26px}.marka img:last-child{width:70px!important}.plan b{font-size:13px!important}.isik{left:calc(16px + (100vw - 64px) * var(--f))!important;top:calc(env(safe-area-inset-top,0px) + 100px)!important}.isik span,.isik.sol span{font-size:16px;left:calc(22px - (100vw - 64px) * var(--f));right:auto;top:66px;translate:none;margin:0;text-align:left;padding:0;width:calc(100vw - 64px);max-width:none;background:none}.isik span::before{inset:-12px -14px}.golge{background:linear-gradient(0deg,rgba(4,4,8,.82),rgba(4,4,8,.42) 46%,transparent 68%)}nav span{display:none}nav a{padding:11px 0}nav::before{left:-10px}section{padding-left:16px;padding-bottom:calc(88px + env(safe-area-inset-bottom,0px));padding-right:48px}h2{font-size:29px}p{font-size:15.5px;line-height:1.5;margin-top:14px}time,.ust{margin-bottom:12px}.gir{margin-top:16px}.gir span{font-size:17px}.gir b{margin-top:10px;padding:9px 16px}.insa{margin-top:14px;font-size:14px}.diger{margin-top:10px}html:not(.ortamsiz) section.kureli>:not(.isik):not(.sahne-tik){opacity:0!important;pointer-events:none;transition:opacity .3s!important}nav a.kismen[aria-current]::after,nav a[aria-current]::after{width:14px;height:5px;border:0;background:#fff}main>section>*:not(.isik):not(.sahne-tik),.ortamsiz main>section>.isik{zoom:var(--z,1)}}
+@media(prefers-reduced-motion:reduce){.isik i{animation:none}section>*{transition:none;transform:none}}
+[data-an] main{transform:translateY(calc(var(--kay,0)*100svh))}
+[data-an] section>*{transition:none!important}
+</style></head><body>
+<canvas aria-hidden="true"></canvas><div class="golge"></div>
+<main>
+<section data-gun="" aria-label="Kapak"><div class="ust"><span>Yunus Emre Ak · atölye</span></div><h1>Denediklerim.</h1><p>Ajanlarıma verdiğim söz ve ondan çıkan iş. Aşağı her kaydırışın bir deneme.</p></section>
+<section data-gun="astra3--astra3" aria-label="Astra · fabrikasız">
+
+<h2>Astra · fabrikasız</h2>
+<p>Çok kötü.</p>
+
+<div class="insa"><a href="https://youtu.be/bDUHpWMQa8w" target="_blank" rel="noopener" style="color:inherit">gpt-6.3-astra · astra3 · 63 sn · 18 Aralık</a></div>
+
+
+
+</section>
+</main>
+
+<div class="yol" aria-hidden="true"></div>
+<nav aria-label="Denemeler" class="" style="--n:2"><a href="#"><span>Atölye</span></a><a href="#astra3--astra3"><span></span></a></nav>
+<header><div class="marka"><a href="https://optionos.app/tr/" aria-label="optionOS"><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2230%22%20height%3D%2230%22%20viewBox%3D%220%200%20300%20300%22%3E%3Cdefs%3E%0A%3Cstyle%3E%0A.ink%7Bstroke%3A%2317171A%3Bstroke-width%3A15%3Bfill%3Anone%3Bstroke-linecap%3Around%3Bstroke-linejoin%3Around%7D%0A.soft%7Bstroke%3A%23B4B1BA%3Bstroke-width%3A15%3Bfill%3Anone%3Bstroke-linecap%3Around%3Bstroke-linejoin%3Around%7D%0A.dot%2C.rip%2C.soul%7Bcolor%3A%237C4DFF%7D%20.dot%7Bfill%3AcurrentColor%7D%20.rip%2C.soul%7Bstroke%3AcurrentColor%3Bfill%3Anone%7D%0A%3C%2Fstyle%3E%0A%3Ccircle%20id%3D%22mark-dot%22%20class%3D%22dot%22%20r%3D%221%22%2F%3E%0A%3Cg%20id%3D%22wm%22%3E%0A%3Ccircle%20class%3D%22ink%22%20cx%3D%2244%22%20cy%3D%22-44%22%20r%3D%2244%22%2F%3E%3Cpath%20class%3D%22ink%22%20d%3D%22M112%2C-88%20V58%22%2F%3E%3Ccircle%20class%3D%22ink%22%20cx%3D%22156%22%20cy%3D%22-44%22%20r%3D%2244%22%2F%3E%0A%3Cpath%20class%3D%22ink%22%20d%3D%22M240%2C-128%20V-22%20Q240%2C0%20262%2C0%20H270%20M222%2C-88%20H268%22%2F%3E%3Cpath%20class%3D%22ink%22%20d%3D%22M294%2C-88%20V0%22%2F%3E%0A%3Ccircle%20class%3D%22ink%22%20cx%3D%22366%22%20cy%3D%22-44%22%20r%3D%2244%22%2F%3E%3Cpath%20class%3D%22ink%22%20d%3D%22M436%2C-88%20V0%20M436%2C-50%20A38%2C38%200%200%201%20512%2C-50%20V0%22%2F%3E%0A%3Ccircle%20class%3D%22soft%22%20cx%3D%22600%22%20cy%3D%22-58%22%20r%3D%2258%22%2F%3E%0A%3Cpath%20class%3D%22soft%22%20d%3D%22M766%2C-96%20C756%2C-118%20738%2C-120%20728%2C-120%20C702%2C-120%20690%2C-104%20690%2C-90%20C690%2C-66%20712%2C-62%20728%2C-58%20C748%2C-53%20768%2C-48%20768%2C-28%20C768%2C-10%20750%2C2%20728%2C2%20C708%2C2%20694%2C-6%20688%2C-22%22%2F%3E%0A%3C%2Fg%3E%0A%3C!--%201%20SVG%20unit%20%3D%20pen%20width%20t.%20Body%208%20%C3%97%207%20(the%2010%20%C3%97%207%20body%20read%20as%20squashed)%3B%20diagonal%202%3A1.%0A%20%20%20%20%20The%20short%20bar%20is%20the%20soul%3A%20purple%20while%20it%20rests%20(no%20dot%3B%20a%20dot%20above%20read%20as%20a%20slipped%0A%20%20%20%20%20shaft).%20When%20work%20starts%20the%20dot%20appears%20(glyph-dot%2C%206.5%20%2C%20%E2%88%922)%20and%20the%20bar%20stays%20purple%0A%20%20%20%20%20(a%20lone%20purple%20dot%20beside%20a%20white%20bar%20read%20as%20a%20separate%20sign)%3B%20the%20construction%20keeps%20that%208%20%C3%97%2010%20room.%0A%20%20%20%20%20Dock%3A%20the%208%20%C3%97%207%20body%20centers%20on%20the%20tile%20(equal%20margins%20all%20round)%3B%20the%20scale%20stays%20the%0A%20%20%20%20%20one%20the%208%20%C3%97%2010%20room%20gets%20at%202%2F3%20of%20the%20plate%3A%20300%20%C3%97%202%2F3%20%2F%2010%20%3D%2020%3B%20offset%20%3D%20(150%2C%20150)%20%E2%88%92%2020%20%C3%97%20(4%2C%203.5).%0A%20%20%20%20%20The%20menu%20bar%20centers%20the%208%20%C3%97%207%20body%20too%3A%20there%20the%20neighbors'%20glyph%20line%20decides.%20Corner%20radius%2021%25.%20--%3E%0A%3Cg%20id%3D%22glyph%22%3E%3Cpath%20id%3D%22glyph-ink%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%221%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20d%3D%22M.5%2C.5%20H2.5%20L5.5%2C6.5%20H7.5%22%2F%3E%3Cpath%20id%3D%22glyph-soul%22%20class%3D%22soul%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20d%3D%22M5.5%2C.5%20H7.5%22%2F%3E%3C%2Fg%3E%0A%3Cuse%20id%3D%22glyph-dot%22%20href%3D%22%23mark-dot%22%20x%3D%226.5%22%20y%3D%22-2%22%2F%3E%0A%3Cg%20id%3D%22icon%22%3E%3Crect%20width%3D%22300%22%20height%3D%22300%22%20rx%3D%2263%22%20fill%3D%22%231A1A2E%22%2F%3E%3Cuse%20href%3D%22%23glyph%22%20transform%3D%22translate(70%2C80)%20scale(20)%22%2F%3E%3C%2Fg%3E%0A%3Cg%20id%3D%22wordmark%22%3E%3Cuse%20href%3D%22%23wm%22%2F%3E%3Cuse%20href%3D%22%23mark-dot%22%20transform%3D%22translate(294%2C-128)%20scale(15)%22%2F%3E%3C%2Fg%3E%0A%3C%2Fdefs%3E%3Cuse%20href%3D%22%23icon%22%2F%3E%3C%2Fsvg%3E" width="30" height="30" alt=""><img src="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%2297.06666666666666%22%20height%3D%2226%22%20viewBox%3D%22-8%20-144%20784%20210%22%3E%3Cdefs%3E%0A%3Cstyle%3E%0A.ink%7Bstroke%3A%23f4f2ff%3Bstroke-width%3A15%3Bfill%3Anone%3Bstroke-linecap%3Around%3Bstroke-linejoin%3Around%7D%0A.soft%7Bstroke%3A%23D4D1DA%3Bstroke-width%3A15%3Bfill%3Anone%3Bstroke-linecap%3Around%3Bstroke-linejoin%3Around%7D%0A.dot%2C.rip%2C.soul%7Bcolor%3A%23A68CFF%7D%20.dot%7Bfill%3AcurrentColor%7D%20.rip%2C.soul%7Bstroke%3AcurrentColor%3Bfill%3Anone%7D%0A%3C%2Fstyle%3E%0A%3Ccircle%20id%3D%22mark-dot%22%20class%3D%22dot%22%20r%3D%221%22%2F%3E%0A%3Cg%20id%3D%22wm%22%3E%0A%3Ccircle%20class%3D%22ink%22%20cx%3D%2244%22%20cy%3D%22-44%22%20r%3D%2244%22%2F%3E%3Cpath%20class%3D%22ink%22%20d%3D%22M112%2C-88%20V58%22%2F%3E%3Ccircle%20class%3D%22ink%22%20cx%3D%22156%22%20cy%3D%22-44%22%20r%3D%2244%22%2F%3E%0A%3Cpath%20class%3D%22ink%22%20d%3D%22M240%2C-128%20V-22%20Q240%2C0%20262%2C0%20H270%20M222%2C-88%20H268%22%2F%3E%3Cpath%20class%3D%22ink%22%20d%3D%22M294%2C-88%20V0%22%2F%3E%0A%3Ccircle%20class%3D%22ink%22%20cx%3D%22366%22%20cy%3D%22-44%22%20r%3D%2244%22%2F%3E%3Cpath%20class%3D%22ink%22%20d%3D%22M436%2C-88%20V0%20M436%2C-50%20A38%2C38%200%200%201%20512%2C-50%20V0%22%2F%3E%0A%3Ccircle%20class%3D%22soft%22%20cx%3D%22600%22%20cy%3D%22-58%22%20r%3D%2258%22%2F%3E%0A%3Cpath%20class%3D%22soft%22%20d%3D%22M766%2C-96%20C756%2C-118%20738%2C-120%20728%2C-120%20C702%2C-120%20690%2C-104%20690%2C-90%20C690%2C-66%20712%2C-62%20728%2C-58%20C748%2C-53%20768%2C-48%20768%2C-28%20C768%2C-10%20750%2C2%20728%2C2%20C708%2C2%20694%2C-6%20688%2C-22%22%2F%3E%0A%3C%2Fg%3E%0A%3C!--%201%20SVG%20unit%20%3D%20pen%20width%20t.%20Body%208%20%C3%97%207%20(the%2010%20%C3%97%207%20body%20read%20as%20squashed)%3B%20diagonal%202%3A1.%0A%20%20%20%20%20The%20short%20bar%20is%20the%20soul%3A%20purple%20while%20it%20rests%20(no%20dot%3B%20a%20dot%20above%20read%20as%20a%20slipped%0A%20%20%20%20%20shaft).%20When%20work%20starts%20the%20dot%20appears%20(glyph-dot%2C%206.5%20%2C%20%E2%88%922)%20and%20the%20bar%20stays%20purple%0A%20%20%20%20%20(a%20lone%20purple%20dot%20beside%20a%20white%20bar%20read%20as%20a%20separate%20sign)%3B%20the%20construction%20keeps%20that%208%20%C3%97%2010%20room.%0A%20%20%20%20%20Dock%3A%20the%208%20%C3%97%207%20body%20centers%20on%20the%20tile%20(equal%20margins%20all%20round)%3B%20the%20scale%20stays%20the%0A%20%20%20%20%20one%20the%208%20%C3%97%2010%20room%20gets%20at%202%2F3%20of%20the%20plate%3A%20300%20%C3%97%202%2F3%20%2F%2010%20%3D%2020%3B%20offset%20%3D%20(150%2C%20150)%20%E2%88%92%2020%20%C3%97%20(4%2C%203.5).%0A%20%20%20%20%20The%20menu%20bar%20centers%20the%208%20%C3%97%207%20body%20too%3A%20there%20the%20neighbors'%20glyph%20line%20decides.%20Corner%20radius%2021%25.%20--%3E%0A%3Cg%20id%3D%22glyph%22%3E%3Cpath%20id%3D%22glyph-ink%22%20stroke%3D%22%23FFFFFF%22%20stroke-width%3D%221%22%20fill%3D%22none%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%20d%3D%22M.5%2C.5%20H2.5%20L5.5%2C6.5%20H7.5%22%2F%3E%3Cpath%20id%3D%22glyph-soul%22%20class%3D%22soul%22%20stroke-width%3D%221%22%20stroke-linecap%3D%22round%22%20d%3D%22M5.5%2C.5%20H7.5%22%2F%3E%3C%2Fg%3E%0A%3Cuse%20id%3D%22glyph-dot%22%20href%3D%22%23mark-dot%22%20x%3D%226.5%22%20y%3D%22-2%22%2F%3E%0A%3Cg%20id%3D%22icon%22%3E%3Crect%20width%3D%22300%22%20height%3D%22300%22%20rx%3D%2263%22%20fill%3D%22%231A1A2E%22%2F%3E%3Cuse%20href%3D%22%23glyph%22%20transform%3D%22translate(70%2C80)%20scale(20)%22%2F%3E%3C%2Fg%3E%0A%3Cg%20id%3D%22wordmark%22%3E%3Cuse%20href%3D%22%23wm%22%2F%3E%3Cuse%20href%3D%22%23mark-dot%22%20transform%3D%22translate(294%2C-128)%20scale(15)%22%2F%3E%3C%2Fg%3E%0A%3C%2Fdefs%3E%3Cuse%20href%3D%22%23wordmark%22%2F%3E%3C%2Fsvg%3E" width="97" height="26" alt=""></a><a class="plan" href="https://optionos.app/tr/"><b>Light</b><span>Fikirlerini kaydet</span></a><a class="plan" href="https://optionos.app/pricing/tr/#personal"><b>Personal</b><span>Ajanlarına sun</span></a></div><button class="hap don" data-cik>Atölyeye dön</button></header>
+<footer><div class="katman" role="group" aria-label="Katmanlar"><button data-katman="soz" aria-pressed="true">söz</button><button data-katman="ortam" aria-pressed="true">ortam</button><button data-katman="ses" aria-pressed="false">ses</button></div><div class="dilim" role="group" aria-label="Birim"><a href="./" aria-current="page">atölye</a><a href="../now/">now</a></div></footer>
+
+<script type="module">var oe=26000,ae=`#version 300 es
+precision highp float;
+uniform float uT,uM,uAs,uH,uL,uS; uniform vec2 uC,uP;
+const float F=1.8, CAM=6., PI=3.14159265;
+const vec3 MERMI=vec3(-.8944,-.0268,.4465); // kurşunların ortak yönü: sağdan, biraz okuyana doğru
+const float W=6.6667; // uv birimi → z=0 düzleminde dünya birimi
+float h1(float n){return fract(sin(n*127.1+3.7)*43758.5453);}
+float h2(vec2 p){return fract(sin(dot(p,vec2(127.1,311.7)))*43758.5453);}
+vec4 h4(float n){return vec4(h1(n),h1(n+17.13),h1(n+41.7),h1(n+73.9));}
+float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);
+ return mix(mix(h2(i),h2(i+vec2(1,0)),f.x),mix(h2(i+vec2(0,1)),h2(i+vec2(1,1)),f.x),f.y);}
+// dolgu · uzaklık alanını (d<0 içeride) e genişliğinde yumuşak kenarlı doluluğa çevirir: sahne kendi kopyasını yazmaz
+float dolgu(float d,float e){return 1.-smoothstep(-e,e,d);}
+float fbm(vec2 p){float a=.5,s=0.;for(int i=0;i<4;i++){s+=a*vn(p);p=p*2.03+7.1;a*=.5;}return s;}
+`;function Te(n){let r=n.createBuffer(1,n.sampleRate*4,n.sampleRate),c=r.getChannelData(0),p=0;for(let u=0;u<c.length;u++)c[u]=(p=p*0.97+(Math.random()*2-1)*0.03)*6;let t=n.createBufferSource();return t.buffer=r,t.loop=!0,t.start(),t}var Fe=(n,r)=>`${ae}
+uniform int uPass; out vec4 vC; flat out float vK; flat out vec2 vY;
+${n.replaceAll("_S(","_A(")}
+${r.replaceAll("_S(","_B(")}
+void main(){
+ float i=float(gl_VertexID);vec4 r=h4(i*.731+1.);
+ vec3 p,pb;float s,sb,k,kb;vec4 c,cb;
+ float m=smoothstep(0.,1.,clamp(uM*1.45-r.z*.45,0.,1.));
+ if(m<.999)form_A(i,r,uT,p,s,c,k);
+ if(m>.001){form_B(i,r,uT,pb,sb,cb,kb);
+  if(m>=.999){p=pb;s=sb;c=cb;k=kb;}
+  else{float az=1.-.75*sin(PI*m);p=mix(p,pb,m);p.xy+=vec2(sin(i+m*5.),cos(i*1.3+m*4.))*sin(PI*m)*.55;s=mix(s,sb,m)*az;c=mix(c,cb,m);k=m<.5?k:kb;}}
+ p.xy+=uP*(p.z+4.)*.035;
+ float d=CAM-p.z;bool kati=k>.5;
+ if(s<=0.||d<.12||kati!=(uPass==0)){gl_Position=vec4(2.,2.,2.,1.);gl_PointSize=0.;vC=vec4(0.);vK=0.;return;}
+ float f=F;
+ gl_Position=vec4(p.x*f/uAs,p.y*f,(d-40.)/40.*d*.9,d);
+ float b2=s*f/d*uH*.5;
+ float az=min(1.,b2/1.6);
+ gl_PointSize=max(b2,1.6);
+ vC=vec4(c.rgb,kati?c.a:c.a*az*az);vK=k;
+ vec3 p2=p+MERMI*.25;vec2 e1=p.xy/d,e2=p2.xy/(CAM-p2.z);vY=normalize(e2-e1);
+}`,Be=`#version 300 es
+precision highp float;
+in vec4 vC; flat in float vK; flat in vec2 vY; out vec4 o;
+void main(){
+ vec2 q=gl_PointCoord*2.-1.;q.y=-q.y;float r=dot(q,q);
+ if(vK<.5){if(r>1.)discard;float a=exp(-r*4.2)-.015;o=vec4(vC.rgb*max(a,0.)*vC.a,0.);return;}
+ if(vK>2.5){
+  // kurşun: yandan · uç sivri, gövde silindir, dip düz ∧ bir boğum
+  float x=dot(q,vY),y=dot(q,vec2(-vY.y,vY.x));float G=.235;
+  float u=clamp((x-.12)/.80,0.,1.);float w=G*pow(max(1.-u*u,0.),.62);
+  if(x<-.78)w=G*(1.-(-.78-x)*1.1);
+  if(x<-.92||x>.92||abs(y)>w)discard;
+  float n1=y/max(w,.001),nz=sqrt(max(1.-n1*n1,0.));vec3 nn=normalize(vec3(u*.75,n1,nz));
+  float i1=max(dot(nn,normalize(vec3(.15,.80,.55))),0.),pr=pow(max(dot(nn,normalize(vec3(.1,.55,.83))),0.),26.);
+  vec3 ba=mix(vec3(.62,.36,.20),vec3(.86,.55,.31),i1);
+  float bo=smoothstep(.030,.012,abs(x+.36))+smoothstep(.020,.008,abs(x+.46))*.6;
+  ba*=1.-.55*bo;if(x<-.80)ba*=.45;
+  o=vec4((ba*(.13+.95*i1)+vec3(1.,.90,.74)*pr*.75+vec3(.10,.30,.23)*pow(1.-nz,2.)*.8)*min(vC.a,1.),1.);return;
+ }
+ if(r>1.)discard;
+ float h=sqrt(1.-r);vec3 n=vec3(q,h),l=normalize(vec3(-.45,.65,.62));
+ if(vK<1.5){
+  float cuk=smoothstep(.62,.0,r);
+  vec3 n2=normalize(vec3(q*(1.-1.9*cuk),h+.25));
+  float i=max(dot(n2,l),0.);
+  o=vec4(vC.rgb*(.20+.95*i)*(1.-.38*cuk)*vC.a+vec3(1.,.5,.35)*pow(1.-h,3.)*.28*vC.a,1.);
+ }else{
+  float kn=pow(1.-h,2.4),pa=pow(max(dot(reflect(-l,n),vec3(0,0,1)),0.),38.);
+  float ic=exp(-dot(q-vec2(.1,-.15),q-vec2(.1,-.15))*2.6);
+  o=vec4(vC.rgb*(ic*vC.a*1.25+kn*.55+.05)+pa*vec3(.75,.72,.68),1.);
+ }
+}`,Ne=`#version 300 es
+void main(){vec2 p=vec2((gl_VertexID<<1)&2,gl_VertexID&2);gl_Position=vec4(p*2.-1.,.9999,1.);}`,Ke=(n,r)=>`${ae}
+uniform vec2 uR; out vec4 o;
+${n.replaceAll("_S(","_A(")}
+${r.replaceAll("_S(","_B(")}
+void main(){
+ vec2 uv=(gl_FragCoord.xy-.5*uR)/uR.y;
+ vec3 c=uM<.001?sky_A(uv,uT):uM>.999?sky_B(uv,uT):mix(sky_A(uv,uT),sky_B(uv,uT),smoothstep(.1,.9,uM));
+ c=1.-exp(-c*1.25);
+ c+=(h2(gl_FragCoord.xy+fract(uT)*61.)-.5)*.012;
+ o=vec4(max(c,0.),1.);
+}`;function ze(n,r,c){let p=document.querySelector("canvas"),t=p.getContext("webgl2",{antialias:!1,alpha:!1,powerPreference:"high-performance"}),u=document.documentElement;if(!t)return void u.classList.add("ortamsiz");let _=(e,o)=>{let a=t.createProgram();for(let[s,h]of[[t.VERTEX_SHADER,e],[t.FRAGMENT_SHADER,o]]){let l=t.createShader(s);if(t.shaderSource(l,h),t.compileShader(l),t.attachShader(a,l),!t.getShaderParameter(l,t.COMPILE_STATUS)&&!t.isContextLost())throw Error(t.getShaderInfoLog(l)??"gölgelendirici derlenmedi")}t.linkProgram(a);let i={};for(let s of["uT","uM","uAs","uH","uC","uP","uPass","uR","uL","uS"])i[s]=t.getUniformLocation(a,s);return{p:a,u:i}},C=new Map,k=(e,o)=>{let a=C.get(e)??new Map;C.set(e,a);let i=a.get(o)??{gok:_(Ne,Ke(e.glsl,o.glsl)),toz:_(Fe(e.glsl,o.glsl),Be),canli:/\buL\b/.test(`${e.glsl}
+${o.glsl}`)};return a.set(o,i),i},L=(e)=>k(r[e],r[Math.min(e+1,r.length-1)]);t.bindVertexArray(t.createVertexArray());let W=matchMedia("(prefers-reduced-motion: reduce)").matches,m=new URLSearchParams(location.search).get("an")?.split(":").map(Number),P=new URLSearchParams(location.search).get("h"),x=[...document.querySelectorAll("main>section")],j=()=>(document.querySelector("article:not([hidden]) section")??x[0]).offsetHeight||innerHeight,se=c.map((e,o)=>document.querySelector(`article[data-gun="${n[o]?.tarih}"]`)),g=-1,T=0,z=0,F=!1,B=!0,le="",ce=null,ue=16.666666666666668,me=33.333333333333336,Pe=600,N=-1/0,K=600000,de=()=>K>0&&!m&&performance.now()-Math.max(0,N)>K,S=0,we=0,U="",Re=()=>{if(S)return;let e=S=++we;if(u.classList.add("terk"),u.classList.contains("ortamsiz"))return;p.toBlob((o)=>{if(!o||S!==e)return;u.style.setProperty("--kare",`url(${U=URL.createObjectURL(o)})`),u.classList.add("dondu")},"image/jpeg",0.92)},fe=()=>{if(!S)return;if(S=0,u.classList.remove("terk","dondu"),u.style.removeProperty("--kare"),U)URL.revokeObjectURL(U);U=""},X=0,Q=()=>{if(X||K<=0||m)return;X=setTimeout(()=>{if(X=0,!de())Q();else if(!S)b(!0)},Math.max(0,N)+K+50-performance.now())},V=!1,w=0,qe=()=>{if(!(me>0&&!m&&!V&&performance.now()-N>Pe))return void requestAnimationFrame(H);w=setTimeout(()=>{w=0,requestAnimationFrame(H)},Math.max(0,z+me-4-performance.now()))},Z=()=>{if(N=performance.now(),B||=S>0,Q(),F)b();if(!w)return;clearTimeout(w),w=0,requestAnimationFrame(H)},b=(e=!1)=>{if(B||=e,!F)return;F=!1,requestAnimationFrame((o)=>{z=o-ue,H(o)})},he=()=>[...se[g].querySelectorAll("section")],Ie=[...document.querySelectorAll("nav a")],R=0,E=0,pe=()=>{let e=Math.min(devicePixelRatio,1.6);R=p.width=Math.round(innerWidth*e),E=p.height=Math.round(innerHeight*e)};addEventListener("resize",()=>{pe(),fe(),b(!0)}),addEventListener("scroll",()=>{Z(),b()},{passive:!0});for(let e of["pointerdown","touchstart","touchmove","wheel","keydown","focus"])addEventListener(e,Z,{passive:!0});addEventListener("visibilitychange",()=>!document.hidden&&b(!0)),pe();let J=0,ee=0,q=0,I=0;addEventListener("pointermove",(e)=>{J=e.clientX/innerWidth*2-1,ee=1-e.clientY/innerHeight*2,Z(),b()});let y=null,te=new Map,ge=(e,o)=>{if(!y||y.state!=="running")return;if(!te.has(e)){let a=y.createGain();a.gain.value=0,a.connect(y.destination),te.set(e,{g:a,s:e.ses(y,a)})}for(let[a,{g:i,s}]of te)if(i.gain.setTargetAtTime(a===e?0.5:0,y.currentTime,0.5),a===e)s.tik(o)},He=(e,o)=>{if(u.classList.toggle(`${e}siz`,!o),document.querySelector(`[data-katman=${e}]`).setAttribute("aria-pressed",String(o)),b(!0),e!=="ses")return;if(o)(y??=new AudioContext).resume().then(()=>b());else y?.suspend()};for(let e of document.querySelectorAll("[data-katman]"))e.onclick=()=>He(e.dataset.katman,e.getAttribute("aria-pressed")!=="true");let M=-1,H=(e)=>{V=y?.state==="running";let o=m?m[1]:W?5:e/1000,a=Math.min(0.1,(e-z)/1000);if(e>z)ue=Math.min(100,e-z);if(z=e,g>=0)return void $e(o,a);let i=o,s=m?m[0]:Math.max(0,Math.min(x.length-1,scrollY/j())),h=Math.min(Math.floor(s),Math.max(0,x.length-2)),l=s-h,d=Math.round(s);if(d!==M){M=d,x.forEach((f,A)=>f.classList.toggle("burada",A===d)),Ie.forEach((f,A)=>A===d?f.setAttribute("aria-current","true"):f.removeAttribute("aria-current"));let v=n[d]?.tarih;history.replaceState(null,"",`${location.pathname}${location.search}${v?`#${v}`:""}`)}ge(r[d],i),ve(),ye(L(h),i,l,i,0)},$e=(e,o)=>{let{sahneler:a,an:i}=c[g],s=he(),h=P!==null?Number(P):Math.max(0,Math.min(s.length-1,scrollY/j())),l=Math.min(Math.floor(h),s.length-2),d=Math.round(h);if(d!==M)M=d,s.forEach((D,G)=>D.classList.toggle("burada",G===d));u.style.setProperty("--s",String(h/(s.length-1)));let v=i[l],f=i[l+1],A=e;if(typeof v==="number"&&typeof f==="number"){let D=h-l,G=v+(f-v)*D*D*(3-2*D);T=m||W?G:T+(G-T)*Math.min(1,o*2.4),V||=Math.abs(G-T)>0.001,A=T}let Ae=a[l],Le=a[l+1];ge(a[d],A),ve(),ye(k(Ae,Le),A,Ae===Le?0:h-l,e,h/(s.length-1))},ve=()=>{q+=(J-q)*0.04,I+=(ee-I)*0.04,V||=Math.abs(J-q)+Math.abs(ee-I)>0.001},ye=(e,o,a,i,s)=>{let h=u.classList.contains("ortamsiz"),l=h?"-":`${[o,a,e.canli?i:0,s,m?0:q,m?0:I].map(Math.fround).join()}|${R}x${E}`,d=!B&&l===le&&e===ce,v=de()&&y?.state!=="running";if(!h&&(!d||m||v&&!S))De(e,o,a,i,s);if(le=l,ce=e,B=!1,v)Re();else fe();if((d||v)&&!m&&y?.state!=="running")F=!0;else qe()},De=({gok:e,toz:o},a,i,s,h)=>{let l=R/E,d=({p:v,u:f})=>{if(t.useProgram(v),t.uniform1f(f.uT,a),t.uniform1f(f.uM,i),t.uniform1f(f.uAs,l),t.uniform1f(f.uH,E),t.uniform1f(f.uL,s),t.uniform1f(f.uS,h),t.uniform2f(f.uP,m?0:q,m?0:I),l>1)t.uniform2f(f.uC,l*0.2,0.06);else t.uniform2f(f.uC,0,0.2)};t.viewport(0,0,R,E),t.depthMask(!0),t.clear(t.DEPTH_BUFFER_BIT),t.disable(t.DEPTH_TEST),t.disable(t.BLEND),d(e),t.uniform2f(e.u.uR,R,E),t.drawArrays(t.TRIANGLES,0,3),t.enable(t.DEPTH_TEST),t.depthFunc(t.LEQUAL),d(o),t.uniform1i(o.u.uPass,0),t.drawArrays(t.POINTS,0,oe),t.depthMask(!1),t.enable(t.BLEND),t.blendFunc(t.ONE,t.ONE_MINUS_SRC_ALPHA),t.uniform1i(o.u.uPass,1),t.drawArrays(t.POINTS,0,oe)},Y=(e,o=0)=>{if(g=e,M=-1,u.classList.toggle("hikayede",e>=0),se.forEach((a,i)=>a?.toggleAttribute("hidden",i!==e)),e>=0)T=c[e].an[o]??0;b(!0)},ke=(e)=>{u.classList.add("perde"),setTimeout(()=>{e(),requestAnimationFrame(()=>u.classList.remove("perde"))},W?0:380)},be=(e)=>scrollTo({top:e*j(),behavior:"instant"}),Se=(e)=>ke(()=>{Y(e),be(0)}),xe=()=>{let e=g;ke(()=>{Y(-1),be(e)})},ne=()=>location.hash.slice(1).split("/");for(let e of document.querySelectorAll("[data-gir]"))e.onclick=()=>{history.pushState(null,"",`${location.pathname}${location.search}#${e.dataset.gir}/hikaye`),Se(n.findIndex((o)=>o?.tarih===e.dataset.gir))};for(let e of document.querySelectorAll("[data-cik]"))e.onclick=()=>{history.replaceState(null,"",`${location.pathname}${location.search}#${n[g].tarih}`),xe()};if(addEventListener("popstate",()=>{let[e,o]=ne(),a=n.findIndex((i)=>i?.tarih===e);if(o&&a>=0&&g<0)Se(a);else if(!o&&g>=0)xe()}),m&&P!==null)Y(m[0],Number(P));else if(ne()[1]&&!m)Y(n.findIndex((e)=>e?.tarih===ne()[0]));let Me=window.requestIdleCallback??((e)=>setTimeout(e,300));if(addEventListener("scrollend",()=>g<0&&Me(()=>void L(Math.min(M,Math.max(0,x.length-2))))),m)document.body.style.setProperty("--kay",String(-Number(P??m[0])));else if(location.hash&&g<0)document.querySelector(`section[data-gun="${location.hash.slice(1)}"]`)?.scrollIntoView({behavior:"instant"});requestAnimationFrame(H),Q(),Me(()=>void L(Math.min(1,Math.max(0,x.length-2))));let Ge=(e)=>{let o=g<0?x:he();o[Math.max(0,Math.min(o.length-1,M+e))].scrollIntoView({behavior:"smooth"})};addEventListener("keydown",(e)=>{if(e.target instanceof HTMLTextAreaElement)return;if(e.key==="Escape"&&g>=0)document.querySelector("[data-cik]").click();if(e.key==="ArrowDown"||e.key==="ArrowUp")e.preventDefault(),Ge(e.key==="ArrowDown"?1:-1)})}var Ee={glsl:`
+float soz_S(float t){return .3+.7*smoothstep(.25,.75,vn(vec2(t*1.7,3.)))*(.55+.45*vn(vec2(t*6.,9.)));}
+vec3 sky_S(vec2 uv,float t){
+ float g=exp(-dot(uv*vec2(.7,1.5),uv*vec2(.7,1.5))*5.);
+ return vec3(.006,.006,.012)+g*vec3(.045,.03,.09)*(.6+.6*soz_S(t));
+}
+void form_S(float i,vec4 r,float t,out vec3 p,out float s,out vec4 c,out float k){
+ float L=26.,n=floor(mod(i,L)),u=floor(i/L)/1000.;
+ float x=(u*2.-1.);float e=exp(-x*x*9.);
+ float gec=t-n*.09;
+ float a=(vn(vec2(x*9.+n*3.1,gec*.9))*.6+vn(vec2(x*26.-n*5.,gec*1.7))*.4);
+ a=pow(a,2.2)*e*soz_S(gec)*2.5;
+ float z=1.6-n*.17;
+ p=vec3(uC.x*W*.62+x*(2.4+uAs*1.6),uC.y*W-1.95+n*.145+a*1.15,z);
+ s=.030+.020*a; k=0.;
+ float on=1.-n/L;
+ c=vec4(mix(vec3(.36,.30,.66),vec3(.93,.88,1.),clamp(a*1.3,0.,1.)),(.34+1.1*clamp(a,0.,1.))*(.35+.65*on)*smoothstep(1.,.8,abs(x)));
+}`,isik:"#cfc2ff",ses:(n,r)=>{let c=n.createBiquadFilter();c.type="bandpass",c.Q.value=1.4;let p=n.createGain();return Te(n).connect(c).connect(p).connect(r),{tik:(t)=>{c.frequency.setTargetAtTime(320+180*Math.sin(t*2.1)+90*Math.sin(t*5.3),n.currentTime,0.08),p.gain.setTargetAtTime(0.12+0.1*Math.max(0,Math.sin(t*1.3)),n.currentTime,0.15)}}}};var _e={glsl:`
+vec3 sky_S(vec2 uv,float t){return vec3(.004,.004,.008);}
+void form_S(float i,vec4 r,float t,out vec3 p,out float s,out vec4 c,out float k){k=0.;p=vec3(0.,0.,-100.);s=0.;c=vec4(0.);}`,isik:"#e8e2d6",ses:()=>({tik:()=>{}})};if(new URLSearchParams(location.search).has("an"))document.documentElement.dataset.an="";var O=matchMedia("(max-width:760px)"),Ce=(n)=>!n.matches(".sahne-tik")&&getComputedStyle(n).position!=="absolute",re=(n)=>{n.classList.remove("kureli");for(let r of n.querySelectorAll(".isik"))r.classList.remove("acik")};for(let n of document.querySelectorAll(".isik"))n.onclick=(r)=>{r.stopPropagation();let c=n.parentElement;if(O.matches&&n.classList.contains("acik"))return re(c);for(let p of c.querySelectorAll(".isik"))p.classList.toggle("acik",p===n);c.classList.toggle("kureli",O.matches)};for(let n of document.querySelectorAll("main>section"))n.addEventListener("click",(r)=>{if(n.classList.contains("kureli")&&!r.target.closest(".isik,a,button,summary"))re(n)});if(O.matches)for(let n of document.querySelectorAll("main>section"))re(n);var ie=()=>{let n=document.querySelector("header").getBoundingClientRect().bottom;for(let r of document.querySelectorAll("main>section")){if(r.style.removeProperty("--z"),!O.matches)continue;let c=[...r.children].filter(Ce);if(!c.length)continue;let p=r.getBoundingClientRect().top,t=Math.min(...c.map((k)=>k.offsetTop)),u=r.offsetHeight-parseFloat(getComputedStyle(r).paddingBottom),_=[...r.querySelectorAll(".isik")].filter((k)=>!Ce(k)).map((k)=>{let L=k.getBoundingClientRect();return L.top+L.height/2+parseFloat(getComputedStyle(k).getPropertyValue("--b"))*0.725-p}),C=(_.length?Math.max(..._):n)+20;if(t<C)r.style.setProperty("--z",String((u-C)/(u-t)))}};ie();addEventListener("resize",ie);for(let n of document.querySelectorAll("[data-katman]"))n.addEventListener("click",()=>setTimeout(ie,0));for(let[n,r]of[...document.querySelectorAll("nav a")].entries())r.onclick=(c)=>{c.preventDefault(),document.querySelectorAll("section")[n].scrollIntoView({behavior:"smooth"})};ze([null,{tarih:"astra3--astra3"}],[Ee,_e],[null,null]);
+</script><style>
+main>section:has(>.film){isolation:isolate}
+main>section>.film{position:absolute;inset:0;z-index:-1;max-width:none;zoom:1!important;transform:none!important;overflow:hidden;cursor:pointer;transition:opacity .7s .05s}
+.film .serit{position:absolute;inset:0;display:flex;transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.film .serit>div{flex:0 0 100%;position:relative;transition:opacity .6s}
+.film .serit>div:not(.su){opacity:.25}
+.film video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;background:#000}
+.film .yt{position:absolute;inset:0;overflow:hidden;background:#000}
+.film .yt iframe{position:absolute;top:50%;left:50%;width:max(100%,177.78svh);height:max(100%,56.25vw);transform:translate(-50%,-50%);border:0;pointer-events:none}
+main>section.izliyor .film .su .yt iframe{pointer-events:auto}
+.film::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;-webkit-backdrop-filter:blur(14px) brightness(.7);backdrop-filter:blur(14px) brightness(.7);-webkit-mask:linear-gradient(90deg,#000 0%,#000 26%,transparent 50%);mask:linear-gradient(90deg,#000 0%,#000 26%,transparent 50%);transition:opacity .5s}
+.film::after{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(90deg,rgba(5,5,9,.86) 0%,rgba(5,5,9,.55) 30%,rgba(5,5,9,0) 58%),linear-gradient(0deg,rgba(5,5,9,.8),rgba(5,5,9,0) 28%),linear-gradient(180deg,rgba(5,5,9,.6),rgba(5,5,9,0) 16%);transition:opacity .5s}
+.eylemler{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.eylemler .gir{margin-top:0}
+.eylemler .izle{display:inline-flex;align-items:center;gap:9px;font:600 14px/1 -apple-system,system-ui,sans-serif;border-radius:99px;padding:11px 20px;background:#f3f0ea;color:#0a0a10;transition:.2s}
+.eylemler .izle::before{content:"";border-left:9px solid currentColor;border-top:6px solid transparent;border-bottom:6px solid transparent}
+.eylemler .izle:hover{background:#fff}
+main>section>.sira{position:absolute;right:calc(clamp(16px,2.4vw,36px) + 86px);bottom:clamp(96px,13svh,150px);max-width:none!important;display:flex;align-items:center;gap:4px;font:600 13px/1 -apple-system,system-ui,sans-serif;color:#f3f0ea;border:1px solid rgba(243,240,234,.45);border-radius:99px;padding:4px;background:rgba(5,5,9,.55)}
+.sira button{width:30px;height:30px;padding:0;border-radius:50%;display:grid;place-items:center;font-size:16px}
+.sira button:hover:not(:disabled){background:#f3f0ea;color:#0a0a10}
+.sira button:disabled{opacity:.3;cursor:default}
+.sira span{min-width:38px;text-align:center}
+main>section>.kunye,main>section>h2,main>section>p{transition:opacity .25s}
+main>section.donuyor>.kunye,main>section.donuyor>h2,main>section.donuyor>p,main>section.donuyor>.insa{opacity:0!important}
+@media(prefers-reduced-motion:reduce){.film .serit{transition:none}}
+main>section.izliyor>.film{cursor:default}
+main>section.yazisiz>*:not(.film){opacity:0!important;pointer-events:none;transition:opacity .5s!important}
+main>section.yazisiz>.film::before,main>section.yazisiz>.film::after{opacity:0}
+html.yazisiz nav,html.yazisiz header,html.yazisiz footer{opacity:0;pointer-events:none}
+nav,header,footer{transition:opacity .3s}
+.sozsiz main>section>.film{visibility:visible}
+.ortamsiz main>section>.film{visibility:hidden}
+.arka-ac b{margin-top:0}
+.kunye{margin-top:14px;display:grid;grid-template-columns:max-content 1fr;gap:5px 14px;max-width:min(46ch,100%)!important;font:400 14.5px/1.4 -apple-system,system-ui,sans-serif;color:#cdc6ba}
+.kunye dt{opacity:.62}.kunye dd{margin:0;color:#f3f0ea}
+.kunye .kitle{display:inline-flex;gap:2px;padding:2px;border:1px solid rgba(243,240,234,.35);border-radius:99px;vertical-align:middle}
+.kunye .kitle button{font:500 13px/1 -apple-system,system-ui,sans-serif;padding:6px 11px;border-radius:99px;color:#cdc6ba}
+.kunye .kitle button[aria-pressed=true]{background:#f3f0ea;color:#0a0a10}
+.kunye .kitle button:hover:not([aria-pressed=true]){color:#f3f0ea}
+.kunye .kitle-not{margin-left:8px;font-size:12.5px;opacity:.7}
+.arka h3{margin-top:10px;font:400 clamp(21px,1.9vw,27px)/1.25 ui-serif,"New York",Georgia,serif;max-width:min(30ch,100%)}
+.arka .kunye{margin-top:44px;max-width:min(62ch,100%)!important}
+.arka{position:fixed;inset:0;z-index:20;overflow-y:auto;overscroll-behavior:contain;background:rgba(5,5,9,.92);-webkit-backdrop-filter:blur(18px);backdrop-filter:blur(18px);padding:clamp(84px,13svh,132px) clamp(24px,6vw,96px) 96px;opacity:0;transition:opacity .3s}
+.arka[hidden]{display:none}
+html.arkada .arka{opacity:1}
+html.arkada{overflow:hidden}
+.arka-ust{position:fixed;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:clamp(16px,2.4vw,32px) clamp(24px,6vw,96px);font:500 14px/1 -apple-system,system-ui,sans-serif;background:linear-gradient(180deg,rgba(5,5,9,.96) 55%,transparent)}
+.arka-ust span{color:#cfc9be}
+.arka-ust div{display:flex;gap:12px}
+.arka h2{font-size:clamp(30px,3.6vw,52px);max-width:min(18ch,100%)}
+.arka time{display:block;margin:44px 0 0}
+.arka p{max-width:min(62ch,100%);margin-top:18px}
+.arka .not{margin-top:18px;font:400 14.5px/1.5 -apple-system,system-ui,sans-serif;color:#cdc6ba;max-width:min(62ch,100%)}
+.arka .not a{color:inherit}
+@media(max-width:760px){.film::before{-webkit-mask:linear-gradient(0deg,#000 0%,#000 30%,transparent 60%);mask:linear-gradient(0deg,#000 0%,#000 30%,transparent 60%)}main>section>.sira{right:56px;top:calc(env(safe-area-inset-top,0px) + 76px);bottom:auto}.arka{padding-left:16px;padding-right:16px}.arka-ust{padding-left:16px;padding-right:16px}}
+@media(prefers-reduced-motion:reduce){main>section>.film{transition:none}}
+[data-an] main>section>.film{transition:none!important}
+</style><script type="module">(function istemci(filmler) {
+  const kok = document.documentElement, ogeler = new Map;
+  let izlenen = null;
+  const sesli = () => document.querySelector("[data-katman=ses]")?.getAttribute("aria-pressed") === "true", oyna = (v) => void v.play().catch(() => {
+    v.muted = !0;
+    v.play().catch(() => {});
+  }), ayarla = () => {
+    const durgun = kok.classList.contains("terk") || kok.classList.contains("arkada") || kok.classList.contains("ortamsiz");
+    for (const [s, d] of ogeler)
+      d.videolar.forEach((v, j) => {
+        if (s === izlenen && j === d.i)
+          return;
+        v.controls = !1;
+        v.loop = !0;
+        v.muted = !sesli();
+        if (j === d.i && s.classList.contains("burada") && !durgun) {
+          if (v.paused)
+            oyna(v);
+        } else
+          v.pause();
+      });
+  }, yazisiz = (s, var_) => {
+    s.classList.toggle("yazisiz", var_);
+    kok.classList.toggle("yazisiz", var_);
+  }, cik = () => {
+    if (!izlenen)
+      return;
+    izlenen.classList.remove("izliyor");
+    yazisiz(izlenen, !1);
+    izlenen = null;
+    ayarla();
+  }, izle = (s) => {
+    const d = ogeler.get(s), v = d.videolar[d.i];
+    izlenen = s;
+    s.classList.add("izliyor");
+    v.loop = !1;
+    v.muted = !1;
+    v.controls = !0;
+    v.currentTime = 0;
+    oyna(v);
+    ayarla();
+  }, kunye = (f, haric = "") => {
+    const dl = document.createElement("dl");
+    dl.className = "kunye";
+    for (const [ad, deger] of f.kunye)
+      if (ad !== haric) {
+        const dt = document.createElement("dt");
+        dt.textContent = ad;
+        const dd = document.createElement("dd");
+        if (deger.startsWith("https://")) {
+          const a = document.createElement("a");
+          a.href = deger;
+          a.target = "_blank";
+          a.rel = "noopener";
+          a.textContent = deger.slice(8);
+          a.style.color = "inherit";
+          a.onclick = (e) => e.stopPropagation();
+          dd.append(a);
+        } else
+          dd.textContent = deger;
+        dl.append(dt, dd);
+      }
+    if (f.kitle && !haric)
+      dl.append(...kitleSatiri(f));
+    return dl;
+  }, kitleler = new Map, kitleSatiri = (f) => {
+    const k = f.kitle, dt = document.createElement("dt");
+    dt.textContent = "kitle";
+    const dd = document.createElement("dd"), grup = document.createElement("span");
+    grup.className = "kitle";
+    const not = document.createElement("span");
+    not.className = "kitle-not";
+    const ciz = () => {
+      const d = kitleler.get(k.kimlik) ?? k.deger;
+      for (const b of grup.querySelectorAll("button"))
+        b.setAttribute("aria-pressed", String(b.dataset.deger === d));
+    };
+    for (const [deger, ad] of [["herkes", "herkes"], ["ben", "yaln\u0131z ben"]]) {
+      const b = document.createElement("button");
+      b.dataset.deger = deger;
+      b.textContent = ad;
+      b.onclick = async (e) => {
+        e.stopPropagation();
+        if ((kitleler.get(k.kimlik) ?? k.deger) === deger)
+          return;
+        const fd = new FormData;
+        fd.set("gun", k.kimlik);
+        fd.set("parca", "kitle");
+        fd.set("hal", deger === "herkes" ? "\u2713" : "\u2717");
+        const r = await fetch("geri-bildirim", { method: "POST", body: fd }).catch(() => null);
+        if (!r?.ok) {
+          not.textContent = r ? await r.text() : "yaln\u0131z sahip sayfas\u0131nda de\u011Fi\u015Fir";
+          return;
+        }
+        kitleler.set(k.kimlik, deger);
+        not.textContent = deger === "herkes" ? "yemreak.com/atolye'ye gidiyor" : "yemreak.com/atolye'den d\xFC\u015F\xFCyor";
+        ciz();
+      };
+      grup.append(b);
+    }
+    ciz();
+    grup.addEventListener("ciz", ciz);
+    dd.append(grup, not);
+    return [dt, dd];
+  };
+  if (filmler.some((f) => f.cekimler.some((c) => c.kitle)))
+    fetch("durum").then((r) => r.json()).then((d) => {
+      for (const x of d)
+        if (x.parca === "kitle" && (x.hal === "\u2713" || x.hal === "\u2717"))
+          kitleler.set(x.gun, x.hal === "\u2713" ? "herkes" : "ben");
+      for (const b of document.querySelectorAll(".kunye .kitle button"))
+        b.closest(".kitle").dispatchEvent(new Event("ciz"));
+    }).catch(() => {});
+  const arka = document.createElement("aside");
+  arka.className = "arka";
+  arka.hidden = !0;
+  arka.setAttribute("aria-label", "Behind the story");
+  document.body.append(arka);
+  const kapat = () => {
+    if (arka.hidden)
+      return;
+    kok.classList.remove("arkada");
+    arka.hidden = !0;
+    ayarla();
+  }, ac = (f) => {
+    cik();
+    arka.replaceChildren();
+    const ust = document.createElement("div");
+    ust.className = "arka-ust";
+    const ad = document.createElement("span");
+    ad.textContent = `Behind the story \xB7 ${f.yapan}`;
+    const dugmeler = document.createElement("div"), kopya = document.createElement("button");
+    kopya.className = "hap";
+    const kopyaAdi = f.hamleler.length > 1 ? "S\xF6zleri kopyala" : "S\xF6z\xFC kopyala";
+    kopya.textContent = kopyaAdi;
+    kopya.onclick = () => void navigator.clipboard.writeText(f.hamleler.map((x) => x.metin).join(`
+
+`)).then(() => {
+      kopya.textContent = "Kopyaland\u0131";
+      setTimeout(() => kopya.textContent = kopyaAdi, 1600);
+    });
+    const don = document.createElement("button");
+    don.className = "hap";
+    don.textContent = "Filme d\xF6n";
+    don.onclick = kapat;
+    dugmeler.append(kopya, don);
+    ust.append(ad, dugmeler);
+    const ic = document.createElement("div"), h = document.createElement("h2");
+    h.textContent = f.hamleler.length > 1 ? "Hamlelerim" : "Hamlem";
+    ic.append(h);
+    for (const x of f.hamleler) {
+      const t = document.createElement("time");
+      t.textContent = x.ust;
+      const ne = document.createElement("h3");
+      ne.textContent = x.ne;
+      ic.append(t, ne);
+      for (const par of x.metin.split(`
+
+`)) {
+        const p = document.createElement("p");
+        p.textContent = par;
+        ic.append(p);
+      }
+    }
+    ic.append(kunye(f, "hamle"));
+    const not = document.createElement("div");
+    not.className = "not";
+    not.append("S\xF6zle birlikte giden ekran i\u015Faretleri ve ortam (yetenekler, proje kurallar\u0131) burada yok.");
+    if (f.esin) {
+      const a = document.createElement("a");
+      a.href = f.esin.adres;
+      a.target = "_blank";
+      a.rel = "noopener";
+      a.textContent = f.esin.ad;
+      not.append(" Esin: ", a, ".");
+    }
+    ic.append(not);
+    arka.append(ust, ic);
+    arka.hidden = !1;
+    arka.scrollTop = 0;
+    requestAnimationFrame(() => kok.classList.add("arkada"));
+    ayarla();
+  };
+  arka.addEventListener("click", (e) => e.target === arka && kapat());
+  let ytApi = null;
+  const ytYukle = () => ytApi ??= new Promise((coz) => {
+    const w = window;
+    w.onYouTubeIframeAPIReady = () => coz();
+    const sc = document.createElement("script");
+    sc.src = "https://www.youtube.com/iframe_api";
+    document.head.append(sc);
+  }), ytOynatici = (id, kapak, yuva) => {
+    const ev = new EventTarget, kutu = document.createElement("div");
+    kutu.className = "yt";
+    const yer = document.createElement("div");
+    kutu.append(yer);
+    yuva.append(kutu);
+    let p = null, durum = -1, sessiz = !0, dongu = !0;
+    const bekleyen = [], yap = (f) => p ? f(p) : bekleyen.push(f);
+    ytYukle().then(() => {
+      new window.YT.Player(yer, {
+        videoId: id,
+        playerVars: { autoplay: 0, controls: 0, disablekb: 1, playsinline: 1, rel: 0, modestbranding: 1, start: Math.floor(kapak), mute: 1, cc_load_policy: 0, iv_load_policy: 3 },
+        events: {
+          onReady: (e) => {
+            p = e.target;
+            p.mute();
+            p.unloadModule?.("captions");
+            for (const f of bekleyen.splice(0))
+              f(p);
+            ev.dispatchEvent(new Event("loadedmetadata"));
+          },
+          onStateChange: (e) => {
+            durum = e.data;
+            if (e.data === 1)
+              ev.dispatchEvent(new Event("play"));
+            else if (e.data === 2)
+              ev.dispatchEvent(new Event("pause"));
+            else if (e.data === 0)
+              if (dongu)
+                yap((q) => {
+                  q.seekTo(0, !0);
+                  q.playVideo();
+                });
+              else
+                ev.dispatchEvent(new Event("ended"));
+          }
+        }
+      });
+    });
+    return {
+      addEventListener: (t, f) => ev.addEventListener(t, f),
+      play: () => {
+        yap((q) => q.playVideo());
+        return Promise.resolve();
+      },
+      pause: () => yap((q) => q.pauseVideo()),
+      get paused() {
+        return durum !== 1 && durum !== 3;
+      },
+      get muted() {
+        return sessiz;
+      },
+      set muted(x) {
+        sessiz = x;
+        yap((q) => x ? q.mute() : q.unMute());
+      },
+      get loop() {
+        return dongu;
+      },
+      set loop(x) {
+        dongu = x;
+      },
+      set currentTime(t) {
+        yap((q) => q.seekTo(t, !0));
+      },
+      set controls(_) {},
+      set playsInline(_) {},
+      set preload(_) {},
+      videoWidth: 16,
+      videoHeight: 9
+    };
+  };
+  for (const f of filmler) {
+    const s = document.querySelector(`main>section[data-gun="${f.durak}"]`);
+    if (!s || !f.cekimler.length)
+      continue;
+    const kutu = document.createElement("div");
+    kutu.className = "film";
+    kutu.tabIndex = 0;
+    kutu.setAttribute("role", "button");
+    const serit = document.createElement("div");
+    serit.className = "serit";
+    const yuva = [], videolar = [];
+    for (const c of f.cekimler) {
+      const y = document.createElement("div"), v = c.youtube ? ytOynatici(c.youtube, c.kapak, y) : document.createElement("video");
+      if (c.video && !c.youtube)
+        v.src = `${c.video}#t=${c.kapak}`;
+      v.muted = !0;
+      v.loop = !0;
+      v.playsInline = !0;
+      v.preload = "metadata";
+      v.addEventListener("loadedmetadata", () => v.videoHeight && kutu.style.setProperty("--o", String(v.videoWidth / v.videoHeight)));
+      v.addEventListener("ended", () => izlenen === s && cik());
+      v.addEventListener("play", () => izlenen === s && videolar[durum.i] === v && yazisiz(s, !0));
+      v.addEventListener("pause", () => izlenen === s && videolar[durum.i] === v && yazisiz(s, !1));
+      if (!c.youtube)
+        y.append(v);
+      yuva.push(y);
+      videolar.push(v);
+    }
+    serit.append(...yuva);
+    const et = document.createElement("button");
+    et.className = "izle";
+    const sira = document.createElement("div");
+    sira.className = "sira";
+    const geri = document.createElement("button"), ileri = document.createElement("button"), sayac = document.createElement("span");
+    geri.textContent = "\u2039";
+    ileri.textContent = "\u203A";
+    geri.setAttribute("aria-label", "daha yeni \xE7ekim");
+    ileri.setAttribute("aria-label", "daha eski \xE7ekim");
+    sira.append(geri, sayac, ileri);
+    kutu.append(serit);
+    const d = document.createElement("button");
+    d.className = "gir arka-ac";
+    const b = document.createElement("b");
+    b.textContent = "Behind the story";
+    d.append(b);
+    let dl = kunye(f.cekimler[0]);
+    const eylemler = document.createElement("div");
+    eylemler.className = "eylemler";
+    eylemler.append(et, d);
+    s.append(dl, eylemler, ...f.cekimler.length > 1 ? [sira] : [], kutu);
+    const durum = { f, i: 0, videolar, yuva, git: () => {} };
+    et.onclick = (e) => {
+      e.stopPropagation();
+      izle(s);
+    };
+    const yaz = () => {
+      const c = f.cekimler[durum.i], h = s.querySelector(":scope>h2"), p = s.querySelector(":scope>p"), a = s.querySelector(":scope>.insa a");
+      if (h)
+        h.textContent = c.yapan;
+      if (p)
+        p.textContent = c.govde;
+      if (a) {
+        a.textContent = c.kaynak.ad;
+        a.href = c.kaynak.adres;
+      }
+      const yeni = kunye(c);
+      dl.replaceWith(yeni);
+      dl = yeni;
+      et.textContent = `\u0130zle \xB7 ${Math.round(c.sure)} sn`;
+      kutu.setAttribute("aria-label", `${c.yapan} filmini izle`);
+      sayac.textContent = `${durum.i + 1} / ${f.cekimler.length}`;
+      geri.disabled = durum.i === 0;
+      ileri.disabled = durum.i === f.cekimler.length - 1;
+      d.onclick = () => ac(c);
+    };
+    durum.git = (n) => {
+      const i = Math.max(0, Math.min(f.cekimler.length - 1, n));
+      if (i === durum.i)
+        return;
+      if (izlenen === s)
+        cik();
+      durum.i = i;
+      serit.style.transform = `translateX(${-i * 100}%)`;
+      yuva.forEach((y, j) => y.classList.toggle("su", j === i));
+      s.classList.add("donuyor");
+      setTimeout(() => {
+        yaz();
+        s.classList.remove("donuyor");
+      }, 250);
+      ayarla();
+    };
+    yuva[0].classList.add("su");
+    yaz();
+    geri.onclick = (e) => {
+      e.stopPropagation();
+      durum.git(durum.i - 1);
+    };
+    ileri.onclick = (e) => {
+      e.stopPropagation();
+      durum.git(durum.i + 1);
+    };
+    kutu.addEventListener("click", (e) => {
+      e.stopPropagation();
+      if (izlenen !== s)
+        izle(s);
+    });
+    kutu.addEventListener("keydown", (e) => {
+      if ((e.key === "Enter" || e.key === " ") && izlenen !== s) {
+        e.preventDefault();
+        izle(s);
+      }
+    });
+    let tekerSon = 0, tekerToplam = 0, tekerKilit = !1;
+    s.addEventListener("wheel", (e) => {
+      if (Math.abs(e.deltaX) <= Math.abs(e.deltaY) || izlenen === s)
+        return;
+      e.preventDefault();
+      const simdi = performance.now();
+      if (simdi - tekerSon > 220) {
+        tekerToplam = 0;
+        tekerKilit = !1;
+      }
+      tekerSon = simdi;
+      if (tekerKilit)
+        return;
+      tekerToplam += e.deltaX;
+      if (Math.abs(tekerToplam) > 60) {
+        durum.git(durum.i + Math.sign(tekerToplam));
+        tekerKilit = !0;
+      }
+    }, { passive: !1 });
+    let dokunus = null;
+    s.addEventListener("touchstart", (e) => {
+      const t = e.touches[0];
+      dokunus = t ? { x: t.clientX, y: t.clientY } : null;
+    }, { passive: !0 });
+    s.addEventListener("touchend", (e) => {
+      const t = e.changedTouches[0];
+      if (!dokunus || !t)
+        return;
+      const dx = t.clientX - dokunus.x, dy = t.clientY - dokunus.y;
+      dokunus = null;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5)
+        durum.git(durum.i + (dx < 0 ? 1 : -1));
+    }, { passive: !0 });
+    s.addEventListener("click", (e) => izlenen === s && !e.target.closest(".film") && cik());
+    ogeler.set(s, durum);
+    new MutationObserver(() => {
+      if (izlenen === s && !s.classList.contains("burada"))
+        cik();
+      else
+        ayarla();
+    }).observe(s, { attributes: !0, attributeFilter: ["class"] });
+  }
+  new MutationObserver(ayarla).observe(kok, { attributes: !0, attributeFilter: ["class"] });
+  for (const k of document.querySelectorAll("[data-katman]"))
+    k.addEventListener("click", () => setTimeout(ayarla, 0));
+  addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+      if (!arka.hidden)
+        kapat();
+      else
+        cik();
+      return;
+    }
+    if ((e.key === "ArrowRight" || e.key === "ArrowLeft") && arka.hidden && !(e.target instanceof HTMLTextAreaElement)) {
+      const s = [...ogeler.keys()].find((x) => x.classList.contains("burada"));
+      if (!s)
+        return;
+      e.preventDefault();
+      const d = ogeler.get(s);
+      d.git(d.i + (e.key === "ArrowRight" ? 1 : -1));
+      return;
+    }
+    if (arka.hidden || e.key !== "ArrowDown" && e.key !== "ArrowUp")
+      return;
+    e.preventDefault();
+    e.stopImmediatePropagation();
+    arka.scrollBy({ top: e.key === "ArrowDown" ? 160 : -160, behavior: "smooth" });
+  }, !0);
+  ayarla();
+})([{"durak":"astra3--astra3","cekimler":[{"yapan":"Astra · fabrikasız","govde":"Çok kötü.","kaynak":{"ad":"gpt-6.3-astra · astra3 · 63 sn · 18 Aralık","adres":"https://youtu.be/bDUHpWMQa8w"},"youtube":"bDUHpWMQa8w","video":"","kapak":52.65,"sure":62.875,"hamleler":[{"ust":"17 Aralık 21:50 · 1. hamle","ne":"Aynı sözü, kurallarımı ve yeteneklerimi temizlediğim ajana verdim","metin":"Şimdi merak ettiğim bir olay var, o da şu. Bak bu video ile alakalı. Şimdi XQC bu videoyu izlersin, tamam mı? Bu videoda mesela ChatGPT'yi, Google Gemini'yi falan filan hepsini The Last Airbender'la mükemmel meşleştirmiş. Ve biz de mesela aynı bu hikayeyi buna benzer bir şekilde yapabilme şansımız var mı? Bak birebir hikaye mükemmel, her şey çok güzel. ChatGPT, Google Gemini falan filan.\n\nVe biz de bunu mesela Ops'e uygulayacağız. Yani diyeceğiz ki Ops'in storiesine, markasına falan bakarsın. Ve şeyimiz var. Mesela The Last GPU falan demişti. Grok'ları, Gemini'leri falan filan koymuş falan. Geçişler de çok iyi. Aşırı iyi hatta. Film geçişleri falan. Bizim animasyon ve marka mantığına bakarsın. Yine aynı story, yine aynı Gemini'ler falan filan. Buradaki tek farkımız bizim şu.\n\nYine aynı hikaye geçişini falan yapacağız. Yani onları birebir kaynak kodlarla falan öğretmeye çalış. Yani işte Elon'un Grok botlarıyla falan şey yapması da. Elon'un da kötü karakter diye alınır. Ateş Kralı konulmuş. Grok botlarıyla dünyayı yok etmesinden falan bahsediyor. Bak bu da çok güzel. Ve olayımız şu bak. Sonra avatarı gösteriyor, tamam mı?\n\nAvatarda bizim de yapmaya çalıştığımız şu XQC falan koymak istemiyoruz. Bunu umursamıyoruz. Daha çok şey yapmamız lazım. Avatarı Opus'u kullanan kişiymiş gibi hayal edeceğiz. Kişiye sunmaya çalıştığımız hissiyat aslında bu. Yani sen aslında eğerleri kullanırken, Opus'u kendi sesine falan konuşuyorken olduğun kişi aslında bir avatar. Hani AI'ları büküyorsun gibi düşün.\n\nHer bir kampanyanın şeyini büküyorsun tarzı düşün. Yani tam oraya mesela Opus kullanan kişi imajını vereceğiz. Yani Opus kullanan kişi kendisini öyle bir kişiliğe bürünmüş gibi hissettirecek. Hatta Opus karşı tarafı hissetmeye çalıştığımız hissiyatlara bu örneği de koyabiliriz. Yani Opus personal için konuşuyor. Onu kullanırken mesela işte birden fazla AI ajantlarıyla falan çalıştığı bir şey düşün.\n\nKişi kendisini orada görsün, anladın mı? Zaten ben mesela şu an benim ajan panelime falan bakarsan ya da ajan panelinizin provası falan da var. Oradaki screenshotlara falan da bakarsan şeyi göreceksin. Ajan panelinde kaç tane? 20-30 tane ajanla çalışıyor. Ne demek? 20-30 tane şeyi büküyormuş gibi varsa, anladın mı? O şekilde story'e işle. Ve tam şey sahnesine şu işte XQC'nin sahnesi var. Avatar'da bükme sahnesi.\n\nTam bu sahnede tamam bir şey olması lazım. Oraya öyle bir boşluk koyalım ki kişi mesela kendisini orada görsün. Nasıl yapacağımızı bilmiyorum. Bunun ilk pratislere, tekniklere falan bakarsın belki. Ya da bizim diğer storylere, example hikayelere falan bakarsın. Nasıl bir şey yapmamız gerektiğini bilmiyorum. Kişi ama derdimiz kişi kendisini orada hissetsin.\n\nYani okey ben bunu kullanırken böyle mi olacağım gibi bir durum değişikliği yaşamasını istiyoruz. Nasıl diye o Nvidia şeylerini falan filan onları olduğu gibi alabiliriz. Yani hiçbir şey değiştirmemize bile gerek yok. Yani onları kendimiz kodlarla çizeriz. Benzerlerini falan çizmeye çalışırsın. Bak his daily limit falan filan diyor mesela, tamam mı? O da çok güzel bir şey yani. Daily limit'i aynı şekilde takip et.\n\nVe yine şu sahnede yani karakterlerin aynı gözükmesine gerektiğine dikkat edersin çizimde. Ve şey mesela buradaki kişiyi tabii kaldıracağız. XQC ile ilgilenmiyoruz çünkü biz. Şey yapacaksın. Yine kotası dolduğundan bahsediyor ama o kişi mesela XQC denilen kişi aslında bizim kullanıcıyı o pozisyona koymaya çalışıyoruz. Onu hissetmesini çalışıyoruz. Yani aranan bir kişilikmiş gibi hissetmesini.\n\nVe ondan sonra ne olacak mesela? Sonrasında gelen bir sahne var. XQC'nin kendi sanırım çok popüler olduğu bir repliği falan veriyor. Oradaki kısma da kişi Opus kullanırkenki halini tutacağız. Yani ne olacak? İşte o Opus destesini açarsın, tamam mı? Opus'in ajan panelini açarsın. Dikteden konuştuğuna dair notunu, çentiğini koyarsın. Yani tam o environment'ı koy.\n\nYani kişi onları yaparken gözüküyormuş gibi, anladın mı? Kişi kendisini mesela onları yaparken görüyormuş gibi düşün. Sonuçta insan kendisinin ne yaşadığı değil de dışarıdan nasıl gözüktüğünü falan önemsiyor. Bilmiyorum. O ayrımlara, sınırlara dikkat edersin. Ve o şekildeymiş gibi gösterin. Ve avatar olduğu kısım var mesela. Avatar olduğu kısımda elini falan kaldırıyor mesela, onu göreceksin. Orada şey olsun.\n\nNe gibi mesela şu an hani boşta bir tane ajanı mesela bir tane ajan, 2 tane ajanı varmış gibi düşün. Böyle bir sürü ajan sayısı artmaya başlıyor. Avatar olduğu zaman yani. Anladın mı? Mesela ajan sayısı artmaya başlıyor. Mesela o ajan paneline mesela artırımlı bir şey yaparsın. Bizim desteği tutarsın, bir animasyon, motion bir şey koyarsın. Ajan sayıları artmaya başladığını falan varsayarsın.\n\nYani ne olacak ki bir sürü agentlar çıkmaya başladığını falan düşün. O agentların çıkmaya başladığını falan filan düşün. Ne oluyor aslında? Avatar gücü aslında çok fazla agent'ı koordine edebiliyor olmasına bağlamaya çalışıyoruz. Sonra mesela ne oluyor? Avatar diye bir replik geliyor. O avatar repliğine de işte Opus diyeceğiz. Anladın mı? Tam bizim brand'i koyacaksın. Yine Opus.\n\nŞuraya direkt Opus personal diye koyabiliriz. Ve arkada narrator var mesela. Oradaki hani XQC falan ne diyorsa adamın ekine oraya you dersin. Direkt, sen dersin ya. Ve mesela diz çökmüş adamlar falan var mesela. Şuradaki diz çökmüş adamları göreceksin fotoğraf. Oraya da mesela Claude Code falan koyarsın. Şu an Gemini'yi desteklemiyoruz da Claude Code falan koyarsın.\n\nBir sürü küçük Claude ve küçük Claude ve Codex'ler gibi düşün. Videonun kendisini indir ve izlemeye çalış. Hatta bizim betiğimiz falan da var. ITG fiziği falan filan bul. İzle. Benim gözümden kaçan detaylar varsa da onları da kendin çıkar, bul. Hatta betiklerde geliştirmesi gerekiyorsa o detayları yakalamaya çalış. Çünkü burada çok fazla details var. Sahneyi, story'yi falan hepsini halledebiliyor olman lazım."}],"kunye":[["hamle","Aynı sözü, kurallarımı ve yeteneklerimi temizlediğim ajana verdim"],["bedel","$7,93 liste · $0,17 cebimden"],["paylaş","https://youtu.be/bDUHpWMQa8w"]],"esin":{"ad":"2techies.ai · The Last Promptbender","adres":"https://www.instagram.com/share/EICpOn6Bf"}},{"yapan":"Opus","govde":"Çirkin. Sesleri güzel, efektleri kötü.","kaynak":{"ad":"claude-opus-5-5 · 58 sn · 18 Aralık","adres":"https://youtu.be/KPDvwMi36RU"},"youtube":"KPDvwMi36RU","video":"","kapak":44,"sure":58,"hamleler":[{"ust":"17 Aralık 21:50 · 1. hamle","ne":"Ustanın videosunu gösterip sözü verdim","metin":"Şimdi merak ettiğim bir olay var, o da şu. Bak bu video ile alakalı. Şimdi XQC bu videoyu izlersin, tamam mı? Bu videoda mesela ChatGPT'yi, Google Gemini'yi falan filan hepsini The Last Airbender'la mükemmel meşleştirmiş. Ve biz de mesela aynı bu hikayeyi buna benzer bir şekilde yapabilme şansımız var mı? Bak birebir hikaye mükemmel, her şey çok güzel. ChatGPT, Google Gemini falan filan.\n\nVe biz de bunu mesela Ops'e uygulayacağız. Yani diyeceğiz ki Ops'in storiesine, markasına falan bakarsın. Ve şeyimiz var. Mesela The Last GPU falan demişti. Grok'ları, Gemini'leri falan filan koymuş falan. Geçişler de çok iyi. Aşırı iyi hatta. Film geçişleri falan. Bizim animasyon ve marka mantığına bakarsın. Yine aynı story, yine aynı Gemini'ler falan filan. Buradaki tek farkımız bizim şu.\n\nYine aynı hikaye geçişini falan yapacağız. Yani onları birebir kaynak kodlarla falan öğretmeye çalış. Yani işte Elon'un Grok botlarıyla falan şey yapması da. Elon'un da kötü karakter diye alınır. Ateş Kralı konulmuş. Grok botlarıyla dünyayı yok etmesinden falan bahsediyor. Bak bu da çok güzel. Ve olayımız şu bak. Sonra avatarı gösteriyor, tamam mı?\n\nAvatarda bizim de yapmaya çalıştığımız şu XQC falan koymak istemiyoruz. Bunu umursamıyoruz. Daha çok şey yapmamız lazım. Avatarı Opus'u kullanan kişiymiş gibi hayal edeceğiz. Kişiye sunmaya çalıştığımız hissiyat aslında bu. Yani sen aslında eğerleri kullanırken, Opus'u kendi sesine falan konuşuyorken olduğun kişi aslında bir avatar. Hani AI'ları büküyorsun gibi düşün.\n\nHer bir kampanyanın şeyini büküyorsun tarzı düşün. Yani tam oraya mesela Opus kullanan kişi imajını vereceğiz. Yani Opus kullanan kişi kendisini öyle bir kişiliğe bürünmüş gibi hissettirecek. Hatta Opus karşı tarafı hissetmeye çalıştığımız hissiyatlara bu örneği de koyabiliriz. Yani Opus personal için konuşuyor. Onu kullanırken mesela işte birden fazla AI ajantlarıyla falan çalıştığı bir şey düşün.\n\nKişi kendisini orada görsün, anladın mı? Zaten ben mesela şu an benim ajan panelime falan bakarsan ya da ajan panelinizin provası falan da var. Oradaki screenshotlara falan da bakarsan şeyi göreceksin. Ajan panelinde kaç tane? 20-30 tane ajanla çalışıyor. Ne demek? 20-30 tane şeyi büküyormuş gibi varsa, anladın mı? O şekilde story'e işle. Ve tam şey sahnesine şu işte XQC'nin sahnesi var. Avatar'da bükme sahnesi.\n\nTam bu sahnede tamam bir şey olması lazım. Oraya öyle bir boşluk koyalım ki kişi mesela kendisini orada görsün. Nasıl yapacağımızı bilmiyorum. Bunun ilk pratislere, tekniklere falan bakarsın belki. Ya da bizim diğer storylere, example hikayelere falan bakarsın. Nasıl bir şey yapmamız gerektiğini bilmiyorum. Kişi ama derdimiz kişi kendisini orada hissetsin.\n\nYani okey ben bunu kullanırken böyle mi olacağım gibi bir durum değişikliği yaşamasını istiyoruz. Nasıl diye o Nvidia şeylerini falan filan onları olduğu gibi alabiliriz. Yani hiçbir şey değiştirmemize bile gerek yok. Yani onları kendimiz kodlarla çizeriz. Benzerlerini falan çizmeye çalışırsın. Bak his daily limit falan filan diyor mesela, tamam mı? O da çok güzel bir şey yani. Daily limit'i aynı şekilde takip et.\n\nVe yine şu sahnede yani karakterlerin aynı gözükmesine gerektiğine dikkat edersin çizimde. Ve şey mesela buradaki kişiyi tabii kaldıracağız. XQC ile ilgilenmiyoruz çünkü biz. Şey yapacaksın. Yine kotası dolduğundan bahsediyor ama o kişi mesela XQC denilen kişi aslında bizim kullanıcıyı o pozisyona koymaya çalışıyoruz. Onu hissetmesini çalışıyoruz. Yani aranan bir kişilikmiş gibi hissetmesini.\n\nVe ondan sonra ne olacak mesela? Sonrasında gelen bir sahne var. XQC'nin kendi sanırım çok popüler olduğu bir repliği falan veriyor. Oradaki kısma da kişi Opus kullanırkenki halini tutacağız. Yani ne olacak? İşte o Opus destesini açarsın, tamam mı? Opus'in ajan panelini açarsın. Dikteden konuştuğuna dair notunu, çentiğini koyarsın. Yani tam o environment'ı koy.\n\nYani kişi onları yaparken gözüküyormuş gibi, anladın mı? Kişi kendisini mesela onları yaparken görüyormuş gibi düşün. Sonuçta insan kendisinin ne yaşadığı değil de dışarıdan nasıl gözüktüğünü falan önemsiyor. Bilmiyorum. O ayrımlara, sınırlara dikkat edersin. Ve o şekildeymiş gibi gösterin. Ve avatar olduğu kısım var mesela. Avatar olduğu kısımda elini falan kaldırıyor mesela, onu göreceksin. Orada şey olsun.\n\nNe gibi mesela şu an hani boşta bir tane ajanı mesela bir tane ajan, 2 tane ajanı varmış gibi düşün. Böyle bir sürü ajan sayısı artmaya başlıyor. Avatar olduğu zaman yani. Anladın mı? Mesela ajan sayısı artmaya başlıyor. Mesela o ajan paneline mesela artırımlı bir şey yaparsın. Bizim desteği tutarsın, bir animasyon, motion bir şey koyarsın. Ajan sayıları artmaya başladığını falan varsayarsın.\n\nYani ne olacak ki bir sürü agentlar çıkmaya başladığını falan düşün. O agentların çıkmaya başladığını falan filan düşün. Ne oluyor aslında? Avatar gücü aslında çok fazla agent'ı koordine edebiliyor olmasına bağlamaya çalışıyoruz. Sonra mesela ne oluyor? Avatar diye bir replik geliyor. O avatar repliğine de işte Opus diyeceğiz. Anladın mı? Tam bizim brand'i koyacaksın. Yine Opus.\n\nŞuraya direkt Opus personal diye koyabiliriz. Ve arkada narrator var mesela. Oradaki hani XQC falan ne diyorsa adamın ekine oraya you dersin. Direkt, sen dersin ya. Ve mesela diz çökmüş adamlar falan var mesela. Şuradaki diz çökmüş adamları göreceksin fotoğraf. Oraya da mesela Claude Code falan koyarsın. Şu an Gemini'yi desteklemiyoruz da Claude Code falan koyarsın.\n\nBir sürü küçük Claude ve küçük Claude ve Codex'ler gibi düşün. Videonun kendisini indir ve izlemeye çalış. Hatta bizim betiğimiz falan da var. ITG fiziği falan filan bul. İzle. Benim gözümden kaçan detaylar varsa da onları da kendin çıkar, bul. Hatta betiklerde geliştirmesi gerekiyorsa o detayları yakalamaya çalış. Çünkü burada çok fazla details var. Sahneyi, story'yi falan hepsini halledebiliyor olman lazım."}],"kunye":[["hamle","Ustanın videosunu gösterip sözü verdim"],["bedel","$5,74 liste · $0,11 cebimden"],["paylaş","https://youtu.be/KPDvwMi36RU"]],"esin":{"ad":"The Last Promptbender","adres":"https://www.instagram.com/reel/Dg_EpCngWv0/"}},{"yapan":"Fable","govde":"Sesi, müziği, seslendirmesi ve hikâyesi iyi. Çizimi kötü.","kaynak":{"ad":"claude-fable-5-2 · 58 sn · 17 Aralık","adres":"https://youtu.be/q0FarVKsFtA"},"youtube":"q0FarVKsFtA","video":"","kapak":43.2,"sure":58,"hamleler":[{"ust":"17 Aralık 21:50 · 1. hamle","ne":"Ustanın videosunu gösterip sözü verdim","metin":"Şimdi merak ettiğim bir olay var, o da şu. Bak bu video ile alakalı. Şimdi XQC bu videoyu izlersin, tamam mı? Bu videoda mesela ChatGPT'yi, Google Gemini'yi falan filan hepsini The Last Airbender'la mükemmel meşleştirmiş. Ve biz de mesela aynı bu hikayeyi buna benzer bir şekilde yapabilme şansımız var mı? Bak birebir hikaye mükemmel, her şey çok güzel. ChatGPT, Google Gemini falan filan.\n\nVe biz de bunu mesela Ops'e uygulayacağız. Yani diyeceğiz ki Ops'in storiesine, markasına falan bakarsın. Ve şeyimiz var. Mesela The Last GPU falan demişti. Grok'ları, Gemini'leri falan filan koymuş falan. Geçişler de çok iyi. Aşırı iyi hatta. Film geçişleri falan. Bizim animasyon ve marka mantığına bakarsın. Yine aynı story, yine aynı Gemini'ler falan filan. Buradaki tek farkımız bizim şu.\n\nYine aynı hikaye geçişini falan yapacağız. Yani onları birebir kaynak kodlarla falan öğretmeye çalış. Yani işte Elon'un Grok botlarıyla falan şey yapması da. Elon'un da kötü karakter diye alınır. Ateş Kralı konulmuş. Grok botlarıyla dünyayı yok etmesinden falan bahsediyor. Bak bu da çok güzel. Ve olayımız şu bak. Sonra avatarı gösteriyor, tamam mı?\n\nAvatarda bizim de yapmaya çalıştığımız şu XQC falan koymak istemiyoruz. Bunu umursamıyoruz. Daha çok şey yapmamız lazım. Avatarı Opus'u kullanan kişiymiş gibi hayal edeceğiz. Kişiye sunmaya çalıştığımız hissiyat aslında bu. Yani sen aslında eğerleri kullanırken, Opus'u kendi sesine falan konuşuyorken olduğun kişi aslında bir avatar. Hani AI'ları büküyorsun gibi düşün.\n\nHer bir kampanyanın şeyini büküyorsun tarzı düşün. Yani tam oraya mesela Opus kullanan kişi imajını vereceğiz. Yani Opus kullanan kişi kendisini öyle bir kişiliğe bürünmüş gibi hissettirecek. Hatta Opus karşı tarafı hissetmeye çalıştığımız hissiyatlara bu örneği de koyabiliriz. Yani Opus personal için konuşuyor. Onu kullanırken mesela işte birden fazla AI ajantlarıyla falan çalıştığı bir şey düşün.\n\nKişi kendisini orada görsün, anladın mı? Zaten ben mesela şu an benim ajan panelime falan bakarsan ya da ajan panelinizin provası falan da var. Oradaki screenshotlara falan da bakarsan şeyi göreceksin. Ajan panelinde kaç tane? 20-30 tane ajanla çalışıyor. Ne demek? 20-30 tane şeyi büküyormuş gibi varsa, anladın mı? O şekilde story'e işle. Ve tam şey sahnesine şu işte XQC'nin sahnesi var. Avatar'da bükme sahnesi.\n\nTam bu sahnede tamam bir şey olması lazım. Oraya öyle bir boşluk koyalım ki kişi mesela kendisini orada görsün. Nasıl yapacağımızı bilmiyorum. Bunun ilk pratislere, tekniklere falan bakarsın belki. Ya da bizim diğer storylere, example hikayelere falan bakarsın. Nasıl bir şey yapmamız gerektiğini bilmiyorum. Kişi ama derdimiz kişi kendisini orada hissetsin.\n\nYani okey ben bunu kullanırken böyle mi olacağım gibi bir durum değişikliği yaşamasını istiyoruz. Nasıl diye o Nvidia şeylerini falan filan onları olduğu gibi alabiliriz. Yani hiçbir şey değiştirmemize bile gerek yok. Yani onları kendimiz kodlarla çizeriz. Benzerlerini falan çizmeye çalışırsın. Bak his daily limit falan filan diyor mesela, tamam mı? O da çok güzel bir şey yani. Daily limit'i aynı şekilde takip et.\n\nVe yine şu sahnede yani karakterlerin aynı gözükmesine gerektiğine dikkat edersin çizimde. Ve şey mesela buradaki kişiyi tabii kaldıracağız. XQC ile ilgilenmiyoruz çünkü biz. Şey yapacaksın. Yine kotası dolduğundan bahsediyor ama o kişi mesela XQC denilen kişi aslında bizim kullanıcıyı o pozisyona koymaya çalışıyoruz. Onu hissetmesini çalışıyoruz. Yani aranan bir kişilikmiş gibi hissetmesini.\n\nVe ondan sonra ne olacak mesela? Sonrasında gelen bir sahne var. XQC'nin kendi sanırım çok popüler olduğu bir repliği falan veriyor. Oradaki kısma da kişi Opus kullanırkenki halini tutacağız. Yani ne olacak? İşte o Opus destesini açarsın, tamam mı? Opus'in ajan panelini açarsın. Dikteden konuştuğuna dair notunu, çentiğini koyarsın. Yani tam o environment'ı koy.\n\nYani kişi onları yaparken gözüküyormuş gibi, anladın mı? Kişi kendisini mesela onları yaparken görüyormuş gibi düşün. Sonuçta insan kendisinin ne yaşadığı değil de dışarıdan nasıl gözüktüğünü falan önemsiyor. Bilmiyorum. O ayrımlara, sınırlara dikkat edersin. Ve o şekildeymiş gibi gösterin. Ve avatar olduğu kısım var mesela. Avatar olduğu kısımda elini falan kaldırıyor mesela, onu göreceksin. Orada şey olsun.\n\nNe gibi mesela şu an hani boşta bir tane ajanı mesela bir tane ajan, 2 tane ajanı varmış gibi düşün. Böyle bir sürü ajan sayısı artmaya başlıyor. Avatar olduğu zaman yani. Anladın mı? Mesela ajan sayısı artmaya başlıyor. Mesela o ajan paneline mesela artırımlı bir şey yaparsın. Bizim desteği tutarsın, bir animasyon, motion bir şey koyarsın. Ajan sayıları artmaya başladığını falan varsayarsın.\n\nYani ne olacak ki bir sürü agentlar çıkmaya başladığını falan düşün. O agentların çıkmaya başladığını falan filan düşün. Ne oluyor aslında? Avatar gücü aslında çok fazla agent'ı koordine edebiliyor olmasına bağlamaya çalışıyoruz. Sonra mesela ne oluyor? Avatar diye bir replik geliyor. O avatar repliğine de işte Opus diyeceğiz. Anladın mı? Tam bizim brand'i koyacaksın. Yine Opus.\n\nŞuraya direkt Opus personal diye koyabiliriz. Ve arkada narrator var mesela. Oradaki hani XQC falan ne diyorsa adamın ekine oraya you dersin. Direkt, sen dersin ya. Ve mesela diz çökmüş adamlar falan var mesela. Şuradaki diz çökmüş adamları göreceksin fotoğraf. Oraya da mesela Claude Code falan koyarsın. Şu an Gemini'yi desteklemiyoruz da Claude Code falan koyarsın.\n\nBir sürü küçük Claude ve küçük Claude ve Codex'ler gibi düşün. Videonun kendisini indir ve izlemeye çalış. Hatta bizim betiğimiz falan da var. ITG fiziği falan filan bul. İzle. Benim gözümden kaçan detaylar varsa da onları da kendin çıkar, bul. Hatta betiklerde geliştirmesi gerekiyorsa o detayları yakalamaya çalış. Çünkü burada çok fazla details var. Sahneyi, story'yi falan hepsini halledebiliyor olman lazım."}],"kunye":[["hamle","Ustanın videosunu gösterip sözü verdim"],["bedel","$13,33 liste · $0,25 cebimden"],["paylaş","https://youtu.be/q0FarVKsFtA"]],"esin":{"ad":"The Last Promptbender","adres":"https://www.instagram.com/reel/Dg_EpCngWv0/"}},{"yapan":"Astra · yeniden kurgu","govde":"Daha farklı bir forma dönüştü.","kaynak":{"ad":"gpt-6.3-astra · 62 sn · 17 Aralık","adres":"https://youtu.be/76fnT20HOKg"},"youtube":"76fnT20HOKg","video":"","kapak":40.55,"sure":62,"hamleler":[{"ust":"17 Aralık 21:50 · 1. hamle · Astra · ilk kurgu","ne":"Ustanın videosunu gösterip sözü verdim","metin":"Şimdi merak ettiğim bir olay var, o da şu. Bak bu video ile alakalı. Şimdi XQC bu videoyu izlersin, tamam mı? Bu videoda mesela ChatGPT'yi, Google Gemini'yi falan filan hepsini The Last Airbender'la mükemmel meşleştirmiş. Ve biz de mesela aynı bu hikayeyi buna benzer bir şekilde yapabilme şansımız var mı? Bak birebir hikaye mükemmel, her şey çok güzel. ChatGPT, Google Gemini falan filan.\n\nVe biz de bunu mesela Ops'e uygulayacağız. Yani diyeceğiz ki Ops'in storiesine, markasına falan bakarsın. Ve şeyimiz var. Mesela The Last GPU falan demişti. Grok'ları, Gemini'leri falan filan koymuş falan. Geçişler de çok iyi. Aşırı iyi hatta. Film geçişleri falan. Bizim animasyon ve marka mantığına bakarsın. Yine aynı story, yine aynı Gemini'ler falan filan. Buradaki tek farkımız bizim şu.\n\nYine aynı hikaye geçişini falan yapacağız. Yani onları birebir kaynak kodlarla falan öğretmeye çalış. Yani işte Elon'un Grok botlarıyla falan şey yapması da. Elon'un da kötü karakter diye alınır. Ateş Kralı konulmuş. Grok botlarıyla dünyayı yok etmesinden falan bahsediyor. Bak bu da çok güzel. Ve olayımız şu bak. Sonra avatarı gösteriyor, tamam mı?\n\nAvatarda bizim de yapmaya çalıştığımız şu XQC falan koymak istemiyoruz. Bunu umursamıyoruz. Daha çok şey yapmamız lazım. Avatarı Opus'u kullanan kişiymiş gibi hayal edeceğiz. Kişiye sunmaya çalıştığımız hissiyat aslında bu. Yani sen aslında eğerleri kullanırken, Opus'u kendi sesine falan konuşuyorken olduğun kişi aslında bir avatar. Hani AI'ları büküyorsun gibi düşün.\n\nHer bir kampanyanın şeyini büküyorsun tarzı düşün. Yani tam oraya mesela Opus kullanan kişi imajını vereceğiz. Yani Opus kullanan kişi kendisini öyle bir kişiliğe bürünmüş gibi hissettirecek. Hatta Opus karşı tarafı hissetmeye çalıştığımız hissiyatlara bu örneği de koyabiliriz. Yani Opus personal için konuşuyor. Onu kullanırken mesela işte birden fazla AI ajantlarıyla falan çalıştığı bir şey düşün.\n\nKişi kendisini orada görsün, anladın mı? Zaten ben mesela şu an benim ajan panelime falan bakarsan ya da ajan panelinizin provası falan da var. Oradaki screenshotlara falan da bakarsan şeyi göreceksin. Ajan panelinde kaç tane? 20-30 tane ajanla çalışıyor. Ne demek? 20-30 tane şeyi büküyormuş gibi varsa, anladın mı? O şekilde story'e işle. Ve tam şey sahnesine şu işte XQC'nin sahnesi var. Avatar'da bükme sahnesi.\n\nTam bu sahnede tamam bir şey olması lazım. Oraya öyle bir boşluk koyalım ki kişi mesela kendisini orada görsün. Nasıl yapacağımızı bilmiyorum. Bunun ilk pratislere, tekniklere falan bakarsın belki. Ya da bizim diğer storylere, example hikayelere falan bakarsın. Nasıl bir şey yapmamız gerektiğini bilmiyorum. Kişi ama derdimiz kişi kendisini orada hissetsin.\n\nYani okey ben bunu kullanırken böyle mi olacağım gibi bir durum değişikliği yaşamasını istiyoruz. Nasıl diye o Nvidia şeylerini falan filan onları olduğu gibi alabiliriz. Yani hiçbir şey değiştirmemize bile gerek yok. Yani onları kendimiz kodlarla çizeriz. Benzerlerini falan çizmeye çalışırsın. Bak his daily limit falan filan diyor mesela, tamam mı? O da çok güzel bir şey yani. Daily limit'i aynı şekilde takip et.\n\nVe yine şu sahnede yani karakterlerin aynı gözükmesine gerektiğine dikkat edersin çizimde. Ve şey mesela buradaki kişiyi tabii kaldıracağız. XQC ile ilgilenmiyoruz çünkü biz. Şey yapacaksın. Yine kotası dolduğundan bahsediyor ama o kişi mesela XQC denilen kişi aslında bizim kullanıcıyı o pozisyona koymaya çalışıyoruz. Onu hissetmesini çalışıyoruz. Yani aranan bir kişilikmiş gibi hissetmesini.\n\nVe ondan sonra ne olacak mesela? Sonrasında gelen bir sahne var. XQC'nin kendi sanırım çok popüler olduğu bir repliği falan veriyor. Oradaki kısma da kişi Opus kullanırkenki halini tutacağız. Yani ne olacak? İşte o Opus destesini açarsın, tamam mı? Opus'in ajan panelini açarsın. Dikteden konuştuğuna dair notunu, çentiğini koyarsın. Yani tam o environment'ı koy.\n\nYani kişi onları yaparken gözüküyormuş gibi, anladın mı? Kişi kendisini mesela onları yaparken görüyormuş gibi düşün. Sonuçta insan kendisinin ne yaşadığı değil de dışarıdan nasıl gözüktüğünü falan önemsiyor. Bilmiyorum. O ayrımlara, sınırlara dikkat edersin. Ve o şekildeymiş gibi gösterin. Ve avatar olduğu kısım var mesela. Avatar olduğu kısımda elini falan kaldırıyor mesela, onu göreceksin. Orada şey olsun.\n\nNe gibi mesela şu an hani boşta bir tane ajanı mesela bir tane ajan, 2 tane ajanı varmış gibi düşün. Böyle bir sürü ajan sayısı artmaya başlıyor. Avatar olduğu zaman yani. Anladın mı? Mesela ajan sayısı artmaya başlıyor. Mesela o ajan paneline mesela artırımlı bir şey yaparsın. Bizim desteği tutarsın, bir animasyon, motion bir şey koyarsın. Ajan sayıları artmaya başladığını falan varsayarsın.\n\nYani ne olacak ki bir sürü agentlar çıkmaya başladığını falan düşün. O agentların çıkmaya başladığını falan filan düşün. Ne oluyor aslında? Avatar gücü aslında çok fazla agent'ı koordine edebiliyor olmasına bağlamaya çalışıyoruz. Sonra mesela ne oluyor? Avatar diye bir replik geliyor. O avatar repliğine de işte Opus diyeceğiz. Anladın mı? Tam bizim brand'i koyacaksın. Yine Opus.\n\nŞuraya direkt Opus personal diye koyabiliriz. Ve arkada narrator var mesela. Oradaki hani XQC falan ne diyorsa adamın ekine oraya you dersin. Direkt, sen dersin ya. Ve mesela diz çökmüş adamlar falan var mesela. Şuradaki diz çökmüş adamları göreceksin fotoğraf. Oraya da mesela Claude Code falan koyarsın. Şu an Gemini'yi desteklemiyoruz da Claude Code falan koyarsın.\n\nBir sürü küçük Claude ve küçük Claude ve Codex'ler gibi düşün. Videonun kendisini indir ve izlemeye çalış. Hatta bizim betiğimiz falan da var. ITG fiziği falan filan bul. İzle. Benim gözümden kaçan detaylar varsa da onları da kendin çıkar, bul. Hatta betiklerde geliştirmesi gerekiyorsa o detayları yakalamaya çalış. Çünkü burada çok fazla details var. Sahneyi, story'yi falan hepsini halledebiliyor olman lazım."},{"ust":"17 Aralık 22:56 · 2. hamle","ne":"Kurzgesagt kanalını verdim: çizimi oradan, hikâyeyi tek bütün istedim","metin":"Şimdi şöyle bir şey yapalım. Bir tane kanal var. Kırgızah diye bir kanal. Onun mesela tarzını falan izle. nasıl çizim yaptığını falan filan gör. Şu anki çizimler çok kötü. Ve hikaye çok kopuk. Yani parçalar birbirine bağlanmamış. Çok parçalı. Bu yüzden de aynı videoyu tekrar düzenlemeye devam edeceksin. Önceki kurgu attığın videolarını falan oku. izle. Yani öteki videoyu tekrar izle.\n\nBizim yapılan videonun kaynak koduna falan bakarsın. Kurgu icraata bakarsın. Alman kanalı var ya. Orada mesela the egg diye bir yer var ya da öteki çizimlere bakarsın. Onun çizim tarzı mesela çok hoş. Orada ayırtıcı fizikleri falan toplarsın. Ve story için de Bak story'yi parça parça yazma. Bütün bir story olsun. Anlamlı olsun story. Yani herhangi bir yerinden bir parçayı çıkarttığın zaman story kopmasın.\n\nYa da kopsun bilmiyorum. Anlam bütünde olsun. Aynen. Parçada değil bütünde olsun story'de anlam. gibi belki de. Bu story ayrı kılan şey ne olduğunu bilmiyorum. Sen karar ver. Bizim story'lere, diyaloglara bakarsın. Yani anlamı parçaya değil bütüne ver. Akıcı olsun. Nereden nereye atla? Bir zıplama yapma. Önceki konuyla sonraki konu her zaman alakalı olmak zorunda. Keskin geçiş de yapamazsın.\n\nVe ilk verdiğim videoyu yine tekrardan izlersin. Başla tekrar yap. Güncelle o şeyi. Başka bir ajan başka bir yerde daha çalışıyor Fable diye. Ona dokunma, kendi alanında çalış."}],"kunye":[["hamle","Kurzgesagt kanalını verdim: çizimi oradan, hikâyeyi tek bütün istedim"],["bedel","$7,54 liste · $0,16 cebimden · öncekilerle $33,05 liste"],["paylaş","https://youtu.be/76fnT20HOKg"]],"esin":{"ad":"The Last Promptbender","adres":"https://www.instagram.com/reel/Dg_EpCngWv0/"}},{"yapan":"Astra · ilk kurgu","govde":"Çizimi Fable'dan iyi. Hikâyesi, sesi ve bağlamaları kötü.","kaynak":{"ad":"gpt-6.3-astra · 55 sn · 17 Aralık","adres":"https://youtu.be/0h0aUvrbJi4"},"youtube":"0h0aUvrbJi4","video":"","kapak":40,"sure":55.2,"hamleler":[{"ust":"17 Aralık 21:50 · 1. hamle","ne":"Ustanın videosunu gösterip sözü verdim","metin":"Şimdi merak ettiğim bir olay var, o da şu. Bak bu video ile alakalı. Şimdi XQC bu videoyu izlersin, tamam mı? Bu videoda mesela ChatGPT'yi, Google Gemini'yi falan filan hepsini The Last Airbender'la mükemmel meşleştirmiş. Ve biz de mesela aynı bu hikayeyi buna benzer bir şekilde yapabilme şansımız var mı? Bak birebir hikaye mükemmel, her şey çok güzel. ChatGPT, Google Gemini falan filan.\n\nVe biz de bunu mesela Ops'e uygulayacağız. Yani diyeceğiz ki Ops'in storiesine, markasına falan bakarsın. Ve şeyimiz var. Mesela The Last GPU falan demişti. Grok'ları, Gemini'leri falan filan koymuş falan. Geçişler de çok iyi. Aşırı iyi hatta. Film geçişleri falan. Bizim animasyon ve marka mantığına bakarsın. Yine aynı story, yine aynı Gemini'ler falan filan. Buradaki tek farkımız bizim şu.\n\nYine aynı hikaye geçişini falan yapacağız. Yani onları birebir kaynak kodlarla falan öğretmeye çalış. Yani işte Elon'un Grok botlarıyla falan şey yapması da. Elon'un da kötü karakter diye alınır. Ateş Kralı konulmuş. Grok botlarıyla dünyayı yok etmesinden falan bahsediyor. Bak bu da çok güzel. Ve olayımız şu bak. Sonra avatarı gösteriyor, tamam mı?\n\nAvatarda bizim de yapmaya çalıştığımız şu XQC falan koymak istemiyoruz. Bunu umursamıyoruz. Daha çok şey yapmamız lazım. Avatarı Opus'u kullanan kişiymiş gibi hayal edeceğiz. Kişiye sunmaya çalıştığımız hissiyat aslında bu. Yani sen aslında eğerleri kullanırken, Opus'u kendi sesine falan konuşuyorken olduğun kişi aslında bir avatar. Hani AI'ları büküyorsun gibi düşün.\n\nHer bir kampanyanın şeyini büküyorsun tarzı düşün. Yani tam oraya mesela Opus kullanan kişi imajını vereceğiz. Yani Opus kullanan kişi kendisini öyle bir kişiliğe bürünmüş gibi hissettirecek. Hatta Opus karşı tarafı hissetmeye çalıştığımız hissiyatlara bu örneği de koyabiliriz. Yani Opus personal için konuşuyor. Onu kullanırken mesela işte birden fazla AI ajantlarıyla falan çalıştığı bir şey düşün.\n\nKişi kendisini orada görsün, anladın mı? Zaten ben mesela şu an benim ajan panelime falan bakarsan ya da ajan panelinizin provası falan da var. Oradaki screenshotlara falan da bakarsan şeyi göreceksin. Ajan panelinde kaç tane? 20-30 tane ajanla çalışıyor. Ne demek? 20-30 tane şeyi büküyormuş gibi varsa, anladın mı? O şekilde story'e işle. Ve tam şey sahnesine şu işte XQC'nin sahnesi var. Avatar'da bükme sahnesi.\n\nTam bu sahnede tamam bir şey olması lazım. Oraya öyle bir boşluk koyalım ki kişi mesela kendisini orada görsün. Nasıl yapacağımızı bilmiyorum. Bunun ilk pratislere, tekniklere falan bakarsın belki. Ya da bizim diğer storylere, example hikayelere falan bakarsın. Nasıl bir şey yapmamız gerektiğini bilmiyorum. Kişi ama derdimiz kişi kendisini orada hissetsin.\n\nYani okey ben bunu kullanırken böyle mi olacağım gibi bir durum değişikliği yaşamasını istiyoruz. Nasıl diye o Nvidia şeylerini falan filan onları olduğu gibi alabiliriz. Yani hiçbir şey değiştirmemize bile gerek yok. Yani onları kendimiz kodlarla çizeriz. Benzerlerini falan çizmeye çalışırsın. Bak his daily limit falan filan diyor mesela, tamam mı? O da çok güzel bir şey yani. Daily limit'i aynı şekilde takip et.\n\nVe yine şu sahnede yani karakterlerin aynı gözükmesine gerektiğine dikkat edersin çizimde. Ve şey mesela buradaki kişiyi tabii kaldıracağız. XQC ile ilgilenmiyoruz çünkü biz. Şey yapacaksın. Yine kotası dolduğundan bahsediyor ama o kişi mesela XQC denilen kişi aslında bizim kullanıcıyı o pozisyona koymaya çalışıyoruz. Onu hissetmesini çalışıyoruz. Yani aranan bir kişilikmiş gibi hissetmesini.\n\nVe ondan sonra ne olacak mesela? Sonrasında gelen bir sahne var. XQC'nin kendi sanırım çok popüler olduğu bir repliği falan veriyor. Oradaki kısma da kişi Opus kullanırkenki halini tutacağız. Yani ne olacak? İşte o Opus destesini açarsın, tamam mı? Opus'in ajan panelini açarsın. Dikteden konuştuğuna dair notunu, çentiğini koyarsın. Yani tam o environment'ı koy.\n\nYani kişi onları yaparken gözüküyormuş gibi, anladın mı? Kişi kendisini mesela onları yaparken görüyormuş gibi düşün. Sonuçta insan kendisinin ne yaşadığı değil de dışarıdan nasıl gözüktüğünü falan önemsiyor. Bilmiyorum. O ayrımlara, sınırlara dikkat edersin. Ve o şekildeymiş gibi gösterin. Ve avatar olduğu kısım var mesela. Avatar olduğu kısımda elini falan kaldırıyor mesela, onu göreceksin. Orada şey olsun.\n\nNe gibi mesela şu an hani boşta bir tane ajanı mesela bir tane ajan, 2 tane ajanı varmış gibi düşün. Böyle bir sürü ajan sayısı artmaya başlıyor. Avatar olduğu zaman yani. Anladın mı? Mesela ajan sayısı artmaya başlıyor. Mesela o ajan paneline mesela artırımlı bir şey yaparsın. Bizim desteği tutarsın, bir animasyon, motion bir şey koyarsın. Ajan sayıları artmaya başladığını falan varsayarsın.\n\nYani ne olacak ki bir sürü agentlar çıkmaya başladığını falan düşün. O agentların çıkmaya başladığını falan filan düşün. Ne oluyor aslında? Avatar gücü aslında çok fazla agent'ı koordine edebiliyor olmasına bağlamaya çalışıyoruz. Sonra mesela ne oluyor? Avatar diye bir replik geliyor. O avatar repliğine de işte Opus diyeceğiz. Anladın mı? Tam bizim brand'i koyacaksın. Yine Opus.\n\nŞuraya direkt Opus personal diye koyabiliriz. Ve arkada narrator var mesela. Oradaki hani XQC falan ne diyorsa adamın ekine oraya you dersin. Direkt, sen dersin ya. Ve mesela diz çökmüş adamlar falan var mesela. Şuradaki diz çökmüş adamları göreceksin fotoğraf. Oraya da mesela Claude Code falan koyarsın. Şu an Gemini'yi desteklemiyoruz da Claude Code falan koyarsın.\n\nBir sürü küçük Claude ve küçük Claude ve Codex'ler gibi düşün. Videonun kendisini indir ve izlemeye çalış. Hatta bizim betiğimiz falan da var. ITG fiziği falan filan bul. İzle. Benim gözümden kaçan detaylar varsa da onları da kendin çıkar, bul. Hatta betiklerde geliştirmesi gerekiyorsa o detayları yakalamaya çalış. Çünkü burada çok fazla details var. Sahneyi, story'yi falan hepsini halledebiliyor olman lazım."}],"kunye":[["hamle","Ustanın videosunu gösterip sözü verdim"],["bedel","$25,50 liste · $0,54 cebimden"],["paylaş","https://youtu.be/0h0aUvrbJi4"]],"esin":{"ad":"The Last Promptbender","adres":"https://www.instagram.com/reel/Dg_EpCngWv0/"}}]}])</script></body></html>
