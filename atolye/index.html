@@ -497,9 +497,10 @@ html.arkada{overflow:hidden}
           },
           onStateChange: (e) => {
             durum = e.data;
-            if (e.data === 1)
+            if (e.data === 1) {
+              p?.unloadModule?.("captions");
               ev.dispatchEvent(new Event("play"));
-            else if (e.data === 2)
+            } else if (e.data === 2)
               ev.dispatchEvent(new Event("pause"));
             else if (e.data === 0)
               if (dongu)
